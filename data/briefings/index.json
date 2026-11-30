@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T12:56:43+09:00",
+  "updated_at": "2026-11-30T16:14:09+09:00",
   "cards": [
+    {
+      "id": "2026-11-30-intraday-06cc065674",
+      "date": "2026-11-30",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-11-30T16:14:09+09:00",
+      "generated_label": "2026-11-30 16:14 KST",
+      "headline": "반도체·우주 주도 강세 속 유가 하락과 환율 안정",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: Brent 선물(BZ)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:우주:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-11-30-morning-a35a2fe4d5",
       "date": "2026-11-30",
@@ -1384,23 +1402,6 @@
       "narrative_topics": [
         "산업:반도체:strong",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-08-morning-508dfa33e9",
-      "date": "2026-11-08",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-08T11:03:10+09:00",
-      "generated_label": "2026-11-08 11:03 KST",
-      "headline": "반도체 투심 위축과 코스닥 급락, 외국인 선물 수급 주목",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:strong"
       ]
     }
   ]
