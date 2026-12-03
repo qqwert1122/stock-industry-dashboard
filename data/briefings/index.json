@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T18:16:33+09:00",
+  "updated_at": "2026-12-04T06:58:41+09:00",
   "cards": [
+    {
+      "id": "2026-12-04-morning-c50c2e59aa",
+      "date": "2026-12-04",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-04T06:58:41+09:00",
+      "generated_label": "2026-12-04 06:58 KST",
+      "headline": "미국 금리 상승 속 반도체·방산·우주 중심의 강세 지속",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:방산:strong",
+        "산업:우주:strong"
+      ]
+    },
     {
       "id": "2026-12-03-intraday-9ea3ff2b84",
       "date": "2026-12-03",
@@ -1391,22 +1409,6 @@
         "산업:건설/부동산:strong",
         "산업:화학/정유:strong",
         "산업:배터리:strong"
-      ]
-    },
-    {
-      "id": "2026-11-11-intraday-655b29d9e4",
-      "date": "2026-11-11",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-11T00:21:04+09:00",
-      "generated_label": "2026-11-11 00:21 KST",
-      "headline": "스테이블코인 약세 흐름이 두드러집니다.",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: AMD(AMD)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체"
       ]
     }
   ]
