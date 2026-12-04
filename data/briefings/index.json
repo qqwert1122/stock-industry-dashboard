@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T06:58:41+09:00",
+  "updated_at": "2026-12-04T09:30:35+09:00",
   "cards": [
+    {
+      "id": "2026-12-04-intraday-c9aad92153",
+      "date": "2026-12-04",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-04T09:30:35+09:00",
+      "generated_label": "2026-12-04 09:30 KST",
+      "headline": "반도체 주도 코스피 급등, 외국인 선물 매수세 유입",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스피",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:strong",
+        "산업:방산:strong"
+      ]
+    },
     {
       "id": "2026-12-04-morning-c50c2e59aa",
       "date": "2026-12-04",
@@ -1391,24 +1409,6 @@
         "산업:매크로:strong",
         "산업:우주:strong",
         "산업:반도체:strong"
-      ]
-    },
-    {
-      "id": "2026-11-11-intraday-4f35f3f188",
-      "date": "2026-11-11",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-11T06:22:42+09:00",
-      "generated_label": "2026-11-11 06:22 KST",
-      "headline": "건설·화학·배터리 주도, 나스닥 조정 속 국내 수급 변화 주목",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:건설/부동산:strong",
-        "산업:화학/정유:strong",
-        "산업:배터리:strong"
       ]
     }
   ]
