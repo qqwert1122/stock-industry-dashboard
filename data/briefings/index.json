@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T13:03:37+09:00",
+  "updated_at": "2026-12-06T12:41:15+09:00",
   "cards": [
+    {
+      "id": "2026-12-06-morning-50a3971fa0",
+      "date": "2026-12-06",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-06T12:41:15+09:00",
+      "generated_label": "2026-12-06 12:41 KST",
+      "headline": "반도체 약세와 글로벌 위험회피 심리 확산",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-05-morning-4bb1a276a2",
       "date": "2026-12-05",
@@ -1391,23 +1408,6 @@
         "산업:매크로:weak",
         "산업:데이터인프라:weak",
         "산업:조선:strong"
-      ]
-    },
-    {
-      "id": "2026-11-12-morning-f2844f1dd5",
-      "date": "2026-11-12",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-12T12:36:30+09:00",
-      "generated_label": "2026-11-12 12:36 KST",
-      "headline": "반도체 주도 장세 속 기관 매도세 확대",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:매크로:weak"
       ]
     }
   ]
