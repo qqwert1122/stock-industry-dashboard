@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T16:12:08+09:00",
+  "updated_at": "2026-12-08T05:25:51+09:00",
   "cards": [
+    {
+      "id": "2026-12-08-intraday-aed96fc0b0",
+      "date": "2026-12-08",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-08T05:25:51+09:00",
+      "generated_label": "2026-12-08 05:25 KST",
+      "headline": "미국 기술주 조정과 변동성 확대, 한국장 경계심리",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:로봇:weak",
+        "산업:데이터인프라:strong"
+      ]
+    },
     {
       "id": "2026-12-07-intraday-6e1cd3ff3c",
       "date": "2026-12-07",
@@ -1390,24 +1408,6 @@
         "산업:조선:strong",
         "산업:전력:strong",
         "산업:전기차:weak"
-      ]
-    },
-    {
-      "id": "2026-11-13-intraday-00dff47d53",
-      "date": "2026-11-13",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-13T00:42:44+09:00",
-      "generated_label": "2026-11-13 00:42 KST",
-      "headline": "미국 기술주 차익실현과 변동성 확대",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: NVIDIA(NVDA)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:데이터인프라:strong",
-        "산업:스테이블코인:weak"
       ]
     }
   ]
