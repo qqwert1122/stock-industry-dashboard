@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T12:41:15+09:00",
+  "updated_at": "2026-12-07T12:59:48+09:00",
   "cards": [
+    {
+      "id": "2026-12-07-morning-4a56af4e75",
+      "date": "2026-12-07",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-07T12:59:48+09:00",
+      "generated_label": "2026-12-07 12:59 KST",
+      "headline": "철강·화학 반등 속 외국인 수급 이탈 주의",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:철강/소재:strong",
+        "산업:화학/정유:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-06-morning-50a3971fa0",
       "date": "2026-12-06",
@@ -1390,24 +1408,6 @@
         "산업:반도체:weak",
         "산업:스테이블코인:weak",
         "산업:데이터인프라:strong"
-      ]
-    },
-    {
-      "id": "2026-11-12-intraday-285199ffa5",
-      "date": "2026-11-12",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-12T15:31:21+09:00",
-      "generated_label": "2026-11-12 15:31 KST",
-      "headline": "외국인·기관 동반 매도에 코스피·코스닥 동반 하락",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "유의미한 변화: 코스피",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로:weak",
-        "산업:데이터인프라:weak",
-        "산업:조선:strong"
       ]
     }
   ]
