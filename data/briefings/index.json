@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T05:25:51+09:00",
+  "updated_at": "2026-12-08T15:49:04+09:00",
   "cards": [
+    {
+      "id": "2026-12-08-intraday-c1cbca79de",
+      "date": "2026-12-08",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-08T15:49:04+09:00",
+      "generated_label": "2026-12-08 15:49 KST",
+      "headline": "화학·배터리 주도 코스닥 반등, 반도체는 약세",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 코스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:화학/정유:strong",
+        "산업:배터리:strong",
+        "산업:반도체:weak"
+      ]
+    },
     {
       "id": "2026-12-08-intraday-aed96fc0b0",
       "date": "2026-12-08",
@@ -1390,24 +1408,6 @@
         "산업:반도체:strong",
         "산업:매크로:strong",
         "산업:방산:strong"
-      ]
-    },
-    {
-      "id": "2026-11-13-intraday-6c54a09dec",
-      "date": "2026-11-13",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-13T06:59:50+09:00",
-      "generated_label": "2026-11-13 06:59 KST",
-      "headline": "VIX 급등과 위험 회피 심리, 조선·전력은 견조",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:조선:strong",
-        "산업:전력:strong",
-        "산업:전기차:weak"
       ]
     }
   ]
