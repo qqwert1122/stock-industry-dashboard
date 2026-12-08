@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T19:24:45+09:00",
+  "updated_at": "2026-12-09T04:15:06+09:00",
   "cards": [
+    {
+      "id": "2026-12-09-intraday-3570262349",
+      "date": "2026-12-09",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-09T04:15:06+09:00",
+      "generated_label": "2026-12-09 04:15 KST",
+      "headline": "미국장, AI 인프라 강세 속 반도체 차익실현",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:데이터인프라:strong",
+        "산업:반도체:weak",
+        "산업:스테이블코인:strong"
+      ]
+    },
     {
       "id": "2026-12-08-intraday-26eda3e373",
       "date": "2026-12-08",
@@ -1390,24 +1408,6 @@
         "산업:로봇:strong",
         "산업:스테이블코인:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-13-intraday-6182724d95",
-      "date": "2026-11-13",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-13T23:17:02+09:00",
-      "generated_label": "2026-11-13 23:17 KST",
-      "headline": "미국 증시 변동성 완화와 반도체 대표주의 엇갈린 흐름",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:매크로:strong",
-        "산업:스테이블코인:weak"
       ]
     }
   ]
