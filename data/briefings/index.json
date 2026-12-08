@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T15:49:04+09:00",
+  "updated_at": "2026-12-08T17:00:40+09:00",
   "cards": [
+    {
+      "id": "2026-12-08-morning-6208ae3c64",
+      "date": "2026-12-08",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-08T17:00:40+09:00",
+      "generated_label": "2026-12-08 17:00 KST",
+      "headline": "코스피·코스닥 동반 상승 속 기관 순매수 전환",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:스테이블코인:strong",
+        "산업:화학/정유:strong",
+        "산업:반도체:weak"
+      ]
+    },
     {
       "id": "2026-12-08-intraday-c1cbca79de",
       "date": "2026-12-08",
@@ -1390,24 +1408,6 @@
         "산업:반도체:weak",
         "산업:전력:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-13-morning-1ba7d16123",
-      "date": "2026-11-13",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-13T12:08:19+09:00",
-      "generated_label": "2026-11-13 12:08 KST",
-      "headline": "반도체 중심의 지수 반등과 개인 투자자의 수급 변화",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:매크로:strong",
-        "산업:방산:strong"
       ]
     }
   ]
