@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T04:15:06+09:00",
+  "updated_at": "2026-12-09T13:12:05+09:00",
   "cards": [
+    {
+      "id": "2026-12-09-intraday-d83881df88",
+      "date": "2026-12-09",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-09T13:12:05+09:00",
+      "generated_label": "2026-12-09 13:12 KST",
+      "headline": "코스피 0.9% 하락, 반도체 약세 속 수급 불안 지속",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스피",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak",
+        "산업:화학/정유:strong"
+      ]
+    },
     {
       "id": "2026-12-09-intraday-3570262349",
       "date": "2026-12-09",
@@ -1390,24 +1408,6 @@
         "산업:은행/금융:strong",
         "산업:전력:weak",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-11-14-intraday-37cfe5425e",
-      "date": "2026-11-14",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-14T00:00:46+09:00",
-      "generated_label": "2026-11-14 00:00 KST",
-      "headline": "미국 선물 약세와 위험자산 회피 심리 확산",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥100 선물",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:로봇:strong",
-        "산업:스테이블코인:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
