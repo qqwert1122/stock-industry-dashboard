@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T13:12:05+09:00",
+  "updated_at": "2026-12-09T16:27:49+09:00",
   "cards": [
+    {
+      "id": "2026-12-09-morning-99a02f35b3",
+      "date": "2026-12-09",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-09T16:27:49+09:00",
+      "generated_label": "2026-12-09 16:27 KST",
+      "headline": "우주 산업의 강세와 국내 증시 수급 부담",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:우주:strong",
+        "산업:배터리:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-09-intraday-d83881df88",
       "date": "2026-12-09",
@@ -1390,24 +1408,6 @@
         "산업:반도체:weak",
         "산업:매크로:strong",
         "산업:철강/소재:weak"
-      ]
-    },
-    {
-      "id": "2026-11-14-intraday-559fbf9db9",
-      "date": "2026-11-14",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-14T06:28:55+09:00",
-      "generated_label": "2026-11-14 06:28 KST",
-      "headline": "금융주 강세와 개인 순매도 전환, 전력주 변동성 확대",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 이더리움",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:은행/금융:strong",
-        "산업:전력:weak",
-        "산업:매크로:strong"
       ]
     }
   ]
