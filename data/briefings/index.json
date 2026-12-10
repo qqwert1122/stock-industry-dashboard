@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T06:56:42+09:00",
+  "updated_at": "2026-12-10T20:04:09+09:00",
   "cards": [
+    {
+      "id": "2026-12-10-morning-917d1f310d",
+      "date": "2026-12-10",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-10T20:04:09+09:00",
+      "generated_label": "2026-12-10 20:04 KST",
+      "headline": "스테이블코인 주도 흐름이 두드러집니다.",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:방산",
+        "산업:매크로"
+      ]
+    },
     {
       "id": "2026-12-10-intraday-99f4036676",
       "date": "2026-12-10",
@@ -1389,24 +1406,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-15-morning-32d524fcdc",
-      "date": "2026-11-15",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-15T11:23:26+09:00",
-      "generated_label": "2026-11-15 11:23 KST",
-      "headline": "미국 증시 조정과 위험자산 회피 심리 확산",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로:weak",
-        "산업:반도체:weak",
-        "산업:스테이블코인:weak"
       ]
     }
   ]
