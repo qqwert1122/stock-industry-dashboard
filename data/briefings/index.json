@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T20:04:09+09:00",
+  "updated_at": "2026-12-10T22:48:15+09:00",
   "cards": [
+    {
+      "id": "2026-12-10-intraday-0656003815",
+      "date": "2026-12-10",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-10T22:48:15+09:00",
+      "generated_label": "2026-12-10 22:48 KST",
+      "headline": "스테이블코인 약세 흐름이 두드러집니다.",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 비트코인",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체"
+      ]
+    },
     {
       "id": "2026-12-10-morning-917d1f310d",
       "date": "2026-12-10",
@@ -1385,23 +1401,6 @@
       "low_signal": false,
       "session_label": "한국장",
       "gate_reason": "유의미한 변화: 코스피",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-16-morning-58d829d1d0",
-      "date": "2026-11-16",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-16T11:34:02+09:00",
-      "generated_label": "2026-11-16 11:34 KST",
-      "headline": "반도체 약세 속 개인 수급 쏠림과 시장 변동성 확대",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
       "gemini_call_attempted": true,
       "narrative_topics": [
         "산업:반도체:weak",
