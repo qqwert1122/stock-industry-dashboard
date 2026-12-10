@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:48:15+09:00",
+  "updated_at": "2026-12-11T08:41:46+09:00",
   "cards": [
+    {
+      "id": "2026-12-11-intraday-6bcb225ec0",
+      "date": "2026-12-11",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-11T08:41:46+09:00",
+      "generated_label": "2026-12-11 08:41 KST",
+      "headline": "미국 증시 변동성 급증에 따른 코스피·코스닥 동반 하락",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 코스피",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:매크로:weak",
+        "산업:철강/소재:weak",
+        "산업:데이터인프라:weak"
+      ]
+    },
     {
       "id": "2026-12-10-intraday-0656003815",
       "date": "2026-12-10",
@@ -1388,23 +1406,6 @@
         "산업:반도체:weak",
         "산업:로봇:weak",
         "산업:스테이블코인:weak"
-      ]
-    },
-    {
-      "id": "2026-11-16-intraday-9f813cfc26",
-      "date": "2026-11-16",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-16T14:40:29+09:00",
-      "generated_label": "2026-11-16 14:40 KST",
-      "headline": "반도체 투심 위축에 코스피·코스닥 동반 급락",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "유의미한 변화: 코스피",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
