@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T08:41:46+09:00",
+  "updated_at": "2026-12-11T20:54:53+09:00",
   "cards": [
+    {
+      "id": "2026-12-11-morning-e9fc51bac8",
+      "date": "2026-12-11",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-11T20:54:53+09:00",
+      "generated_label": "2026-12-11 20:54 KST",
+      "headline": "글로벌 반도체·기술주 동반 급락과 국내 수급 위축",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:은행/금융:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-11-intraday-6bcb225ec0",
       "date": "2026-12-11",
@@ -1388,24 +1406,6 @@
         "산업:반도체:weak",
         "산업:스테이블코인:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-16-intraday-15873e9aeb",
-      "date": "2026-11-16",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-16T23:03:09+09:00",
-      "generated_label": "2026-11-16 23:03 KST",
-      "headline": "미국 반도체주 급락과 변동성 확대, 한국장 하방 압력",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥100 선물",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:로봇:weak",
-        "산업:스테이블코인:weak"
       ]
     }
   ]
