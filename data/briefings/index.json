@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:54:53+09:00",
+  "updated_at": "2026-12-11T23:19:43+09:00",
   "cards": [
+    {
+      "id": "2026-12-11-intraday-bc85364b3e",
+      "date": "2026-12-11",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-11T23:19:43+09:00",
+      "generated_label": "2026-12-11 23:19 KST",
+      "headline": "미국장 에너지 가격 급락과 반도체 반등의 교차",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: Brent 선물(BZ)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:화학/정유:weak",
+        "산업:로봇:strong"
+      ]
+    },
     {
       "id": "2026-12-11-morning-e9fc51bac8",
       "date": "2026-12-11",
@@ -1388,24 +1406,6 @@
         "산업:반도체:weak",
         "산업:매크로:weak",
         "산업:조선:weak"
-      ]
-    },
-    {
-      "id": "2026-11-17-intraday-6fdd51e413",
-      "date": "2026-11-17",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-17T01:40:30+09:00",
-      "generated_label": "2026-11-17 01:40 KST",
-      "headline": "미국 반도체·스테이블코인 동반 약세, 변동성 확대",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:스테이블코인:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
