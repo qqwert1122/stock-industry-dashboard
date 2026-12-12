@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T23:19:43+09:00",
+  "updated_at": "2026-12-12T09:02:32+09:00",
   "cards": [
+    {
+      "id": "2026-12-12-intraday-0741a4d8c5",
+      "date": "2026-12-12",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-12T09:02:32+09:00",
+      "generated_label": "2026-12-12 09:02 KST",
+      "headline": "반도체 중심의 시장 조정과 외국인 수급 이탈",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: VIX",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-11-intraday-bc85364b3e",
       "date": "2026-12-11",
@@ -1388,24 +1405,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-17-intraday-cb326eebfd",
-      "date": "2026-11-17",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-17T09:35:47+09:00",
-      "generated_label": "2026-11-17 09:35 KST",
-      "headline": "코스피·코스닥 동반 급락, 위험회피 심리 확산",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "유의미한 변화: 코스피",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak",
-        "산업:조선:weak"
       ]
     }
   ]
