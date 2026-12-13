@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:08:49+09:00",
+  "updated_at": "2026-12-13T18:53:56+09:00",
   "cards": [
+    {
+      "id": "2026-12-13-morning-19ec238b5e",
+      "date": "2026-12-13",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-13T18:53:56+09:00",
+      "generated_label": "2026-12-13 18:53 KST",
+      "headline": "유가 급락과 화학·정유주 약세, 로봇주는 강세",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:화학/정유:weak",
+        "산업:로봇:strong",
+        "산업:은행/금융:weak"
+      ]
+    },
     {
       "id": "2026-12-12-morning-b94fc1d058",
       "date": "2026-12-12",
@@ -1387,24 +1405,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:데이터인프라:weak",
-        "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-17-intraday-147d1afe86",
-      "date": "2026-11-17",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-17T16:15:59+09:00",
-      "generated_label": "2026-11-17 16:15 KST",
-      "headline": "나스닥 급락과 반도체 약세, 위험회피 심리 확산",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:전력:weak",
         "산업:매크로:weak"
       ]
     }
