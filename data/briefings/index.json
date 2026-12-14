@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:53:56+09:00",
+  "updated_at": "2026-12-14T19:28:15+09:00",
   "cards": [
+    {
+      "id": "2026-12-14-morning-3ebf9f53db",
+      "date": "2026-12-14",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-14T19:28:15+09:00",
+      "generated_label": "2026-12-14 19:28 KST",
+      "headline": "배터리·전력·우주 중심의 강세와 기관 수급 개선",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:배터리:strong",
+        "산업:전력:strong",
+        "산업:우주:strong"
+      ]
+    },
     {
       "id": "2026-12-13-morning-19ec238b5e",
       "date": "2026-12-13",
@@ -1388,24 +1406,6 @@
         "산업:매크로:weak",
         "산업:조선:weak",
         "산업:화학/정유:weak"
-      ]
-    },
-    {
-      "id": "2026-11-18-intraday-97b0f0cd74",
-      "date": "2026-11-18",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-18T01:37:02+09:00",
-      "generated_label": "2026-11-18 01:37 KST",
-      "headline": "미국 증시 변동성 확대와 반도체 중심의 투자심리 위축",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥100 선물",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:데이터인프라:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
