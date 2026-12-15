@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:23:53+09:00",
+  "updated_at": "2026-12-16T04:00:49+09:00",
   "cards": [
+    {
+      "id": "2026-12-16-intraday-160a40af46",
+      "date": "2026-12-16",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-16T04:00:49+09:00",
+      "generated_label": "2026-12-16 04:00 KST",
+      "headline": "미국 증시 조정과 스테이블코인·로봇주 약세",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:스테이블코인:weak",
+        "산업:로봇:weak",
+        "산업:데이터인프라:weak"
+      ]
+    },
     {
       "id": "2026-12-16-morning-76cfff060c",
       "date": "2026-12-16",
@@ -1390,24 +1408,6 @@
         "산업:매크로:weak",
         "산업:화학/정유:weak",
         "산업:반도체:weak"
-      ]
-    },
-    {
-      "id": "2026-11-19-intraday-8956cf4594",
-      "date": "2026-11-19",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-19T01:00:30+09:00",
-      "generated_label": "2026-11-19 01:00 KST",
-      "headline": "미국 증시 선물 하락과 원자재 가격 급락에 따른 투자심리 위축",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: S&P500 선물",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로:weak",
-        "산업:반도체:weak",
-        "산업:화학/정유:weak"
       ]
     }
   ]
