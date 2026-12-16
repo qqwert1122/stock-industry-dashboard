@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T04:00:49+09:00",
+  "updated_at": "2026-12-16T11:44:23+09:00",
   "cards": [
+    {
+      "id": "2026-12-16-intraday-b10b49d584",
+      "date": "2026-12-16",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-16T11:44:23+09:00",
+      "generated_label": "2026-12-16 11:44 KST",
+      "headline": "코스피 2.9% 급락, 환율 급등에 따른 외국인 매도세 확대",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스피",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:매크로:weak",
+        "산업:반도체:weak",
+        "산업:화학/정유:strong"
+      ]
+    },
     {
       "id": "2026-12-16-intraday-160a40af46",
       "date": "2026-12-16",
@@ -1390,24 +1408,6 @@
         "산업:철강/소재:weak",
         "산업:바이오:weak",
         "산업:화학/정유:weak"
-      ]
-    },
-    {
-      "id": "2026-11-19-intraday-57224f2d50",
-      "date": "2026-11-19",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-19T01:06:11+09:00",
-      "generated_label": "2026-11-19 01:06 KST",
-      "headline": "원자재 급락과 위험자산 회피 심리 확산",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 구리 선물(HG)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로:weak",
-        "산업:화학/정유:weak",
-        "산업:반도체:weak"
       ]
     }
   ]
