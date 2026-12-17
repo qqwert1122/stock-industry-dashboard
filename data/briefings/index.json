@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:56:00+09:00",
+  "updated_at": "2026-12-18T03:47:34+09:00",
   "cards": [
+    {
+      "id": "2026-12-18-intraday-13e6a045fe",
+      "date": "2026-12-18",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-18T03:47:34+09:00",
+      "generated_label": "2026-12-18 03:47 KST",
+      "headline": "미국 증시 급반등과 반도체·데이터인프라 주도 장세",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:데이터인프라:strong",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-17-intraday-0a829891bb",
       "date": "2026-12-17",
@@ -1388,24 +1406,6 @@
       "low_signal": false,
       "session_label": "미국장",
       "gate_reason": "유의미한 변화: 이더리움",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:데이터인프라:weak",
-        "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-21-intraday-b29030ef09",
-      "date": "2026-11-21",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-21T00:43:21+09:00",
-      "generated_label": "2026-11-21 00:43 KST",
-      "headline": "미국 증시 변동성 확대와 기술주 중심의 약세",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥100 선물",
       "gemini_call_attempted": true,
       "narrative_topics": [
         "산업:반도체:weak",
