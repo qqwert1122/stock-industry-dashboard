@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T12:00:30+09:00",
+  "updated_at": "2026-12-17T14:13:04+09:00",
   "cards": [
+    {
+      "id": "2026-12-17-intraday-7a24fa5164",
+      "date": "2026-12-17",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-17T14:13:04+09:00",
+      "generated_label": "2026-12-17 14:13 KST",
+      "headline": "반도체 중심의 반등과 기관 수급의 코스피 방어",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스피",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-17-morning-849e3bee76",
       "date": "2026-12-17",
@@ -1392,24 +1409,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-11-20-intraday-73105fc67c",
-      "date": "2026-11-20",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-20T08:08:07+09:00",
-      "generated_label": "2026-11-20 08:08 KST",
-      "headline": "VIX 급등과 위험자산 회피 심리 확산",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로:weak",
-        "산업:철강/소재:weak",
-        "산업:배터리:weak"
       ]
     }
   ]
