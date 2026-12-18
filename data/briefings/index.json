@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T10:56:15+09:00",
+  "updated_at": "2026-12-18T13:40:11+09:00",
   "cards": [
+    {
+      "id": "2026-12-18-intraday-64b69ccfce",
+      "date": "2026-12-18",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-18T13:40:11+09:00",
+      "generated_label": "2026-12-18 13:40 KST",
+      "headline": "조선·건설 중심의 강세와 외국인 수급 개선",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: HD현대중공업(329180.KS)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:조선:strong",
+        "산업:건설/부동산:strong",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-18-morning-56410b273b",
       "date": "2026-12-18",
@@ -1394,23 +1412,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-11-21-morning-f5d9a71898",
-      "date": "2026-11-21",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-21T12:44:51+09:00",
-      "generated_label": "2026-11-21 12:44 KST",
-      "headline": "반도체 급락과 외국인 매도세에 코스피·코스닥 동반 위축",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
