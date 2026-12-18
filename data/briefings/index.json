@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:40:11+09:00",
+  "updated_at": "2026-12-18T19:50:11+09:00",
   "cards": [
+    {
+      "id": "2026-12-18-intraday-bc82e375b8",
+      "date": "2026-12-18",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-18T19:50:11+09:00",
+      "generated_label": "2026-12-18 19:50 KST",
+      "headline": "반도체 약세와 조선·철강 주도 흐름의 교차",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: Micron(MU)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:조선:strong",
+        "산업:철강/소재:strong"
+      ]
+    },
     {
       "id": "2026-12-18-intraday-64b69ccfce",
       "date": "2026-12-18",
@@ -1395,23 +1413,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-22-morning-371176cd16",
-      "date": "2026-11-22",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-22T11:49:15+09:00",
-      "generated_label": "2026-11-22 11:49 KST",
-      "headline": "미국 증시 급락 여파와 국내 기관의 매도 압력",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:strong"
       ]
     }
   ]
