@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T07:38:27+09:00",
+  "updated_at": "2026-12-18T10:56:15+09:00",
   "cards": [
+    {
+      "id": "2026-12-18-morning-56410b273b",
+      "date": "2026-12-18",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-18T10:56:15+09:00",
+      "generated_label": "2026-12-18 10:56 KST",
+      "headline": "코스피·코스닥 동반 상승, 외국인 수급 개선 주목",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:strong",
+        "산업:방산:strong"
+      ]
+    },
     {
       "id": "2026-12-18-intraday-6eac77f5db",
       "date": "2026-12-18",
@@ -1393,24 +1411,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-11-21-intraday-7f77816f87",
-      "date": "2026-11-21",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-21T07:27:34+09:00",
-      "generated_label": "2026-11-21 07:27 KST",
-      "headline": "VIX 급등과 글로벌 위험자산 회피 심리 확산",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로:weak",
-        "산업:건설/부동산:weak",
-        "산업:배터리:weak"
       ]
     }
   ]
