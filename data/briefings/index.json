@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:40:25+09:00",
+  "updated_at": "2026-12-21T10:49:00+09:00",
   "cards": [
+    {
+      "id": "2026-12-21-morning-6cae6a0009",
+      "date": "2026-12-21",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-21T10:49:00+09:00",
+      "generated_label": "2026-12-21 10:49 KST",
+      "headline": "외국인 순매도 전환 속 현대차·NAVER 중심의 차별화 장세",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:strong",
+        "산업:데이터인프라:strong"
+      ]
+    },
     {
       "id": "2026-12-20-morning-047590f662",
       "date": "2026-12-20",
@@ -1402,22 +1420,6 @@
         "산업:반도체:weak",
         "산업:배터리:strong",
         "산업:자동차:strong"
-      ]
-    },
-    {
-      "id": "2026-11-24-morning-6aa5384ff1",
-      "date": "2026-11-24",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-24T15:44:52+09:00",
-      "generated_label": "2026-11-24 15:44 KST",
-      "headline": "반도체 주도 흐름이 두드러집니다.",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:매크로"
       ]
     }
   ]
