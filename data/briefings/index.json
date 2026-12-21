@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:48:39+09:00",
+  "updated_at": "2026-12-21T21:47:54+09:00",
   "cards": [
+    {
+      "id": "2026-12-21-intraday-3310668b14",
+      "date": "2026-12-21",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-21T21:47:54+09:00",
+      "generated_label": "2026-12-21 21:47 KST",
+      "headline": "자동차·방산 주도 속 알루미늄 가격 급락",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 알루미늄 선물(ALI)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:자동차:strong",
+        "산업:방산:strong",
+        "산업:철강/소재:weak"
+      ]
+    },
     {
       "id": "2026-12-21-intraday-0612910a64",
       "date": "2026-12-21",
@@ -1404,22 +1422,6 @@
         "산업:반도체:weak",
         "산업:매크로:weak",
         "산업:조선:weak"
-      ]
-    },
-    {
-      "id": "2026-11-25-intraday-7da71ac63f",
-      "date": "2026-11-25",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-25T03:31:44+09:00",
-      "generated_label": "2026-11-25 03:31 KST",
-      "headline": "스테이블코인 약세 흐름이 두드러집니다.",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체"
       ]
     }
   ]
