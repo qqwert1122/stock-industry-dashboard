@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T01:30:05+09:00",
+  "updated_at": "2026-12-22T08:11:52+09:00",
   "cards": [
+    {
+      "id": "2026-12-22-intraday-8577786282",
+      "date": "2026-12-22",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-22T08:11:52+09:00",
+      "generated_label": "2026-12-22 08:11 KST",
+      "headline": "미국 선물 강세와 알루미늄 가격 하락의 교차",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 알루미늄 선물(ALI)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:철강/소재:strong",
+        "산업:매크로:strong",
+        "산업:데이터인프라:strong"
+      ]
+    },
     {
       "id": "2026-12-22-intraday-5485865863",
       "date": "2026-12-22",
@@ -1404,24 +1422,6 @@
         "산업:반도체:weak",
         "산업:매크로:weak",
         "산업:배터리:weak"
-      ]
-    },
-    {
-      "id": "2026-11-25-morning-a3705cb759",
-      "date": "2026-11-25",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-25T14:13:49+09:00",
-      "generated_label": "2026-11-25 14:13 KST",
-      "headline": "반도체 투심 급랭과 외국인 대규모 순매도",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak",
-        "산업:방산:strong"
       ]
     }
   ]
