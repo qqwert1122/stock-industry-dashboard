@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T08:11:52+09:00",
+  "updated_at": "2026-12-22T12:40:58+09:00",
   "cards": [
+    {
+      "id": "2026-12-22-morning-25b783a619",
+      "date": "2026-12-22",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-22T12:40:58+09:00",
+      "generated_label": "2026-12-22 12:40 KST",
+      "headline": "반도체 약세 속 외국인 매도 집중, 개인은 저가 매수",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:strong",
+        "산업:방산:strong"
+      ]
+    },
     {
       "id": "2026-12-22-intraday-8577786282",
       "date": "2026-12-22",
@@ -1404,24 +1422,6 @@
       "gemini_call_attempted": true,
       "narrative_topics": [
         "산업:반도체"
-      ]
-    },
-    {
-      "id": "2026-11-25-intraday-7af4a286f4",
-      "date": "2026-11-25",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-25T16:45:17+09:00",
-      "generated_label": "2026-11-25 16:45 KST",
-      "headline": "글로벌 위험자산 조정과 한국 증시 외국인 매도세",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: Brent 선물(BZ)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak",
-        "산업:배터리:weak"
       ]
     }
   ]
