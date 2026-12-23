@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T23:34:45+09:00",
+  "updated_at": "2026-12-24T05:21:59+09:00",
   "cards": [
+    {
+      "id": "2026-12-24-intraday-9658387324",
+      "date": "2026-12-24",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-24T05:21:59+09:00",
+      "generated_label": "2026-12-24 05:21 KST",
+      "headline": "미국 반도체·로봇주 동반 약세, 한국장 투자심리 위축 우려",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥100 선물",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:로봇:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-23-intraday-b512d2ebc6",
       "date": "2026-12-23",
@@ -1407,24 +1425,6 @@
         "산업:반도체:strong",
         "산업:매크로:strong",
         "산업:방산:strong"
-      ]
-    },
-    {
-      "id": "2026-11-28-intraday-66da967af6",
-      "date": "2026-11-28",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-28T09:36:36+09:00",
-      "generated_label": "2026-11-28 09:36 KST",
-      "headline": "코스피·코스닥 동반 급등, 외국인 수급 개선과 VIX 하락",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:매크로:strong",
-        "산업:철강/소재:strong"
       ]
     }
   ]
