@@ -1,7 +1,7 @@
 {
   "title": "산업별 지표 대시보드",
-  "generated_at": "2026-12-23T05:39:04+09:00",
-  "generated_label": "2026-12-23 05:39 KST",
+  "generated_at": "2026-12-23T09:55:48+09:00",
+  "generated_label": "2026-12-23 09:55 KST",
   "timezone": "Asia/Seoul",
   "industries": [
     "반도체",
@@ -22531,24 +22531,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 178300.0,
+      "value": 185200.0,
       "unit": "원",
-      "display_value": "178,300원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 185600.0,
-      "change_abs": -7300.0,
-      "change_pct": -3.933189655172409,
-      "change_abs_label": "-7,300원",
-      "change_pct_label": "-3.9%",
-      "yoy_pct": 48.70725604670558,
-      "yoy_pct_label": "+48.7%",
+      "display_value": "185,200원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 178900.0,
+      "change_abs": 6300.0,
+      "change_pct": 3.521520402459477,
+      "change_abs_label": "+6,300원",
+      "change_pct_label": "+3.5%",
+      "yoy_pct": 54.46205170975813,
+      "yoy_pct_label": "+54.5%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 270000.0
-        },
         {
           "date": "2026-09-29",
           "value": 272500.0
@@ -22783,36 +22779,40 @@
         },
         {
           "date": "2026-12-22",
-          "value": 178300.0
+          "value": 178900.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 185200.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-005930.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 65.5,
+          "to": "2026-12-23",
+          "pct": 66.4,
           "min": 2810.0,
-          "p20": 12260.0,
+          "p20": 12264.0,
           "median": 54200.0,
-          "p80": 242000.0,
+          "p80": 241600.00000000003,
           "max": 362500.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 41.1,
+          "to": "2026-12-23",
+          "pct": 42.7,
           "min": 38440.0,
-          "p20": 59520.0,
+          "p20": 59580.0,
           "median": 206000.0,
           "p80": 270000.0,
           "max": 362500.0
@@ -22825,15 +22825,15 @@
       "previous_run_value": 182150.0,
       "previous_run_display_value": "182,150원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 41.1% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 41.1% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 -7300.00원",
-        "trend_label": "직전 대비 -7300.00원",
-        "text": "현재값은 10년 범위 상위 41.1% - 중간 구간에 있습니다. 직전 대비 -7300.00원",
+        "level_label": "10년 범위 상위 42.7% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 42.7% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +6300.00원",
+        "trend_label": "직전 대비 +6300.00원",
+        "text": "현재값은 10년 범위 상위 42.7% - 중간 구간에 있습니다. 직전 대비 +6300.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -23183,24 +23183,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 1177000.0,
+      "value": 1210000.0,
       "unit": "원",
-      "display_value": "1,177,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 1247000.0,
-      "change_abs": -70000.0,
-      "change_pct": -5.613472333600644,
-      "change_abs_label": "-70,000원",
-      "change_pct_label": "-5.6%",
-      "yoy_pct": 80.79877112135176,
-      "yoy_pct_label": "+80.8%",
+      "display_value": "1,210,000원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 1182000.0,
+      "change_abs": 28000.0,
+      "change_pct": 2.368866328257191,
+      "change_abs_label": "+28,000원",
+      "change_pct_label": "+2.4%",
+      "yoy_pct": 85.86789554531491,
+      "yoy_pct_label": "+85.9%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 1768000.0
-        },
         {
           "date": "2026-09-29",
           "value": 1765000.0
@@ -23435,38 +23431,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 1177000.0
+          "value": 1182000.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1210000.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-000660.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 68.7,
+          "to": "2026-12-23",
+          "pct": 69.2,
           "min": 2835.0,
-          "p20": 26700.0,
-          "median": 93500.0,
-          "p80": 1550000.0,
+          "p20": 26720.0,
+          "median": 93800.0,
+          "p80": 1545200.0000000005,
           "max": 2919000.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 46.7,
+          "to": "2026-12-23",
+          "pct": 47.6,
           "min": 46700.0,
-          "p20": 99940.00000000003,
+          "p20": 100960.0,
           "median": 1224000.0,
-          "p80": 1814400.0,
+          "p80": 1813600.0,
           "max": 2919000.0
         }
       },
@@ -23477,15 +23477,15 @@
       "previous_run_value": 1241000.0,
       "previous_run_display_value": "1,241,000원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 46.7% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 46.7% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 -70000.00원",
-        "trend_label": "직전 대비 -70000.00원",
-        "text": "현재값은 10년 범위 상위 46.7% - 중간 구간에 있습니다. 직전 대비 -70000.00원",
+        "level_label": "10년 범위 상위 47.6% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 47.6% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +28000.00원",
+        "trend_label": "직전 대비 +28000.00원",
+        "text": "현재값은 10년 범위 상위 47.6% - 중간 구간에 있습니다. 직전 대비 +28000.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -26117,24 +26117,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 155800.0,
+      "value": 158600.0,
       "unit": "원",
-      "display_value": "155,800원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 156600.0,
-      "change_abs": -800.0,
-      "change_pct": -0.5108556832694733,
-      "change_abs_label": "-800원",
-      "change_pct_label": "-0.5%",
-      "yoy_pct": -35.75257731958763,
-      "yoy_pct_label": "-35.8%",
+      "display_value": "158,600원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 155800.0,
+      "change_abs": 2800.0,
+      "change_pct": 1.797175866495504,
+      "change_abs_label": "+2,800원",
+      "change_pct_label": "+1.8%",
+      "yoy_pct": -34.5979381443299,
+      "yoy_pct_label": "-34.6%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 197700.0
-        },
         {
           "date": "2026-09-29",
           "value": 194800.0
@@ -26370,37 +26366,41 @@
         {
           "date": "2026-12-22",
           "value": 155800.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 158600.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-035420.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 24.1,
         "all": {
-          "count": 483,
+          "count": 484,
           "from": "2002-11-01",
-          "to": "2026-12-22",
-          "pct": 39.0,
+          "to": "2026-12-23",
+          "pct": 40.2,
           "min": 1801.810546875,
-          "p20": 51803.8921875,
-          "median": 174000.0,
+          "p20": 51843.115625000006,
+          "median": 173800.0,
           "p80": 214500.0,
           "max": 439000.0
         },
         "y10": {
-          "count": 313,
+          "count": 314,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 8.1,
+          "to": "2026-12-23",
+          "pct": 10.0,
           "min": 111500.0,
-          "p20": 170240.0,
+          "p20": 170120.0,
           "median": 200500.0,
-          "p80": 223800.0,
+          "p80": 223700.0,
           "max": 439000.0
         }
       },
@@ -26411,15 +26411,15 @@
       "previous_run_value": 155650.0,
       "previous_run_display_value": "155,650원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
-        "zone": "cold",
-        "level_label": "10년 범위 상위 8.1% - 역사적 저점권",
-        "headline": "현재값은 10년 범위 상위 8.1% - 역사적 저점권에 있습니다.",
-        "detail_text": "직전 대비 -800.00원",
-        "trend_label": "직전 대비 -800.00원",
-        "text": "현재값은 10년 범위 상위 8.1% - 역사적 저점권에 있습니다. 직전 대비 -800.00원",
+        "zone": "cool",
+        "level_label": "10년 범위 상위 10.0% - 평균보다 낮은 구간",
+        "headline": "현재값은 10년 범위 상위 10.0% - 평균보다 낮은 구간에 있습니다.",
+        "detail_text": "직전 대비 +2800.00원",
+        "trend_label": "직전 대비 +2800.00원",
+        "text": "현재값은 10년 범위 상위 10.0% - 평균보다 낮은 구간에 있습니다. 직전 대비 +2800.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -27095,24 +27095,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 315000.0,
+      "value": 326000.0,
       "unit": "원",
-      "display_value": "315,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 314000.0,
-      "change_abs": 1000.0,
-      "change_pct": 0.31847133757962887,
-      "change_abs_label": "+1,000원",
-      "change_pct_label": "+0.3%",
-      "yoy_pct": 6.2394603709949426,
-      "yoy_pct_label": "+6.2%",
+      "display_value": "326,000원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 316000.0,
+      "change_abs": 10000.0,
+      "change_pct": 3.164556962025311,
+      "change_abs_label": "+10,000원",
+      "change_pct_label": "+3.2%",
+      "yoy_pct": 9.94940978077572,
+      "yoy_pct_label": "+9.9%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 354500.0
-        },
         {
           "date": "2026-09-29",
           "value": 350000.0
@@ -27347,38 +27343,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 315000.0
+          "value": 316000.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 326000.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-005380.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 73.3,
+          "to": "2026-12-23",
+          "pct": 74.0,
           "min": 10450.0,
-          "p20": 77200.0,
-          "median": 206500.0,
+          "p20": 77540.0,
+          "median": 207250.0,
           "p80": 393000.0,
           "max": 750000.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 54.5,
+          "to": "2026-12-23",
+          "pct": 55.7,
           "min": 88700.0,
-          "p20": 184380.0,
-          "median": 293000.0,
-          "p80": 490700.00000000006,
+          "p20": 184420.0,
+          "median": 293500.0,
+          "p80": 490300.0,
           "max": 750000.0
         }
       },
@@ -27389,15 +27389,15 @@
       "previous_run_value": 310000.0,
       "previous_run_display_value": "310,000원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 54.5% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 54.5% - 중간 구간에 있습니다.",
-        "detail_text": "최근 3개 관측치 연속 상승, 직전 대비 +1000.00원",
-        "trend_label": "최근 3개 관측치 연속 상승, 직전 대비 +1000.00원",
-        "text": "현재값은 10년 범위 상위 54.5% - 중간 구간에 있습니다. 최근 3개 관측치 연속 상승, 직전 대비 +1000.00원",
+        "level_label": "10년 범위 상위 55.7% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 55.7% - 중간 구간에 있습니다.",
+        "detail_text": "최근 4개 관측치 연속 상승, 직전 대비 +10000.00원",
+        "trend_label": "최근 4개 관측치 연속 상승, 직전 대비 +10000.00원",
+        "text": "현재값은 10년 범위 상위 55.7% - 중간 구간에 있습니다. 최근 4개 관측치 연속 상승, 직전 대비 +10000.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -27747,24 +27747,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 350500.0,
+      "value": 358000.0,
       "unit": "원",
-      "display_value": "350,500원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 352000.0,
-      "change_abs": -1500.0,
-      "change_pct": -0.42613636363636465,
-      "change_abs_label": "-1,500원",
-      "change_pct_label": "-0.4%",
-      "yoy_pct": -2.908587257617734,
-      "yoy_pct_label": "-2.9%",
+      "display_value": "358,000원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 350500.0,
+      "change_abs": 7500.0,
+      "change_pct": 2.1398002853067144,
+      "change_abs_label": "+7,500원",
+      "change_pct_label": "+2.1%",
+      "yoy_pct": -0.8310249307479256,
+      "yoy_pct_label": "-0.8%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 364000.0
-        },
         {
           "date": "2026-09-29",
           "value": 352500.0
@@ -28000,37 +27996,41 @@
         {
           "date": "2026-12-22",
           "value": 350500.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 358000.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-373220.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
-      "fetch_status": "no_new_data",
-      "fetch_status_label": "신규 데이터 없음",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
+      "fetch_status": "success",
+      "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 4.9,
         "all": {
-          "count": 396,
+          "count": 397,
           "from": "2022-01-24",
-          "to": "2026-12-22",
-          "pct": 23.5,
+          "to": "2026-12-23",
+          "pct": 31.5,
           "min": 268000.0,
           "p20": 346000.0,
-          "median": 389750.0,
-          "p80": 455000.0,
+          "median": 389500.0,
+          "p80": 454900.0,
           "max": 624000.0
         },
         "y10": {
-          "count": 396,
+          "count": 397,
           "from": "2022-01-24",
-          "to": "2026-12-22",
-          "pct": 23.5,
+          "to": "2026-12-23",
+          "pct": 31.5,
           "min": 268000.0,
           "p20": 346000.0,
-          "median": 389750.0,
-          "p80": 455000.0,
+          "median": 389500.0,
+          "p80": 454900.0,
           "max": 624000.0
         }
       },
@@ -28041,15 +28041,15 @@
       "previous_run_value": 352500.0,
       "previous_run_display_value": "352,500원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
-        "zone": "cool",
-        "level_label": "10년 범위 상위 23.5% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 23.5% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "최근 4개 관측치 연속 하락, 직전 대비 -1500.00원",
-        "trend_label": "최근 4개 관측치 연속 하락, 직전 대비 -1500.00원",
-        "text": "현재값은 10년 범위 상위 23.5% - 평균보다 낮은 구간에 있습니다. 최근 4개 관측치 연속 하락, 직전 대비 -1500.00원",
+        "zone": "neutral",
+        "level_label": "10년 범위 상위 31.5% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 31.5% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +7500.00원",
+        "trend_label": "직전 대비 +7500.00원",
+        "text": "현재값은 10년 범위 상위 31.5% - 중간 구간에 있습니다. 직전 대비 +7500.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -29051,24 +29051,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 279500.0,
+      "value": 284500.0,
       "unit": "원",
-      "display_value": "279,500원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 276000.0,
-      "change_abs": 3500.0,
-      "change_pct": 1.26811594202898,
-      "change_abs_label": "+3,500원",
-      "change_pct_label": "+1.3%",
-      "yoy_pct": -44.54365079365079,
-      "yoy_pct_label": "-44.5%",
+      "display_value": "284,500원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 280000.0,
+      "change_abs": 4500.0,
+      "change_pct": 1.6071428571428514,
+      "change_abs_label": "+4,500원",
+      "change_pct_label": "+1.6%",
+      "yoy_pct": -43.551587301587304,
+      "yoy_pct_label": "-43.6%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 442000.0
-        },
         {
           "date": "2026-09-29",
           "value": 429000.0
@@ -29303,37 +29299,41 @@
         },
         {
           "date": "2026-12-22",
-          "value": 279500.0
+          "value": 280000.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 284500.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-329180.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 5.3,
         "all": {
-          "count": 415,
+          "count": 416,
           "from": "2021-09-13",
-          "to": "2026-12-22",
-          "pct": 49.8,
+          "to": "2026-12-23",
+          "pct": 50.4,
           "min": 91500.0,
           "p20": 119900.0,
-          "median": 280000.0,
+          "median": 281750.0,
           "p80": 510000.0,
           "max": 745000.0
         },
         "y10": {
-          "count": 415,
+          "count": 416,
           "from": "2021-09-13",
-          "to": "2026-12-22",
-          "pct": 49.8,
+          "to": "2026-12-23",
+          "pct": 50.4,
           "min": 91500.0,
           "p20": 119900.0,
-          "median": 280000.0,
+          "median": 281750.0,
           "p80": 510000.0,
           "max": 745000.0
         }
@@ -29345,15 +29345,15 @@
       "previous_run_value": 278000.0,
       "previous_run_display_value": "278,000원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 49.8% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 49.8% - 중간 구간에 있습니다.",
-        "detail_text": "최근 3개 관측치 연속 상승, 직전 대비 +3500.00원",
-        "trend_label": "최근 3개 관측치 연속 상승, 직전 대비 +3500.00원",
-        "text": "현재값은 10년 범위 상위 49.8% - 중간 구간에 있습니다. 최근 3개 관측치 연속 상승, 직전 대비 +3500.00원",
+        "level_label": "10년 범위 상위 50.4% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 50.4% - 중간 구간에 있습니다.",
+        "detail_text": "최근 4개 관측치 연속 상승, 직전 대비 +4500.00원",
+        "trend_label": "최근 4개 관측치 연속 상승, 직전 대비 +4500.00원",
+        "text": "현재값은 10년 범위 상위 50.4% - 중간 구간에 있습니다. 최근 4개 관측치 연속 상승, 직전 대비 +4500.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -29703,24 +29703,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 274000.0,
+      "value": 283500.0,
       "unit": "원",
-      "display_value": "274,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "283,500원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": 273500.0,
-      "change_abs": 500.0,
-      "change_pct": 0.1828153564899404,
-      "change_abs_label": "+500원",
-      "change_pct_label": "+0.2%",
-      "yoy_pct": -10.163934426229504,
-      "yoy_pct_label": "-10.2%",
+      "change_abs": 10000.0,
+      "change_pct": 3.656307129798897,
+      "change_abs_label": "+10,000원",
+      "change_pct_label": "+3.7%",
+      "yoy_pct": -7.049180327868854,
+      "yoy_pct_label": "-7.0%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 316500.0
-        },
         {
           "date": "2026-09-29",
           "value": 304000.0
@@ -29955,37 +29951,41 @@
         },
         {
           "date": "2026-12-22",
-          "value": 274000.0
+          "value": 273500.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 283500.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-005490.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 35.5,
+          "to": "2026-12-23",
+          "pct": 40.2,
           "min": 66100.0,
           "p20": 227000.0,
-          "median": 308000.0,
+          "median": 307750.0,
           "p80": 385000.0,
           "max": 673000.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 24.1,
+          "to": "2026-12-23",
+          "pct": 31.8,
           "min": 161000.0,
-          "p20": 269200.0,
-          "median": 314750.0,
+          "p20": 269300.0,
+          "median": 314500.0,
           "p80": 368000.0,
           "max": 642000.0
         }
@@ -29997,15 +29997,15 @@
       "previous_run_value": 274500.0,
       "previous_run_display_value": "274,500원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
-        "zone": "cool",
-        "level_label": "10년 범위 상위 24.1% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 24.1% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "직전 대비 +500.00원",
-        "trend_label": "직전 대비 +500.00원",
-        "text": "현재값은 10년 범위 상위 24.1% - 평균보다 낮은 구간에 있습니다. 직전 대비 +500.00원",
+        "zone": "neutral",
+        "level_label": "10년 범위 상위 31.8% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 31.8% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +10000.00원",
+        "trend_label": "직전 대비 +10000.00원",
+        "text": "현재값은 10년 범위 상위 31.8% - 중간 구간에 있습니다. 직전 대비 +10000.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -30355,24 +30355,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 267000.0,
+      "value": 269000.0,
       "unit": "원",
-      "display_value": "267,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 265500.0,
-      "change_abs": 1500.0,
-      "change_pct": 0.5649717514124353,
-      "change_abs_label": "+1,500원",
-      "change_pct_label": "+0.6%",
-      "yoy_pct": -19.819819819819816,
-      "yoy_pct_label": "-19.8%",
+      "display_value": "269,000원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 266500.0,
+      "change_abs": 2500.0,
+      "change_pct": 0.9380863039399667,
+      "change_abs_label": "+2,500원",
+      "change_pct_label": "+0.9%",
+      "yoy_pct": -19.21921921921922,
+      "yoy_pct_label": "-19.2%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 262500.0
-        },
         {
           "date": "2026-09-29",
           "value": 250000.0
@@ -30607,38 +30603,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 267000.0
+          "value": 266500.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 269000.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-051910.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
-      "fetch_status": "no_new_data",
-      "fetch_status_label": "신규 데이터 없음",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
+      "fetch_status": "success",
+      "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 25.6,
         "all": {
-          "count": 476,
+          "count": 477,
           "from": "2001-05-01",
-          "to": "2026-12-22",
-          "pct": 46.3,
+          "to": "2026-12-23",
+          "pct": 47.8,
           "min": 13700.0,
-          "p20": 139500.0,
+          "p20": 139900.0,
           "median": 273000.0,
-          "p80": 368000.0,
+          "p80": 367900.0,
           "max": 932000.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 31.4,
+          "to": "2026-12-23",
+          "pct": 33.6,
           "min": 192600.0,
-          "p20": 254400.0,
-          "median": 305250.0,
-          "p80": 400500.0000000001,
+          "p20": 254600.0,
+          "median": 305000.0,
+          "p80": 399500.0,
           "max": 932000.0
         }
       },
@@ -30649,15 +30649,15 @@
       "previous_run_value": 267500.0,
       "previous_run_display_value": "267,500원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 31.4% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 31.4% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 +1500.00원",
-        "trend_label": "직전 대비 +1500.00원",
-        "text": "현재값은 10년 범위 상위 31.4% - 중간 구간에 있습니다. 직전 대비 +1500.00원",
+        "level_label": "10년 범위 상위 33.6% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 33.6% - 중간 구간에 있습니다.",
+        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +2500.00원",
+        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +2500.00원",
+        "text": "현재값은 10년 범위 상위 33.6% - 중간 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +2500.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -31007,24 +31007,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 140500.0,
+      "value": 144200.0,
       "unit": "원",
-      "display_value": "140,500원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 140200.0,
-      "change_abs": 300.0,
-      "change_pct": 0.21398002853068032,
-      "change_abs_label": "+300원",
-      "change_pct_label": "+0.2%",
-      "yoy_pct": 12.670408981555736,
-      "yoy_pct_label": "+12.7%",
+      "display_value": "144,200원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 140100.0,
+      "change_abs": 4100.0,
+      "change_pct": 2.9264810849393363,
+      "change_abs_label": "+4,100원",
+      "change_pct_label": "+2.9%",
+      "yoy_pct": 15.637530072173211,
+      "yoy_pct_label": "+15.6%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 174200.0
-        },
         {
           "date": "2026-09-29",
           "value": 173500.0
@@ -31259,38 +31255,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 140500.0
+          "value": 140100.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 144200.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-105560.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 25.0,
         "all": {
-          "count": 468,
+          "count": 469,
           "from": "2002-01-01",
-          "to": "2026-12-22",
-          "pct": 62.9,
+          "to": "2026-12-23",
+          "pct": 63.6,
           "min": 28764.619140625,
-          "p20": 41430.0,
+          "p20": 41470.0,
           "median": 62616.85546875,
-          "p80": 158960.0,
+          "p80": 158940.0,
           "max": 186200.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 39.8,
+          "to": "2026-12-23",
+          "pct": 41.0,
           "min": 33950.0,
-          "p20": 54140.0,
-          "median": 151850.0,
-          "p80": 166520.0,
+          "p20": 54160.0,
+          "median": 151800.0,
+          "p80": 166480.0,
           "max": 186200.0
         }
       },
@@ -31301,15 +31301,15 @@
       "previous_run_value": 139500.0,
       "previous_run_display_value": "139,500원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 39.8% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 39.8% - 중간 구간에 있습니다.",
-        "detail_text": "최근 5개 관측치 연속 상승, 직전 대비 +300.00원",
-        "trend_label": "최근 5개 관측치 연속 상승, 직전 대비 +300.00원",
-        "text": "현재값은 10년 범위 상위 39.8% - 중간 구간에 있습니다. 최근 5개 관측치 연속 상승, 직전 대비 +300.00원",
+        "level_label": "10년 범위 상위 41.0% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 41.0% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +4100.00원",
+        "trend_label": "직전 대비 +4100.00원",
+        "text": "현재값은 10년 범위 상위 41.0% - 중간 구간에 있습니다. 직전 대비 +4100.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -31659,24 +31659,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 84100.0,
+      "value": 90600.0,
       "unit": "원",
-      "display_value": "84,100원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "90,600원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": 84200.0,
-      "change_abs": -100.0,
-      "change_pct": -0.11876484560570111,
-      "change_abs_label": "-100원",
-      "change_pct_label": "-0.1%",
-      "yoy_pct": 19.971469329529246,
-      "yoy_pct_label": "+20.0%",
+      "change_abs": 6400.0,
+      "change_pct": 7.600950118764849,
+      "change_abs_label": "+6,400원",
+      "change_pct_label": "+7.6%",
+      "yoy_pct": 29.243937232524964,
+      "yoy_pct_label": "+29.2%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 124600.0
-        },
         {
           "date": "2026-09-29",
           "value": 117000.0
@@ -31911,38 +31907,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 84100.0
+          "value": 84200.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 90600.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-000720.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 65.3,
+          "to": "2026-12-23",
+          "pct": 69.0,
           "min": 7140.0,
-          "p20": 36800.0,
-          "median": 64500.0,
-          "p80": 114400.0,
+          "p20": 36920.0,
+          "median": 64750.0,
+          "p80": 114360.0,
           "max": 226054.234375
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 48.8,
+          "to": "2026-12-23",
+          "pct": 51.4,
           "min": 25400.0,
-          "p20": 42240.0,
-          "median": 84650.0,
-          "p80": 128440.0,
+          "p20": 42260.0,
+          "median": 84700.0,
+          "p80": 128360.0,
           "max": 188700.0
         }
       },
@@ -31953,15 +31953,15 @@
       "previous_run_value": 84100.0,
       "previous_run_display_value": "84,100원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 48.8% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 48.8% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 -100.00원",
-        "trend_label": "직전 대비 -100.00원",
-        "text": "현재값은 10년 범위 상위 48.8% - 중간 구간에 있습니다. 직전 대비 -100.00원",
+        "level_label": "10년 범위 상위 51.4% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 51.4% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +6400.00원",
+        "trend_label": "직전 대비 +6400.00원",
+        "text": "현재값은 10년 범위 상위 51.4% - 중간 구간에 있습니다. 직전 대비 +6400.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -32311,24 +32311,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 727000.0,
+      "value": 754000.0,
       "unit": "원",
-      "display_value": "727,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 699000.0,
+      "display_value": "754,000원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 726000.0,
       "change_abs": 28000.0,
-      "change_pct": 4.00572246065809,
+      "change_pct": 3.8567493112947604,
       "change_abs_label": "+28,000원",
-      "change_pct_label": "+4.0%",
-      "yoy_pct": -22.741764080765147,
-      "yoy_pct_label": "-22.7%",
+      "change_pct_label": "+3.9%",
+      "yoy_pct": -19.872476089266733,
+      "yoy_pct_label": "-19.9%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 1034000.0
-        },
         {
           "date": "2026-09-29",
           "value": 1012000.0
@@ -32563,37 +32559,41 @@
         },
         {
           "date": "2026-12-22",
-          "value": 727000.0
+          "value": 726000.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 754000.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-012450.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 68.3,
+          "to": "2026-12-23",
+          "pct": 69.2,
           "min": 3149.021240234375,
-          "p20": 31268.060546875,
-          "median": 81085.9140625,
-          "p80": 1023000.0,
+          "p20": 31301.38359375,
+          "median": 81419.140625,
+          "p80": 1022600.0,
           "max": 1530000.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 46.0,
+          "to": "2026-12-23",
+          "pct": 47.6,
           "min": 22826.240234375,
-          "p20": 54782.975000000006,
-          "median": 804500.0,
+          "p20": 55016.2359375,
+          "median": 799000.0,
           "p80": 1122000.0,
           "max": 1530000.0
         }
@@ -32605,15 +32605,15 @@
       "previous_run_value": 698000.0,
       "previous_run_display_value": "698,000원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 46.0% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 46.0% - 중간 구간에 있습니다.",
-        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +28000.00원",
-        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +28000.00원",
-        "text": "현재값은 10년 범위 상위 46.0% - 중간 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +28000.00원",
+        "level_label": "10년 범위 상위 47.6% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 47.6% - 중간 구간에 있습니다.",
+        "detail_text": "최근 3개 관측치 연속 상승, 직전 대비 +28000.00원",
+        "trend_label": "최근 3개 관측치 연속 상승, 직전 대비 +28000.00원",
+        "text": "현재값은 10년 범위 상위 47.6% - 중간 구간에 있습니다. 최근 3개 관측치 연속 상승, 직전 대비 +28000.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -33615,24 +33615,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 26200.0,
+      "value": 26750.0,
       "unit": "원",
-      "display_value": "26,200원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 27150.0,
-      "change_abs": -950.0,
-      "change_pct": -3.4990791896869267,
-      "change_abs_label": "-950원",
-      "change_pct_label": "-3.5%",
-      "yoy_pct": -44.49152542372882,
-      "yoy_pct_label": "-44.5%",
+      "display_value": "26,750원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 26250.0,
+      "change_abs": 500.0,
+      "change_pct": 1.904761904761898,
+      "change_abs_label": "+500원",
+      "change_pct_label": "+1.9%",
+      "yoy_pct": -43.32627118644068,
+      "yoy_pct_label": "-43.3%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 30700.0
-        },
         {
           "date": "2026-09-29",
           "value": 30100.0
@@ -33867,38 +33863,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 26200.0
+          "value": 26250.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 26750.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-015760.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 30.1,
+          "to": "2026-12-23",
+          "pct": 31.6,
           "min": 16750.0,
-          "p20": 23650.0,
-          "median": 30750.0,
-          "p80": 39100.0,
+          "p20": 23690.000000000004,
+          "median": 30725.0,
+          "p80": 39090.0,
           "max": 62900.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 28.0,
+          "to": "2026-12-23",
+          "pct": 29.6,
           "min": 16750.0,
-          "p20": 24820.0,
-          "median": 30925.0,
-          "p80": 38730.0,
+          "p20": 24830.0,
+          "median": 30850.0,
+          "p80": 38720.0,
           "max": 58500.0
         }
       },
@@ -33909,15 +33909,15 @@
       "previous_run_value": 27300.0,
       "previous_run_display_value": "27,300원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "cool",
-        "level_label": "10년 범위 상위 28.0% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 28.0% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "직전 대비 -950.00원",
-        "trend_label": "직전 대비 -950.00원",
-        "text": "현재값은 10년 범위 상위 28.0% - 평균보다 낮은 구간에 있습니다. 직전 대비 -950.00원",
+        "level_label": "10년 범위 상위 29.6% - 평균보다 낮은 구간",
+        "headline": "현재값은 10년 범위 상위 29.6% - 평균보다 낮은 구간에 있습니다.",
+        "detail_text": "직전 대비 +500.00원",
+        "trend_label": "직전 대비 +500.00원",
+        "text": "현재값은 10년 범위 상위 29.6% - 평균보다 낮은 구간에 있습니다. 직전 대비 +500.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -34267,24 +34267,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 56700.0,
+      "value": 58300.0,
       "unit": "원",
-      "display_value": "56,700원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 58100.0,
-      "change_abs": -1400.0,
-      "change_pct": -2.409638554216864,
-      "change_abs_label": "-1,400원",
-      "change_pct_label": "-2.4%",
-      "yoy_pct": -29.38978829389788,
-      "yoy_pct_label": "-29.4%",
+      "display_value": "58,300원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 57100.0,
+      "change_abs": 1200.0,
+      "change_pct": 2.1015761821365997,
+      "change_abs_label": "+1,200원",
+      "change_pct_label": "+2.1%",
+      "yoy_pct": -27.397260273972602,
+      "yoy_pct_label": "-27.4%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 69400.0
-        },
         {
           "date": "2026-09-29",
           "value": 68500.0
@@ -34519,38 +34515,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 56700.0
+          "value": 57100.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 58300.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-454910.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 3.2,
         "all": {
-          "count": 308,
+          "count": 309,
           "from": "2023-10-02",
-          "to": "2026-12-22",
-          "pct": 18.0,
+          "to": "2026-12-23",
+          "pct": 20.6,
           "min": 32300.0,
-          "p20": 58140.0,
+          "p20": 58160.0,
           "median": 70400.0,
-          "p80": 91560.0,
+          "p80": 91540.0,
           "max": 166700.0
         },
         "y10": {
-          "count": 308,
+          "count": 309,
           "from": "2023-10-02",
-          "to": "2026-12-22",
-          "pct": 18.0,
+          "to": "2026-12-23",
+          "pct": 20.6,
           "min": 32300.0,
-          "p20": 58140.0,
+          "p20": 58160.0,
           "median": 70400.0,
-          "p80": 91560.0,
+          "p80": 91540.0,
           "max": 166700.0
         }
       },
@@ -34561,15 +34561,15 @@
       "previous_run_value": 58900.0,
       "previous_run_display_value": "58,900원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "cool",
-        "level_label": "10년 범위 상위 18.0% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 18.0% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "직전 대비 -1400.00원",
-        "trend_label": "직전 대비 -1400.00원",
-        "text": "현재값은 10년 범위 상위 18.0% - 평균보다 낮은 구간에 있습니다. 직전 대비 -1400.00원",
+        "level_label": "10년 범위 상위 20.6% - 평균보다 낮은 구간",
+        "headline": "현재값은 10년 범위 상위 20.6% - 평균보다 낮은 구간에 있습니다.",
+        "detail_text": "직전 대비 +1200.00원",
+        "trend_label": "직전 대비 +1200.00원",
+        "text": "현재값은 10년 범위 상위 20.6% - 평균보다 낮은 구간에 있습니다. 직전 대비 +1200.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -34919,24 +34919,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 95300.0,
+      "value": 94200.0,
       "unit": "원",
-      "display_value": "95,300원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 94800.0,
-      "change_abs": 500.0,
-      "change_pct": 0.527426160337563,
-      "change_abs_label": "+500원",
-      "change_pct_label": "+0.5%",
-      "yoy_pct": 38.92128279883382,
-      "yoy_pct_label": "+38.9%",
+      "display_value": "94,200원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 95300.0,
+      "change_abs": -1100.0,
+      "change_pct": -1.1542497376705096,
+      "change_abs_label": "-1,100원",
+      "change_pct_label": "-1.2%",
+      "yoy_pct": 37.31778425655976,
+      "yoy_pct_label": "+37.3%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 80000.0
-        },
         {
           "date": "2026-09-29",
           "value": 78900.0
@@ -35172,37 +35168,41 @@
         {
           "date": "2026-12-22",
           "value": 95300.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 94200.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-099320.KQ",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 18.5,
         "all": {
-          "count": 390,
+          "count": 391,
           "from": "2008-07-01",
-          "to": "2026-12-22",
-          "pct": 85.3,
+          "to": "2026-12-23",
+          "pct": 84.3,
           "min": 5750.0,
           "p20": 12900.0,
-          "median": 50450.0,
-          "p80": 83220.00000000003,
+          "median": 50700.0,
+          "p80": 83700.0,
           "max": 196500.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 80.0,
+          "to": "2026-12-23",
+          "pct": 78.7,
           "min": 11350.0,
-          "p20": 31220.000000000007,
-          "median": 68000.0,
-          "p80": 95100.00000000001,
+          "p20": 31330.0,
+          "median": 68600.0,
+          "p80": 95000.0,
           "max": 196500.0
         }
       },
@@ -35213,15 +35213,15 @@
       "previous_run_value": 94900.0,
       "previous_run_display_value": "94,900원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "warm",
-        "level_label": "10년 범위 상위 80.0% - 평균보다 높은 구간",
-        "headline": "현재값은 10년 범위 상위 80.0% - 평균보다 높은 구간에 있습니다.",
-        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +500.00원",
-        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +500.00원",
-        "text": "현재값은 10년 범위 상위 80.0% - 평균보다 높은 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +500.00원",
+        "level_label": "10년 범위 상위 78.7% - 평균보다 높은 구간",
+        "headline": "현재값은 10년 범위 상위 78.7% - 평균보다 높은 구간에 있습니다.",
+        "detail_text": "직전 대비 -1100.00원",
+        "trend_label": "직전 대비 -1100.00원",
+        "text": "현재값은 10년 범위 상위 78.7% - 평균보다 높은 구간에 있습니다. 직전 대비 -1100.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -35571,24 +35571,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 1403000.0,
+      "value": 1429000.0,
       "unit": "원",
-      "display_value": "1,403,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 1365000.0,
-      "change_abs": 38000.0,
-      "change_pct": 2.783882783882774,
-      "change_abs_label": "+38,000원",
-      "change_pct_label": "+2.8%",
-      "yoy_pct": -17.227138643067853,
-      "yoy_pct_label": "-17.2%",
+      "display_value": "1,429,000원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 1405000.0,
+      "change_abs": 24000.0,
+      "change_pct": 1.708185053380773,
+      "change_abs_label": "+24,000원",
+      "change_pct_label": "+1.7%",
+      "yoy_pct": -15.693215339233035,
+      "yoy_pct_label": "-15.7%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 1390559.25
-        },
         {
           "date": "2026-09-29",
           "value": 1375660.375
@@ -35823,38 +35819,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 1403000.0
+          "value": 1405000.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1429000.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-207940.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 10.1,
         "all": {
-          "count": 289,
+          "count": 290,
           "from": "2016-12-01",
-          "to": "2026-12-22",
-          "pct": 58.7,
+          "to": "2026-12-23",
+          "pct": 66.7,
           "min": 229729.34375,
-          "p20": 1178545.7,
-          "median": 1375000.0,
-          "p80": 1501469.05,
+          "p20": 1178810.0999999999,
+          "median": 1375330.1875,
+          "p80": 1501234.525,
           "max": 1877331.375
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 58.5,
+          "to": "2026-12-23",
+          "pct": 66.6,
           "min": 244943.21875,
-          "p20": 1180244.7,
-          "median": 1375330.1875,
-          "p80": 1501703.5750000002,
+          "p20": 1180829.7999999998,
+          "median": 1375660.375,
+          "p80": 1501469.05,
           "max": 1877331.375
         }
       },
@@ -35865,15 +35865,15 @@
       "previous_run_value": 1363000.0,
       "previous_run_display_value": "1,363,000원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 58.5% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 58.5% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 +38000.00원",
-        "trend_label": "직전 대비 +38000.00원",
-        "text": "현재값은 10년 범위 상위 58.5% - 중간 구간에 있습니다. 직전 대비 +38000.00원",
+        "level_label": "10년 범위 상위 66.6% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 66.6% - 중간 구간에 있습니다.",
+        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +24000.00원",
+        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +24000.00원",
+        "text": "현재값은 10년 범위 상위 66.6% - 중간 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +24000.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -36223,24 +36223,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 440000.0,
+      "value": 444250.0,
       "unit": "원",
-      "display_value": "440,000원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 470000.0,
-      "change_abs": -30000.0,
-      "change_pct": -6.382978723404253,
-      "change_abs_label": "-30,000원",
-      "change_pct_label": "-6.4%",
-      "yoy_pct": 63.26530612244898,
-      "yoy_pct_label": "+63.3%",
+      "display_value": "444,250원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 441000.0,
+      "change_abs": 3250.0,
+      "change_pct": 0.7369614512471756,
+      "change_abs_label": "+3,250원",
+      "change_pct_label": "+0.7%",
+      "yoy_pct": 64.84230055658627,
+      "yoy_pct_label": "+64.8%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 533000.0
-        },
         {
           "date": "2026-09-29",
           "value": 511000.0
@@ -36475,36 +36471,40 @@
         },
         {
           "date": "2026-12-22",
-          "value": 440000.0
+          "value": 441000.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 444250.0
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-006400.KS",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.9,
         "all": {
-          "count": 491,
+          "count": 492,
           "from": "2000-02-01",
-          "to": "2026-12-22",
-          "pct": 60.9,
+          "to": "2026-12-23",
+          "pct": 61.5,
           "min": 32900.0,
-          "p20": 104500.0,
-          "median": 240500.0,
-          "p80": 538000.0,
+          "p20": 104700.0,
+          "median": 244000.0,
+          "p80": 537200.0,
           "max": 793000.0
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 33.3,
+          "to": "2026-12-23",
+          "pct": 34.4,
           "min": 115500.0,
-          "p20": 355800.0,
+          "p20": 356700.0,
           "median": 481000.0,
           "p80": 591000.0,
           "max": 793000.0
@@ -36517,15 +36517,15 @@
       "previous_run_value": 469500.0,
       "previous_run_display_value": "469,500원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 33.3% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 33.3% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 -30000.00원",
-        "trend_label": "직전 대비 -30000.00원",
-        "text": "현재값은 10년 범위 상위 33.3% - 중간 구간에 있습니다. 직전 대비 -30000.00원",
+        "level_label": "10년 범위 상위 34.4% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 34.4% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +3250.00원",
+        "trend_label": "직전 대비 +3250.00원",
+        "text": "현재값은 10년 범위 상위 34.4% - 중간 구간에 있습니다. 직전 대비 +3250.00원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -36875,19 +36875,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 84.44000244140625,
+      "value": 84.31999969482422,
       "unit": "$",
-      "display_value": "$84.44",
+      "display_value": "$84.32",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 81.94000244140625,
-      "change_abs": 2.5,
-      "change_pct": 3.051012845389778,
-      "change_abs_label": "$+2.50",
-      "change_pct_label": "+3.1%",
-      "yoy_pct": 47.05678358428489,
-      "yoy_pct_label": "+47.1%",
+      "change_abs": 2.3799972534179688,
+      "change_pct": 2.904560876868234,
+      "change_abs_label": "$+2.38",
+      "change_pct_label": "+2.9%",
+      "yoy_pct": 46.847792378417985,
+      "yoy_pct_label": "+46.8%",
       "history": [
         {
           "date": "2026-10-13",
@@ -37127,14 +37127,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 84.44000244140625
+          "value": 84.31999969482422
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-CL=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -37143,7 +37143,7 @@
           "count": 465,
           "from": "2000-09-01",
           "to": "2026-12-22",
-          "pct": 59.2,
+          "pct": 59.0,
           "min": 18.84000015258789,
           "p20": 54.96599884033204,
           "median": 81.51000213623047,
@@ -37154,7 +37154,7 @@
           "count": 298,
           "from": "2017-02-01",
           "to": "2026-12-22",
-          "pct": 53.2,
+          "pct": 52.9,
           "min": 18.84000015258789,
           "p20": 69.60400085449218,
           "median": 83.57999801635742,
@@ -37173,11 +37173,11 @@
       "freshness_due_at": "2026-12-29",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 53.2% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 53.2% - 중간 구간에 있습니다.",
-        "detail_text": "최근 3개 관측치 연속 상승, 직전 대비 +2.50$",
-        "trend_label": "최근 3개 관측치 연속 상승, 직전 대비 +2.50$",
-        "text": "현재값은 10년 범위 상위 53.2% - 중간 구간에 있습니다. 최근 3개 관측치 연속 상승, 직전 대비 +2.50$",
+        "level_label": "10년 범위 상위 52.9% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 52.9% - 중간 구간에 있습니다.",
+        "detail_text": "최근 3개 관측치 연속 상승, 직전 대비 +2.38$",
+        "trend_label": "최근 3개 관측치 연속 상승, 직전 대비 +2.38$",
+        "text": "현재값은 10년 범위 상위 52.9% - 중간 구간에 있습니다. 최근 3개 관측치 연속 상승, 직전 대비 +2.38$",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -37201,19 +37201,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 91.37000274658203,
+      "value": 91.30999755859375,
       "unit": "$",
-      "display_value": "$91.37",
+      "display_value": "$91.31",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 90.61000061035156,
-      "change_abs": 0.7600021362304688,
-      "change_pct": 0.8387618707770272,
-      "change_abs_label": "$+0.76",
+      "change_abs": 0.6999969482421875,
+      "change_pct": 0.7725382888499999,
+      "change_abs_label": "$+0.70",
       "change_pct_label": "+0.8%",
-      "yoy_pct": 50.156129889536146,
-      "yoy_pct_label": "+50.2%",
+      "yoy_pct": 50.057518238767074,
+      "yoy_pct_label": "+50.1%",
       "history": [
         {
           "date": "2026-10-13",
@@ -37453,14 +37453,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 91.37000274658203
+          "value": 91.30999755859375
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-BZ=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -37501,9 +37501,9 @@
         "zone": "neutral",
         "level_label": "10년 범위 상위 52.4% - 중간 구간",
         "headline": "현재값은 10년 범위 상위 52.4% - 중간 구간에 있습니다.",
-        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +0.76$",
-        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +0.76$",
-        "text": "현재값은 10년 범위 상위 52.4% - 중간 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +0.76$",
+        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +0.70$",
+        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +0.70$",
+        "text": "현재값은 10년 범위 상위 52.4% - 중간 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +0.70$",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -37527,19 +37527,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 5.4704999923706055,
+      "value": 5.484499931335449,
       "unit": "$",
-      "display_value": "$5.47",
+      "display_value": "$5.48",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 5.415999889373779,
-      "change_abs": 0.05450010299682617,
-      "change_pct": 1.006279617984407,
-      "change_abs_label": "$+0.05",
-      "change_pct_label": "+1.0%",
-      "yoy_pct": -2.833039410802063,
-      "yoy_pct_label": "-2.8%",
+      "change_abs": 0.06850004196166992,
+      "change_pct": 1.2647718493507876,
+      "change_abs_label": "$+0.07",
+      "change_pct_label": "+1.3%",
+      "yoy_pct": -2.5843726491632135,
+      "yoy_pct_label": "-2.6%",
       "history": [
         {
           "date": "2026-10-13",
@@ -37779,14 +37779,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 5.4704999923706055
+          "value": 5.484499931335449
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-HG=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -37795,7 +37795,7 @@
           "count": 465,
           "from": "2000-09-01",
           "to": "2026-12-22",
-          "pct": 58.2,
+          "pct": 58.6,
           "min": 0.621999979019165,
           "p20": 2.6401999473571776,
           "median": 4.300000190734863,
@@ -37806,7 +37806,7 @@
           "count": 298,
           "from": "2017-02-01",
           "to": "2026-12-22",
-          "pct": 34.7,
+          "pct": 35.4,
           "min": 2.3540000915527344,
           "p20": 4.034300041198731,
           "median": 6.108999967575073,
@@ -37825,11 +37825,11 @@
       "freshness_due_at": "2026-12-29",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 34.7% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 34.7% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 +0.05$",
-        "trend_label": "직전 대비 +0.05$",
-        "text": "현재값은 10년 범위 상위 34.7% - 중간 구간에 있습니다. 직전 대비 +0.05$",
+        "level_label": "10년 범위 상위 35.4% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 35.4% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +0.07$",
+        "trend_label": "직전 대비 +0.07$",
+        "text": "현재값은 10년 범위 상위 35.4% - 중간 구간에 있습니다. 직전 대비 +0.07$",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -38112,9 +38112,9 @@
       "note": "",
       "history_key": "equity-ALI=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
-      "fetch_status": "success",
-      "fetch_status_label": "업데이트됨",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
+      "fetch_status": "no_new_data",
+      "fetch_status_label": "신규 데이터 없음",
       "percentiles": {
         "span_years": 12.5,
         "all": {
@@ -38179,24 +38179,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 5159.169921875,
+      "value": 5304.56982421875,
       "unit": "지수",
-      "display_value": "5,159.2 지수",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "5,304.6 지수",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": 5290.33984375,
-      "change_abs": -131.169921875,
-      "change_pct": -2.479423359351174,
-      "change_abs_label": "-131.17 지수",
-      "change_pct_label": "-2.5%",
-      "yoy_pct": 22.424344948566844,
-      "yoy_pct_label": "+22.4%",
+      "change_abs": 14.22998046875,
+      "change_pct": 0.2689804604057988,
+      "change_abs_label": "+14.23 지수",
+      "change_pct_label": "+0.3%",
+      "yoy_pct": 25.874606922793486,
+      "yoy_pct_label": "+25.9%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 6889.740234375
-        },
         {
           "date": "2026-09-29",
           "value": 6870.81005859375
@@ -38432,37 +38428,41 @@
         {
           "date": "2026-12-22",
           "value": 5159.169921875
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5304.56982421875
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-^KS11",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 30.0,
         "all": {
-          "count": 528,
+          "count": 529,
           "from": "1997-01-01",
-          "to": "2026-12-22",
-          "pct": 69.6,
+          "to": "2026-12-23",
+          "pct": 71.4,
           "min": 297.8800048828125,
-          "p20": 1111.998046875,
-          "median": 2204.2200927734375,
-          "p80": 6406.146191406251,
+          "p20": 1112.35205078125,
+          "median": 2204.85009765625,
+          "p80": 6400.254199218751,
           "max": 9114.5498046875
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 44.3,
+          "to": "2026-12-23",
+          "pct": 47.6,
           "min": 1754.6400146484375,
-          "p20": 2487.50810546875,
-          "median": 5493.8701171875,
-          "p80": 6964.61806640625,
+          "p20": 2490.702099609375,
+          "median": 5469.47021484375,
+          "p80": 6961.25205078125,
           "max": 9114.5498046875
         }
       },
@@ -38473,15 +38473,15 @@
       "previous_run_value": 5249.6201171875,
       "previous_run_display_value": "5,249.6 지수",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 44.3% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 44.3% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 -131.17지수",
-        "trend_label": "직전 대비 -131.17지수",
-        "text": "현재값은 10년 범위 상위 44.3% - 중간 구간에 있습니다. 직전 대비 -131.17지수",
+        "level_label": "10년 범위 상위 47.6% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 47.6% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +145.40지수",
+        "trend_label": "직전 대비 +145.40지수",
+        "text": "현재값은 10년 범위 상위 47.6% - 중간 구간에 있습니다. 직전 대비 +145.40지수",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -38505,24 +38505,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 742.0,
+      "value": 746.3099975585938,
       "unit": "지수",
-      "display_value": "742.0 지수",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "746.3 지수",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": 759.1900024414062,
-      "change_abs": -17.19000244140625,
-      "change_pct": -2.2642556390530144,
-      "change_abs_label": "-17.19 지수",
-      "change_pct_label": "-2.3%",
-      "yoy_pct": -19.82451905638104,
-      "yoy_pct_label": "-19.8%",
+      "change_abs": -12.8800048828125,
+      "change_pct": -1.696545639614977,
+      "change_abs_label": "-12.88 지수",
+      "change_pct_label": "-1.7%",
+      "yoy_pct": -19.358809990173388,
+      "yoy_pct_label": "-19.4%",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 846.5800170898438
-        },
         {
           "date": "2026-09-29",
           "value": 849.7999877929688
@@ -38758,37 +38754,41 @@
         {
           "date": "2026-12-22",
           "value": 742.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 746.3099975585938
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-^KQ11",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 26.1,
         "all": {
-          "count": 482,
+          "count": 483,
           "from": "2000-11-01",
-          "to": "2026-12-22",
-          "pct": 54.0,
+          "to": "2026-12-23",
+          "pct": 55.4,
           "min": 307.4800109863281,
-          "p20": 535.0860107421875,
-          "median": 728.7999877929688,
-          "p80": 868.8259887695312,
+          "p20": 535.2820068359375,
+          "median": 729.3099975585938,
+          "p80": 868.7219848632812,
           "max": 1226.1800537109375
         },
         "y10": {
-          "count": 288,
+          "count": 289,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 28.3,
+          "to": "2026-12-23",
+          "pct": 30.3,
           "min": 569.0700073242188,
-          "p20": 717.0119873046875,
-          "median": 822.1849975585938,
-          "p80": 976.4360107421878,
+          "p20": 717.08798828125,
+          "median": 822.1799926757812,
+          "p80": 973.7640014648439,
           "max": 1226.1800537109375
         }
       },
@@ -38799,15 +38799,15 @@
       "previous_run_value": 757.6799926757812,
       "previous_run_display_value": "757.7 지수",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
-        "zone": "cool",
-        "level_label": "10년 범위 상위 28.3% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 28.3% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "직전 대비 -17.19지수",
-        "trend_label": "직전 대비 -17.19지수",
-        "text": "현재값은 10년 범위 상위 28.3% - 평균보다 낮은 구간에 있습니다. 직전 대비 -17.19지수",
+        "zone": "neutral",
+        "level_label": "10년 범위 상위 30.3% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 30.3% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +4.31지수",
+        "trend_label": "직전 대비 +4.31지수",
+        "text": "현재값은 10년 범위 상위 30.3% - 중간 구간에 있습니다. 직전 대비 +4.31지수",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -39811,19 +39811,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 17.579999923706055,
+      "value": 17.350000381469727,
       "unit": "지수",
-      "display_value": "17.58 지수",
+      "display_value": "17.35 지수",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 17.0,
-      "change_abs": 0.5799999237060547,
-      "change_pct": 3.4117642570944406,
-      "change_abs_label": "+0.58 지수",
-      "change_pct_label": "+3.4%",
-      "yoy_pct": 17.5919742340799,
-      "yoy_pct_label": "+17.6%",
+      "change_abs": 0.35000038146972656,
+      "change_pct": 2.058825773351325,
+      "change_abs_label": "+0.35 지수",
+      "change_pct_label": "+2.1%",
+      "yoy_pct": 16.053515737954793,
+      "yoy_pct_label": "+16.1%",
       "history": [
         {
           "date": "2026-09-30",
@@ -40063,14 +40063,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 17.579999923706055
+          "value": 17.350000381469727
         }
       ],
       "period_label": "2026.09.30 - 2026.12.22",
       "note": "",
       "history_key": "equity-^VIX",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -40079,10 +40079,10 @@
           "count": 616,
           "from": "1990-02-01",
           "to": "2026-12-22",
-          "pct": 52.0,
+          "pct": 49.7,
           "min": 9.510000228881836,
           "p20": 14.279999732971191,
-          "median": 17.38499927520752,
+          "median": 17.375,
           "p80": 23.3799991607666,
           "max": 59.88999938964844
         },
@@ -40090,7 +40090,7 @@
           "count": 293,
           "from": "2017-01-01",
           "to": "2026-12-22",
-          "pct": 55.8,
+          "pct": 52.2,
           "min": 9.510000228881836,
           "p20": 15.20399990081787,
           "median": 17.200000762939453,
@@ -40111,9 +40111,9 @@
         "zone": "good",
         "level_label": "안정 구간",
         "headline": "VIX가 안정 기준 20 미만입니다. 기준 20 대비 시장 변동성 기대가 낮은 구간입니다.",
-        "detail_text": "10년 범위 상위 55.8% - 중간 구간 직전 대비 +0.58지수",
-        "trend_label": "직전 대비 +0.58지수",
-        "text": "VIX가 안정 기준 20 미만입니다. 기준 20 대비 시장 변동성 기대가 낮은 구간입니다. 10년 범위 상위 55.8% - 중간 구간 직전 대비 +0.58지수",
+        "detail_text": "10년 범위 상위 52.2% - 중간 구간 직전 대비 +0.35지수",
+        "trend_label": "직전 대비 +0.35지수",
+        "text": "VIX가 안정 기준 20 미만입니다. 기준 20 대비 시장 변동성 기대가 낮은 구간입니다. 10년 범위 상위 52.2% - 중간 구간 직전 대비 +0.35지수",
         "caption": "계산 기반 해석",
         "source": "threshold"
       }
@@ -40137,24 +40137,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 1337.0999755859375,
+      "value": 1336.9599609375,
       "unit": "원",
-      "display_value": "1,337.1원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 1342.4000244140625,
-      "change_abs": -5.300048828125,
-      "change_pct": -0.3948188864521529,
-      "change_abs_label": "-5.30원",
-      "change_pct_label": "-0.4%",
-      "yoy_pct": -7.010873851454901,
+      "display_value": "1,337.0원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 1331.510009765625,
+      "change_abs": 5.449951171875,
+      "change_pct": 0.4093060609311028,
+      "change_abs_label": "+5.45원",
+      "change_pct_label": "+0.4%",
+      "yoy_pct": -7.020611223412077,
       "yoy_pct_label": "-7.0%",
       "history": [
-        {
-          "date": "2026-10-14",
-          "value": 1340.31005859375
-        },
         {
           "date": "2026-10-15",
           "value": 1339.3499755859375
@@ -40389,38 +40385,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 1337.0999755859375
+          "value": 1331.510009765625
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1336.9599609375
         }
       ],
-      "period_label": "2026.10.14 - 2026.12.22",
+      "period_label": "2026.10.15 - 2026.12.23",
       "note": "",
       "history_key": "equity-KRW=X",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 23.1,
         "all": {
-          "count": 476,
+          "count": 477,
           "from": "2003-12-01",
-          "to": "2026-12-22",
+          "to": "2026-12-23",
           "pct": 57.5,
           "min": 0.11025399714708328,
-          "p20": 1104.3299560546875,
-          "median": 1323.0499877929688,
-          "p80": 1436.5999755859375,
+          "p20": 1104.56396484375,
+          "median": 1323.0699462890625,
+          "p80": 1436.419970703125,
           "max": 1554.47998046875
         },
         "y10": {
-          "count": 319,
+          "count": 320,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 37.8,
+          "to": "2026-12-23",
+          "pct": 38.0,
           "min": 0.11537999659776688,
-          "p20": 1234.3020263671874,
-          "median": 1350.3599853515625,
-          "p80": 1474.81796875,
+          "p20": 1235.23603515625,
+          "median": 1350.2749633789062,
+          "p80": 1474.7539550781248,
           "max": 1554.47998046875
         }
       },
@@ -40431,15 +40431,15 @@
       "previous_run_value": 1332.31005859375,
       "previous_run_display_value": "1,332.3원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 37.8% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 37.8% - 중간 구간에 있습니다.",
-        "detail_text": "최근 2개 관측치 연속 하락, 직전 대비 -5.30원",
-        "trend_label": "최근 2개 관측치 연속 하락, 직전 대비 -5.30원",
-        "text": "현재값은 10년 범위 상위 37.8% - 중간 구간에 있습니다. 최근 2개 관측치 연속 하락, 직전 대비 -5.30원",
+        "level_label": "10년 범위 상위 38.0% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 38.0% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 +5.45원",
+        "trend_label": "직전 대비 +5.45원",
+        "text": "현재값은 10년 범위 상위 38.0% - 중간 구간에 있습니다. 직전 대비 +5.45원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -40465,24 +40465,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 161.67599487304688,
+      "value": 161.59300231933594,
       "unit": "엔",
-      "display_value": "161.7 엔",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 161.6909942626953,
-      "change_abs": -0.0149993896484375,
-      "change_pct": -0.009276577039329936,
-      "change_abs_label": "-0.01 엔",
-      "change_pct_label": "-0.0%",
-      "yoy_pct": 3.3648102633561328,
-      "yoy_pct_label": "+3.4%",
+      "display_value": "161.6 엔",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 161.69200134277344,
+      "change_abs": -0.0989990234375,
+      "change_pct": -0.0612269145136235,
+      "change_abs_label": "-0.10 엔",
+      "change_pct_label": "-0.1%",
+      "yoy_pct": 3.311750379145506,
+      "yoy_pct_label": "+3.3%",
       "history": [
-        {
-          "date": "2026-10-03",
-          "value": 157.8300018310547
-        },
         {
           "date": "2026-10-05",
           "value": 157.73399353027344
@@ -40717,38 +40713,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 161.67599487304688
+          "value": 161.69200134277344
+        },
+        {
+          "date": "2026-12-23",
+          "value": 161.59300231933594
         }
       ],
-      "period_label": "2026.10.03 - 2026.12.22",
+      "period_label": "2026.10.05 - 2026.12.23",
       "note": "",
       "history_key": "equity-JPY=X",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 30.1,
         "all": {
-          "count": 545,
+          "count": 546,
           "from": "1996-11-01",
-          "to": "2026-12-22",
-          "pct": 94.8,
+          "to": "2026-12-23",
+          "pct": 94.4,
           "min": 75.73999786376953,
-          "p20": 106.65799865722656,
-          "median": 122.4000015258789,
-          "p80": 158.96499633789062,
+          "p20": 106.66999816894531,
+          "median": 122.42499923706055,
+          "p80": 159.00900268554688,
           "max": 163.86399841308594
         },
         "y10": {
-          "count": 303,
+          "count": 304,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 90.6,
+          "to": "2026-12-23",
+          "pct": 90.0,
           "min": 103.12100219726562,
-          "p20": 115.39120025634766,
-          "median": 157.8300018310547,
-          "p80": 159.96280212402343,
+          "p20": 115.45579986572267,
+          "median": 157.8314971923828,
+          "p80": 159.9768035888672,
           "max": 163.86399841308594
         }
       },
@@ -40759,15 +40759,15 @@
       "previous_run_value": 161.66700744628906,
       "previous_run_display_value": "161.7 엔",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "hot",
-        "level_label": "10년 범위 상위 90.6% - 역사적 고점권",
-        "headline": "현재값은 10년 범위 상위 90.6% - 역사적 고점권에 있습니다.",
-        "detail_text": "직전 대비 -0.01엔",
-        "trend_label": "직전 대비 -0.01엔",
-        "text": "현재값은 10년 범위 상위 90.6% - 역사적 고점권에 있습니다. 직전 대비 -0.01엔",
+        "level_label": "10년 범위 상위 90.0% - 역사적 고점권",
+        "headline": "현재값은 10년 범위 상위 90.0% - 역사적 고점권에 있습니다.",
+        "detail_text": "직전 대비 -0.10엔",
+        "trend_label": "직전 대비 -0.10엔",
+        "text": "현재값은 10년 범위 상위 90.0% - 역사적 고점권에 있습니다. 직전 대비 -0.10엔",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -40793,24 +40793,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 8.248000144958496,
+      "value": 8.258000373840332,
       "unit": "원",
-      "display_value": "8.25원",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
-      "previous_value": 8.304572105407715,
-      "change_abs": -0.05657196044921875,
-      "change_pct": -0.6812146337122016,
-      "change_abs_label": "-0.06원",
-      "change_pct_label": "-0.7%",
-      "yoy_pct": -10.28440635347424,
-      "yoy_pct_label": "-10.3%",
+      "display_value": "8.26원",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
+      "previous_value": 8.234333992004395,
+      "change_abs": 0.0236663818359375,
+      "change_pct": 0.2874110020181009,
+      "change_abs_label": "+0.02원",
+      "change_pct_label": "+0.3%",
+      "yoy_pct": -10.17563132256164,
+      "yoy_pct_label": "-10.2%",
       "history": [
-        {
-          "date": "2026-09-30",
-          "value": 8.583118438720703
-        },
         {
           "date": "2026-10-01",
           "value": 8.611030578613281
@@ -41045,38 +41041,42 @@
         },
         {
           "date": "2026-12-22",
-          "value": 8.248000144958496
+          "value": 8.234333992004395
+        },
+        {
+          "date": "2026-12-23",
+          "value": 8.258000373840332
         }
       ],
-      "period_label": "2026.09.30 - 2026.12.22",
+      "period_label": "2026.10 - 2026.12.23",
       "note": "",
       "history_key": "equity-JPYKRW=X",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 23.1,
         "all": {
-          "count": 454,
+          "count": 455,
           "from": "2003-12-01",
-          "to": "2026-12-22",
-          "pct": 6.5,
+          "to": "2026-12-23",
+          "pct": 6.9,
           "min": 7.330999851226807,
-          "p20": 8.611596488952637,
-          "median": 9.43553113937378,
-          "p80": 10.641932106018068,
+          "p20": 8.60949649810791,
+          "median": 9.434290885925293,
+          "p80": 10.631511497497561,
           "max": 15.684000015258789
         },
         "y10": {
-          "count": 297,
+          "count": 298,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 2.9,
+          "to": "2026-12-23",
+          "pct": 3.5,
           "min": 8.175601959228516,
-          "p20": 8.57945556640625,
-          "median": 9.266875267028809,
-          "p80": 9.859240341186524,
+          "p20": 8.576423263549804,
+          "median": 9.26489543914795,
+          "p80": 9.85578022003174,
           "max": 11.40780258178711
         }
       },
@@ -41087,15 +41087,15 @@
       "previous_run_value": 8.218999862670898,
       "previous_run_display_value": "8.22원",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "cold",
-        "level_label": "10년 범위 상위 2.9% - 역사적 저점권",
-        "headline": "현재값은 10년 범위 상위 2.9% - 역사적 저점권에 있습니다.",
-        "detail_text": "직전 대비 -0.06원",
-        "trend_label": "직전 대비 -0.06원",
-        "text": "현재값은 10년 범위 상위 2.9% - 역사적 저점권에 있습니다. 직전 대비 -0.06원",
+        "level_label": "10년 범위 상위 3.5% - 역사적 저점권",
+        "headline": "현재값은 10년 범위 상위 3.5% - 역사적 저점권에 있습니다.",
+        "detail_text": "직전 대비 +0.02원",
+        "trend_label": "직전 대비 +0.02원",
+        "text": "현재값은 10년 범위 상위 3.5% - 역사적 저점권에 있습니다. 직전 대비 +0.02원",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -41119,19 +41119,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 7375.25,
+      "value": 7390.25,
       "unit": "지수",
-      "display_value": "7,375.2 지수",
+      "display_value": "7,390.2 지수",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 7414.75,
-      "change_abs": -39.5,
-      "change_pct": -0.5327219393775895,
-      "change_abs_label": "-39.50 지수",
-      "change_pct_label": "-0.5%",
-      "yoy_pct": 7.003989844033365,
-      "yoy_pct_label": "+7.0%",
+      "change_abs": -24.5,
+      "change_pct": -0.3304224687278756,
+      "change_abs_label": "-24.50 지수",
+      "change_pct_label": "-0.3%",
+      "yoy_pct": 7.2216177003989745,
+      "yoy_pct_label": "+7.2%",
       "history": [
         {
           "date": "2026-10-13",
@@ -41371,14 +41371,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 7375.25
+          "value": 7390.25
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-ES=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -41387,7 +41387,7 @@
           "count": 466,
           "from": "2000-11-01",
           "to": "2026-12-22",
-          "pct": 66.2,
+          "pct": 67.1,
           "min": 822.5,
           "p20": 1321.0,
           "median": 4571.5,
@@ -41398,7 +41398,7 @@
           "count": 300,
           "from": "2017-02-01",
           "to": "2026-12-22",
-          "pct": 47.5,
+          "pct": 48.8,
           "min": 2359.25,
           "p20": 4359.5,
           "median": 7401.125,
@@ -41417,11 +41417,11 @@
       "freshness_due_at": "2026-12-29",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 47.5% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 47.5% - 중간 구간에 있습니다.",
-        "detail_text": "직전 대비 -39.50지수",
-        "trend_label": "직전 대비 -39.50지수",
-        "text": "현재값은 10년 범위 상위 47.5% - 중간 구간에 있습니다. 직전 대비 -39.50지수",
+        "level_label": "10년 범위 상위 48.8% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 48.8% - 중간 구간에 있습니다.",
+        "detail_text": "직전 대비 -24.50지수",
+        "trend_label": "직전 대비 -24.50지수",
+        "text": "현재값은 10년 범위 상위 48.8% - 중간 구간에 있습니다. 직전 대비 -24.50지수",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -41445,19 +41445,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 27750.5,
+      "value": 27874.0,
       "unit": "지수",
-      "display_value": "27,750.5 지수",
+      "display_value": "27,874.0 지수",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 28177.5,
-      "change_abs": -427.0,
-      "change_pct": -1.5153934877118247,
-      "change_abs_label": "-427.00 지수",
-      "change_pct_label": "-1.5%",
-      "yoy_pct": 9.010380350987468,
-      "yoy_pct_label": "+9.0%",
+      "change_abs": -303.5,
+      "change_pct": -1.0771005234673003,
+      "change_abs_label": "-303.50 지수",
+      "change_pct_label": "-1.1%",
+      "yoy_pct": 9.49551690612509,
+      "yoy_pct_label": "+9.5%",
       "history": [
         {
           "date": "2026-10-13",
@@ -41697,14 +41697,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 27750.5
+          "value": 27874.0
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-NQ=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -41713,7 +41713,7 @@
           "count": 466,
           "from": "2000-11-01",
           "to": "2026-12-22",
-          "pct": 66.6,
+          "pct": 67.3,
           "min": 943.5,
           "p20": 1998.5,
           "median": 15848.0,
@@ -41724,7 +41724,7 @@
           "count": 300,
           "from": "2017-02-01",
           "to": "2026-12-22",
-          "pct": 48.2,
+          "pct": 49.2,
           "min": 5332.25,
           "p20": 14829.7,
           "median": 28024.625,
@@ -41743,11 +41743,11 @@
       "freshness_due_at": "2026-12-29",
       "interpretation": {
         "zone": "neutral",
-        "level_label": "10년 범위 상위 48.2% - 중간 구간",
-        "headline": "현재값은 10년 범위 상위 48.2% - 중간 구간에 있습니다.",
-        "detail_text": "최근 2개 관측치 연속 하락, 직전 대비 -427.00지수",
-        "trend_label": "최근 2개 관측치 연속 하락, 직전 대비 -427.00지수",
-        "text": "현재값은 10년 범위 상위 48.2% - 중간 구간에 있습니다. 최근 2개 관측치 연속 하락, 직전 대비 -427.00지수",
+        "level_label": "10년 범위 상위 49.2% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 49.2% - 중간 구간에 있습니다.",
+        "detail_text": "최근 2개 관측치 연속 하락, 직전 대비 -303.50지수",
+        "trend_label": "최근 2개 관측치 연속 하락, 직전 대비 -303.50지수",
+        "text": "현재값은 10년 범위 상위 49.2% - 중간 구간에 있습니다. 최근 2개 관측치 연속 하락, 직전 대비 -303.50지수",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -41771,19 +41771,19 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 3609.699951171875,
+      "value": 3617.10009765625,
       "unit": "$",
-      "display_value": "$3,609.7",
+      "display_value": "$3,617.1",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 3635.89990234375,
-      "change_abs": -26.199951171875,
-      "change_pct": -0.7205905518737232,
-      "change_abs_label": "$-26.20",
-      "change_pct_label": "-0.7%",
-      "yoy_pct": -16.55030817278447,
-      "yoy_pct_label": "-16.6%",
+      "change_abs": -18.7998046875,
+      "change_pct": -0.5170605680145712,
+      "change_abs_label": "$-18.80",
+      "change_pct_label": "-0.5%",
+      "yoy_pct": -16.379230257181842,
+      "yoy_pct_label": "-16.4%",
       "history": [
         {
           "date": "2026-10-13",
@@ -42023,14 +42023,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 3609.699951171875
+          "value": 3617.10009765625
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-GC=F",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -42071,9 +42071,9 @@
         "zone": "neutral",
         "level_label": "10년 범위 상위 31.2% - 중간 구간",
         "headline": "현재값은 10년 범위 상위 31.2% - 중간 구간에 있습니다.",
-        "detail_text": "최근 2개 관측치 연속 하락, 직전 대비 -26.20$",
-        "trend_label": "최근 2개 관측치 연속 하락, 직전 대비 -26.20$",
-        "text": "현재값은 10년 범위 상위 31.2% - 중간 구간에 있습니다. 최근 2개 관측치 연속 하락, 직전 대비 -26.20$",
+        "detail_text": "최근 2개 관측치 연속 하락, 직전 대비 -18.80$",
+        "trend_label": "최근 2개 관측치 연속 하락, 직전 대비 -18.80$",
+        "text": "현재값은 10년 범위 상위 31.2% - 중간 구간에 있습니다. 최근 2개 관측치 연속 하락, 직전 대비 -18.80$",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -42097,24 +42097,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 46368.8515625,
+      "value": 47450.87890625,
       "unit": "$",
-      "display_value": "$46,368.9",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "$47,450.9",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": 44984.3203125,
-      "change_abs": 1384.53125,
-      "change_pct": 3.0778085350225304,
-      "change_abs_label": "$+1,384.53",
-      "change_pct_label": "+3.1%",
-      "yoy_pct": -47.01237285880978,
-      "yoy_pct_label": "-47.0%",
+      "change_abs": 2466.55859375,
+      "change_pct": 5.483151855168988,
+      "change_abs_label": "$+2,466.56",
+      "change_pct_label": "+5.5%",
+      "yoy_pct": -45.77589493202918,
+      "yoy_pct_label": "-45.8%",
       "history": [
-        {
-          "date": "2026-10-24",
-          "value": 80790.8359375
-        },
         {
           "date": "2026-10-25",
           "value": 80024.0078125
@@ -42350,37 +42346,41 @@
         {
           "date": "2026-12-22",
           "value": 46368.8515625
+        },
+        {
+          "date": "2026-12-23",
+          "value": 47450.87890625
         }
       ],
-      "period_label": "2026.10.24 - 2026.12.22",
+      "period_label": "2026.10.25 - 2026.12.23",
       "note": "",
       "history_key": "equity-BTC-USD",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 12.2,
         "all": {
-          "count": 397,
+          "count": 398,
           "from": "2014-10-01",
-          "to": "2026-12-22",
-          "pct": 29.1,
+          "to": "2026-12-23",
+          "pct": 31.3,
           "min": 217.46400451660156,
-          "p20": 21024.475390625008,
-          "median": 63910.5859375,
-          "p80": 78561.7078125,
+          "p20": 21553.177343750016,
+          "median": 63909.376953125,
+          "p80": 78558.4390625,
           "max": 115758.203125
         },
         "y10": {
-          "count": 370,
+          "count": 371,
           "from": "2017-01-01",
-          "to": "2026-12-22",
-          "pct": 23.9,
+          "to": "2026-12-23",
+          "pct": 26.3,
           "min": 970.4030151367188,
-          "p20": 42519.121875000004,
-          "median": 64551.876953125,
-          "p80": 79035.07343749999,
+          "p20": 42582.60546875,
+          "median": 64506.25390625,
+          "p80": 79027.421875,
           "max": 115758.203125
         }
       },
@@ -42391,15 +42391,15 @@
       "previous_run_value": 44996.26171875,
       "previous_run_display_value": "$44,996.3",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
         "zone": "cool",
-        "level_label": "10년 범위 상위 23.9% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 23.9% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "직전 대비 +1384.53$",
-        "trend_label": "직전 대비 +1384.53$",
-        "text": "현재값은 10년 범위 상위 23.9% - 평균보다 낮은 구간에 있습니다. 직전 대비 +1384.53$",
+        "level_label": "10년 범위 상위 26.3% - 평균보다 낮은 구간",
+        "headline": "현재값은 10년 범위 상위 26.3% - 평균보다 낮은 구간에 있습니다.",
+        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +1082.03$",
+        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +1082.03$",
+        "text": "현재값은 10년 범위 상위 26.3% - 평균보다 낮은 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +1082.03$",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -42423,24 +42423,20 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 1502.4000244140625,
+      "value": 1527.719970703125,
       "unit": "$",
-      "display_value": "$1,502.4",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "$1,527.7",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": 1485.6739501953125,
-      "change_abs": 16.72607421875,
-      "change_pct": 1.1258240219229165,
-      "change_abs_label": "$+16.73",
-      "change_pct_label": "+1.1%",
-      "yoy_pct": -52.16368879888995,
-      "yoy_pct_label": "-52.2%",
+      "change_abs": 42.0460205078125,
+      "change_pct": 2.8300974451550998,
+      "change_abs_label": "$+42.05",
+      "change_pct_label": "+2.8%",
+      "yoy_pct": -51.35750348832238,
+      "yoy_pct_label": "-51.4%",
       "history": [
-        {
-          "date": "2026-10-24",
-          "value": 2355.95361328125
-        },
         {
           "date": "2026-10-25",
           "value": 2326.920166015625
@@ -42676,37 +42672,41 @@
         {
           "date": "2026-12-22",
           "value": 1502.4000244140625
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1527.719970703125
         }
       ],
-      "period_label": "2026.10.24 - 2026.12.22",
+      "period_label": "2026.10.25 - 2026.12.23",
       "note": "",
       "history_key": "equity-ETH-USD",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 9.1,
         "all": {
-          "count": 698,
+          "count": 699,
           "from": "2017-11-06",
-          "to": "2026-12-22",
-          "pct": 29.6,
+          "to": "2026-12-23",
+          "pct": 30.1,
           "min": 85.26210021972656,
-          "p20": 573.9040405273438,
-          "median": 1885.7131958007812,
-          "p80": 2549.793212890625,
+          "p20": 574.5220458984375,
+          "median": 1883.9913330078125,
+          "p80": 2548.807861328125,
           "max": 4779.6474609375
         },
         "y10": {
-          "count": 698,
+          "count": 699,
           "from": "2017-11-06",
-          "to": "2026-12-22",
-          "pct": 29.6,
+          "to": "2026-12-23",
+          "pct": 30.1,
           "min": 85.26210021972656,
-          "p20": 573.9040405273438,
-          "median": 1885.7131958007812,
-          "p80": 2549.793212890625,
+          "p20": 574.5220458984375,
+          "median": 1883.9913330078125,
+          "p80": 2548.807861328125,
           "max": 4779.6474609375
         }
       },
@@ -42717,15 +42717,15 @@
       "previous_run_value": 1479.93994140625,
       "previous_run_display_value": "$1,479.9",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
-        "zone": "cool",
-        "level_label": "10년 범위 상위 29.6% - 평균보다 낮은 구간",
-        "headline": "현재값은 10년 범위 상위 29.6% - 평균보다 낮은 구간에 있습니다.",
-        "detail_text": "직전 대비 +16.73$",
-        "trend_label": "직전 대비 +16.73$",
-        "text": "현재값은 10년 범위 상위 29.6% - 평균보다 낮은 구간에 있습니다. 직전 대비 +16.73$",
+        "zone": "neutral",
+        "level_label": "10년 범위 상위 30.1% - 중간 구간",
+        "headline": "현재값은 10년 범위 상위 30.1% - 중간 구간에 있습니다.",
+        "detail_text": "최근 2개 관측치 연속 상승, 직전 대비 +25.32$",
+        "trend_label": "최근 2개 관측치 연속 상승, 직전 대비 +25.32$",
+        "text": "현재값은 10년 범위 상위 30.1% - 중간 구간에 있습니다. 최근 2개 관측치 연속 상승, 직전 대비 +25.32$",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -42751,18 +42751,18 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 106.12100219726562,
+      "value": 106.1240005493164,
       "unit": "지수",
       "display_value": "106.1 지수",
       "observed_at": "2026-12-22",
       "observed_label": "2026.12.22",
       "next_update_label": "2026.12.23",
       "previous_value": 106.16000366210938,
-      "change_abs": -0.03900146484375,
-      "change_pct": -0.03673837933152457,
+      "change_abs": -0.03600311279296875,
+      "change_pct": -0.033914008620006264,
       "change_abs_label": "-0.04 지수",
       "change_pct_label": "-0.0%",
-      "yoy_pct": 7.978229055107078,
+      "yoy_pct": 7.981279881407466,
       "yoy_pct_label": "+8.0%",
       "history": [
         {
@@ -43003,14 +43003,14 @@
         },
         {
           "date": "2026-12-22",
-          "value": 106.12100219726562
+          "value": 106.1240005493164
         }
       ],
       "period_label": "2026.10.13 - 2026.12.22",
       "note": "",
       "history_key": "equity-DX-Y.NYB",
       "history_merge": "full",
-      "fetched_at": "2026-12-23T05:38:26+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
@@ -43077,12 +43077,12 @@
       "automation": "무료 공개 JSON 자동 수집",
       "status": "ok",
       "status_label": "자동 수집",
-      "value": 789.8300170898438,
+      "value": 813.6500244140625,
       "unit": "지수",
-      "display_value": "789.8 지수",
-      "observed_at": "2026-12-22",
-      "observed_label": "2026.12.22",
-      "next_update_label": "2026.12.23",
+      "display_value": "813.7 지수",
+      "observed_at": "2026-12-23",
+      "observed_label": "2026.12.23",
+      "next_update_label": "2026.12.24",
       "previous_value": null,
       "change_abs": null,
       "change_pct": null,
@@ -43091,10 +43091,6 @@
       "yoy_pct": null,
       "yoy_pct_label": "n/a",
       "history": [
-        {
-          "date": "2026-09-28",
-          "value": 1095.5
-        },
         {
           "date": "2026-09-29",
           "value": 1081.989990234375
@@ -43330,37 +43326,41 @@
         {
           "date": "2026-12-22",
           "value": 789.8300170898438
+        },
+        {
+          "date": "2026-12-23",
+          "value": 813.6500244140625
         }
       ],
-      "period_label": "2026.09.28 - 2026.12.22",
+      "period_label": "2026.09.29 - 2026.12.23",
       "note": "",
       "history_key": "equity-^KS200",
       "history_merge": "full",
-      "fetched_at": "2026-12-22T15:00:48+09:00",
+      "fetched_at": "2026-12-23T09:55:31+09:00",
       "fetch_status": "success",
       "fetch_status_label": "업데이트됨",
       "percentiles": {
         "span_years": 0.7,
         "all": {
-          "count": 174,
+          "count": 175,
           "from": "2026-04-09",
-          "to": "2026-12-22",
-          "pct": 8.9,
+          "to": "2026-12-23",
+          "pct": 13.4,
           "min": 728.4299926757812,
-          "p20": 857.5139892578125,
-          "median": 1051.8900146484375,
-          "p80": 1190.6,
+          "p20": 856.8739990234376,
+          "median": 1051.5,
+          "p80": 1188.5700195312502,
           "max": 1477.219970703125
         },
         "y10": {
-          "count": 174,
+          "count": 175,
           "from": "2026-04-09",
-          "to": "2026-12-22",
-          "pct": 8.9,
+          "to": "2026-12-23",
+          "pct": 13.4,
           "min": 728.4299926757812,
-          "p20": 857.5139892578125,
-          "median": 1051.8900146484375,
-          "p80": 1190.6,
+          "p20": 856.8739990234376,
+          "median": 1051.5,
+          "p80": 1188.5700195312502,
           "max": 1477.219970703125
         }
       },
@@ -43371,15 +43371,15 @@
       "previous_run_value": 806.760009765625,
       "previous_run_display_value": "806.8 지수",
       "is_stale": false,
-      "freshness_age_days": 1,
-      "freshness_due_at": "2026-12-29",
+      "freshness_age_days": 0,
+      "freshness_due_at": "2026-12-30",
       "interpretation": {
-        "zone": "cold",
-        "level_label": "10년 범위 상위 8.9% - 역사적 저점권",
-        "headline": "현재값은 10년 범위 상위 8.9% - 역사적 저점권에 있습니다.",
-        "detail_text": "직전 대비 -16.93지수",
-        "trend_label": "직전 대비 -16.93지수",
-        "text": "현재값은 10년 범위 상위 8.9% - 역사적 저점권에 있습니다. 직전 대비 -16.93지수",
+        "zone": "cool",
+        "level_label": "10년 범위 상위 13.4% - 평균보다 낮은 구간",
+        "headline": "현재값은 10년 범위 상위 13.4% - 평균보다 낮은 구간에 있습니다.",
+        "detail_text": "직전 대비 +23.82지수",
+        "trend_label": "직전 대비 +23.82지수",
+        "text": "현재값은 10년 범위 상위 13.4% - 평균보다 낮은 구간에 있습니다. 직전 대비 +23.82지수",
         "caption": "계산 기반 해석",
         "source": "percentile"
       }
@@ -75260,7 +75260,7 @@
   },
   "calendar": {
     "version": 1,
-    "generated_at": "2026-12-22T20:39:03",
+    "generated_at": "2026-12-23T00:55:48",
     "window": {
       "from": "2026-12-16",
       "to": "2027-03-23"
@@ -84529,18 +84529,18 @@
                   "label": "SK하이닉스(000660.KS)",
                   "label_en": "SK hynix",
                   "metric_id": "4bffa8579327",
-                  "display_value": "1,177,000원",
-                  "change_pct": -5.613472333600644,
-                  "change_pct_label": "-5.6%"
+                  "display_value": "1,210,000원",
+                  "change_pct": 2.368866328257191,
+                  "change_pct_label": "+2.4%"
                 },
                 {
                   "symbol": "005930.KS",
                   "label": "삼성전자(005930.KS)",
                   "label_en": "Samsung Electronics",
                   "metric_id": "73605cb1caf0",
-                  "display_value": "178,300원",
-                  "change_pct": -3.933189655172409,
-                  "change_pct_label": "-3.9%"
+                  "display_value": "185,200원",
+                  "change_pct": 3.521520402459477,
+                  "change_pct_label": "+3.5%"
                 },
                 {
                   "symbol": "MU",
@@ -88319,9 +88319,9 @@
             "label": "삼성전자(005930.KS)",
             "label_en": "005930.KS",
             "metric_id": "73605cb1caf0",
-            "display_value": "178,300원",
-            "change_pct": -3.933189655172409,
-            "change_pct_label": "-3.9%"
+            "display_value": "185,200원",
+            "change_pct": 3.521520402459477,
+            "change_pct_label": "+3.5%"
           }
         ],
         "breakdown": {
@@ -100497,15 +100497,15 @@
     }
   ],
   "freshness_summary": {
-    "generated_at": "2026-12-23T05:38:26+09:00",
-    "last_checked_at": "2026-12-23T05:38:26+09:00",
-    "latest_observed_at": "2026-12-22",
+    "generated_at": "2026-12-23T09:55:31+09:00",
+    "last_checked_at": "2026-12-23T09:55:31+09:00",
+    "latest_observed_at": "2026-12-23",
     "status": "delayed",
     "as_of_date": "2026-12-23",
     "total_count": 230,
     "current_count": 225,
-    "updated_count": 131,
-    "waiting_count": 99,
+    "updated_count": 132,
+    "waiting_count": 98,
     "delayed_count": 5,
     "failed_count": 0,
     "sources": [
@@ -100733,12 +100733,12 @@
         "name": "Yahoo Finance chart API",
         "total_count": 65,
         "current_count": 65,
-        "updated_count": 63,
-        "waiting_count": 2,
+        "updated_count": 64,
+        "waiting_count": 1,
         "delayed_count": 0,
         "failed_count": 0,
-        "last_checked_at": "2026-12-23T05:38:26+09:00",
-        "latest_observed_at": "2026-12-22"
+        "last_checked_at": "2026-12-23T09:55:31+09:00",
+        "latest_observed_at": "2026-12-23"
       },
       {
         "name": "openFDA Drugs@FDA API",
@@ -102778,90 +102778,91 @@
     "status": "ok",
     "status_message": "Gemini 요약",
     "model": "gemini-3.1-flash-lite",
-    "generated_label": "2026-12-23 05:39 KST",
-    "headline": "미국 반도체·로봇주 동반 급락, 투자심리 위축",
-    "summary": "미국 증시에서 반도체와 로봇 관련 대표주가 큰 폭으로 하락하며 기술주 전반의 투자심리가 흔들렸습니다. 이는 AI 인프라 기대감에 대한 차익실현과 밸류에이션 부담이 반영된 결과로 보입니다.",
+    "generated_label": "2026-12-23 09:55 KST",
+    "headline": "반도체·자동차 중심의 코스피 반등과 개인 수급 유입",
+    "summary": "코스피가 반도체와 자동차 대표주들의 강세에 힘입어 2.8%대 반등을 보이며 시장 분위기를 주도하고 있습니다. 외국인의 코스닥 매도세가 지속되는 가운데, 개인 투자자의 순매수가 지수 하단을 지지하는 모습입니다.",
     "bullets": [
       {
-        "title": "반도체 대표주 약세",
-        "body": "반도체 대표주가(주식 가격)인 AMD(AMD)가 -6.7%, Lam Research(LRCX)가 -6.4%, Applied Materials(AMAT)가 -6.0% 하락하며 업황 기대치 재조정 신호를 보였습니다.",
+        "title": "주도 산업의 반등",
+        "body": "삼성전자(005930.KS)와 SK하이닉스(000660.KS) 등 반도체 대표주가가 각각 +3.5%, +2.4% 상승하며 시장 전반의 투자심리를 개선하고 있습니다.",
         "metric_ids": [
-          "75ff1ab8f86f",
-          "67fcc5136d2d",
-          "64a572db5684"
+          "73605cb1caf0",
+          "4bffa8579327"
         ]
       },
       {
-        "title": "로봇 산업 투자심리 냉각",
-        "body": "로봇 대표주가(주식 가격)인 Teradyne(TER)이 -8.7% 급락하며 산업 자동화 및 테스트 장비 수요에 대한 시장의 경계감이 커졌습니다.",
+        "title": "자동차 및 소재주 강세",
+        "body": "현대차(005380.KS)가 +3.2% 상승하고 POSCO홀딩스(005490.KS)가 +3.7% 오르며 대형주 중심의 매수세가 유입되고 있습니다.",
         "metric_ids": [
-          "d9b2a105ae08"
+          "357faedb889d",
+          "f18445e2954e"
         ]
       },
       {
-        "title": "시장 변동성 확대",
-        "body": "공포지수인 VIX가 +3.4% 상승하며 시장 전반의 위험회피 성향이 강해졌으며, 이는 내일 한국 증시의 기술주 투자심리에도 하방 압력으로 작용할 가능성이 있습니다.",
+        "title": "수급 흐름 변화",
+        "body": "KOSPI 개인 순매수가 8,120억 원 규모로 크게 확대되며 지수 상승을 견인하고 있으나, KOSDAQ 외국인 순매수는 -1,490억 원으로 매도 우위가 지속되고 있습니다.",
         "metric_ids": [
-          "44ec20f58987"
+          "krx-flow-kospi-individual-net",
+          "krx-flow-kosdaq-foreign-net"
         ]
       }
     ],
     "top_movers": [
       {
-        "id": "75ff1ab8f86f",
-        "industry": "반도체",
+        "id": "f18445e2954e",
+        "industry": "철강/소재",
         "group": "대표주가",
         "kind": "대표주가(주식 가격)",
-        "name": "AMD(AMD)",
-        "value": "$470.9",
-        "observed_label": "2026.12.22",
-        "change_pct": -6.749320102401358,
-        "change_pct_label": "-6.7%",
-        "yoy_pct": 135.18304258612724,
-        "yoy_pct_label": "+135.2%",
-        "meaning": "AMD 주가는 AI GPU와 CPU 시장에서 경쟁력이 얼마나 커질지에 대한 시장 기대를 보여줍니다."
+        "name": "POSCO홀딩스(005490.KS)",
+        "value": "283,500원",
+        "observed_label": "2026.12.23",
+        "change_pct": 3.656307129798897,
+        "change_pct_label": "+3.7%",
+        "yoy_pct": -7.049180327868854,
+        "yoy_pct_label": "-7.0%",
+        "meaning": "POSCO홀딩스 주가는 철강 경기와 배터리 소재 사업 기대를 함께 보여줍니다."
       },
       {
-        "id": "67fcc5136d2d",
+        "id": "73605cb1caf0",
         "industry": "반도체",
         "group": "대표주가",
         "kind": "대표주가(주식 가격)",
-        "name": "Lam Research(LRCX)",
-        "value": "$178.9",
-        "observed_label": "2026.12.22",
-        "change_pct": -6.396173175954834,
-        "change_pct_label": "-6.4%",
-        "yoy_pct": -23.36803151103902,
-        "yoy_pct_label": "-23.4%",
-        "meaning": "Lam Research 주가는 메모리와 파운드리 설비투자 회복 기대를 보여줍니다."
+        "name": "삼성전자(005930.KS)",
+        "value": "185,200원",
+        "observed_label": "2026.12.23",
+        "change_pct": 3.521520402459477,
+        "change_pct_label": "+3.5%",
+        "yoy_pct": 54.46205170975813,
+        "yoy_pct_label": "+54.5%",
+        "meaning": "삼성전자 주가는 메모리 반도체, 파운드리, 스마트폰 사업에 대한 시장 기대를 보여줍니다."
       },
       {
-        "id": "64a572db5684",
-        "industry": "반도체",
+        "id": "357faedb889d",
+        "industry": "자동차",
         "group": "대표주가",
         "kind": "대표주가(주식 가격)",
-        "name": "Applied Materials(AMAT)",
-        "value": "$298.7",
-        "observed_label": "2026.12.22",
-        "change_pct": -5.987409566163448,
-        "change_pct_label": "-6.0%",
-        "yoy_pct": -19.762284206779835,
-        "yoy_pct_label": "-19.8%",
-        "meaning": "Applied Materials 주가는 반도체 공정 장비 투자 흐름에 대한 시장 기대를 보여줍니다."
+        "name": "현대차(005380.KS)",
+        "value": "326,000원",
+        "observed_label": "2026.12.23",
+        "change_pct": 3.164556962025311,
+        "change_pct_label": "+3.2%",
+        "yoy_pct": 9.94940978077572,
+        "yoy_pct_label": "+9.9%",
+        "meaning": "현대차 주가는 글로벌 자동차 판매와 전동화 전략에 대한 시장 평가를 보여줍니다."
       },
       {
-        "id": "95b1bd8b729a",
+        "id": "4bffa8579327",
         "industry": "반도체",
         "group": "대표주가",
         "kind": "대표주가(주식 가격)",
-        "name": "Intel(INTC)",
-        "value": "$56.44",
-        "observed_label": "2026.12.22",
-        "change_pct": -4.662165710575961,
-        "change_pct_label": "-4.7%",
-        "yoy_pct": 23.744788141702998,
-        "yoy_pct_label": "+23.7%",
-        "meaning": "Intel 주가는 CPU 수요와 파운드리 전환 전략에 대한 시장 평가를 보여줍니다."
+        "name": "SK하이닉스(000660.KS)",
+        "value": "1,210,000원",
+        "observed_label": "2026.12.23",
+        "change_pct": 2.368866328257191,
+        "change_pct_label": "+2.4%",
+        "yoy_pct": 85.86789554531491,
+        "yoy_pct_label": "+85.9%",
+        "meaning": "SK하이닉스 주가는 DRAM, NAND, HBM 같은 메모리 업황에 대한 시장 기대를 보여줍니다."
       },
       {
         "id": "29989cc3085a",
@@ -102881,7 +102882,7 @@
     "improving_industries": [
       {
         "industry": "방산",
-        "score": 1283.19,
+        "score": 1283.17,
         "drivers": [
           {
             "id": "29989cc3085a",
@@ -102915,7 +102916,7 @@
       },
       {
         "industry": "데이터인프라",
-        "score": 14.85,
+        "score": 15.11,
         "drivers": [
           {
             "id": "07d2875ecb6d",
@@ -102949,7 +102950,7 @@
       },
       {
         "industry": "전기차",
-        "score": 4.23,
+        "score": 5.08,
         "drivers": [
           {
             "id": "39f4d6359fd2",
@@ -102971,12 +102972,12 @@
             "group": "대표주가",
             "kind": "대표주가(주식 가격)",
             "name": "LG에너지솔루션(373220.KS)",
-            "value": "350,500원",
-            "observed_label": "2026.12.22",
-            "change_pct": -0.42613636363636465,
-            "change_pct_label": "-0.4%",
-            "yoy_pct": -2.908587257617734,
-            "yoy_pct_label": "-2.9%",
+            "value": "358,000원",
+            "observed_label": "2026.12.23",
+            "change_pct": 2.1398002853067144,
+            "change_pct_label": "+2.1%",
+            "yoy_pct": -0.8310249307479256,
+            "yoy_pct_label": "-0.8%",
             "meaning": "LG에너지솔루션 주가는 전기차 배터리 수요와 셀 업체 수익성 기대를 보여줍니다."
           }
         ]
@@ -103019,7 +103020,7 @@
       },
       {
         "industry": "방산",
-        "score": -22.05,
+        "score": -21.64,
         "drivers": [
           {
             "id": "6c07660204fb",
@@ -103053,7 +103054,7 @@
       },
       {
         "industry": "우주",
-        "score": -16.32,
+        "score": -16.54,
         "drivers": [
           {
             "id": "8466aa094266",
@@ -103075,12 +103076,12 @@
             "group": "대표주가",
             "kind": "대표주가(주식 가격)",
             "name": "쎄트렉아이(099320.KQ)",
-            "value": "95,300원",
-            "observed_label": "2026.12.22",
-            "change_pct": 0.527426160337563,
-            "change_pct_label": "+0.5%",
-            "yoy_pct": 38.92128279883382,
-            "yoy_pct_label": "+38.9%",
+            "value": "94,200원",
+            "observed_label": "2026.12.23",
+            "change_pct": -1.1542497376705096,
+            "change_pct_label": "-1.2%",
+            "yoy_pct": 37.31778425655976,
+            "yoy_pct_label": "+37.3%",
             "meaning": "쎄트렉아이 주가는 위성 시스템 수주와 국내 우주 산업 성장 기대를 보여줍니다."
           }
         ]
@@ -103089,9 +103090,9 @@
     "equity_leads": [
       {
         "industry": "방산",
-        "equity_score": 2.52,
+        "equity_score": 2.45,
         "fundamental_score": 1795.46,
-        "gap": -1792.94,
+        "gap": -1793.01,
         "drivers": [
           {
             "id": "f1309b1d96bf",
@@ -103099,12 +103100,12 @@
             "group": "대표주가",
             "kind": "대표주가(주식 가격)",
             "name": "한화에어로스페이스(012450.KS)",
-            "value": "727,000원",
-            "observed_label": "2026.12.22",
-            "change_pct": 4.00572246065809,
-            "change_pct_label": "+4.0%",
-            "yoy_pct": -22.741764080765147,
-            "yoy_pct_label": "-22.7%",
+            "value": "754,000원",
+            "observed_label": "2026.12.23",
+            "change_pct": 3.8567493112947604,
+            "change_pct_label": "+3.9%",
+            "yoy_pct": -19.872476089266733,
+            "yoy_pct_label": "-19.9%",
             "meaning": "한화에어로스페이스 주가는 방산 수주와 항공우주 성장 기대를 보여줍니다."
           },
           {
@@ -103125,9 +103126,9 @@
       },
       {
         "industry": "데이터인프라",
-        "equity_score": -0.33,
+        "equity_score": 0.44,
         "fundamental_score": 22.45,
-        "gap": -22.77,
+        "gap": -22.0,
         "drivers": [
           {
             "id": "978b7b09e6c6",
@@ -103135,12 +103136,12 @@
             "group": "대표주가",
             "kind": "대표주가(주식 가격)",
             "name": "NAVER(035420.KS)",
-            "value": "155,800원",
-            "observed_label": "2026.12.22",
-            "change_pct": -0.5108556832694733,
-            "change_pct_label": "-0.5%",
-            "yoy_pct": -35.75257731958763,
-            "yoy_pct_label": "-35.8%",
+            "value": "158,600원",
+            "observed_label": "2026.12.23",
+            "change_pct": 1.797175866495504,
+            "change_pct_label": "+1.8%",
+            "yoy_pct": -34.5979381443299,
+            "yoy_pct_label": "-34.6%",
             "meaning": "NAVER 주가는 국내 클라우드, AI, 인터넷 서비스 성장에 대한 시장 기대를 보여줍니다."
           },
           {
@@ -103161,9 +103162,9 @@
       },
       {
         "industry": "우주",
-        "equity_score": -3.52,
+        "equity_score": -4.36,
         "fundamental_score": -17.78,
-        "gap": 14.26,
+        "gap": 13.42,
         "drivers": [
           {
             "id": "f23893f07b0e",
@@ -103224,133 +103225,144 @@
       }
     ],
     "narrative_topics": [
-      "산업:반도체:weak",
-      "산업:로봇:weak",
-      "산업:스테이블코인:weak"
+      "산업:반도체:strong",
+      "산업:자동차:strong",
+      "산업:매크로:strong"
     ],
     "briefing_context": {
       "card_type": "intraday",
       "session": {
-        "key": "us",
-        "label": "미국장",
+        "key": "korea",
+        "label": "한국장",
         "benchmark_names": [
-          "S&P 500",
-          "S&P500 선물",
-          "나스닥",
-          "나스닥100 선물"
+          "코스피",
+          "코스닥"
         ],
-        "prompt_focus": "미국 지수, 환율, 미국 대표주 흐름을 중심으로 쓰고, 내일 한국장에 줄 함의로 마무리한다."
+        "prompt_focus": "코스피·코스닥과 국내 수급 흐름을 중심으로 쓰고, 남은 한국장 또는 다음 한국장에 줄 함의로 마무리한다."
       },
       "low_signal": false,
-      "reason": "유의미한 변화: Teradyne(TER)",
+      "reason": "유의미한 변화: 코스피",
       "significant": true,
-      "benchmark_drivers": [],
+      "benchmark_drivers": [
+        {
+          "id": "890be20fa286",
+          "name": "코스피",
+          "change_pct": 2.818,
+          "basis": "직전 카드 대비 기준 지수 변화"
+        },
+        {
+          "id": "d101ffa7a785",
+          "name": "코스닥",
+          "change_pct": 0.581,
+          "basis": "직전 카드 대비 기준 지수 변화"
+        }
+      ],
       "daily_move_drivers": [
         {
-          "id": "d9b2a105ae08",
-          "name": "Teradyne(TER)",
-          "change_pct": -8.663,
+          "id": "20977ed178d1",
+          "name": "현대건설(000720.KS)",
+          "change_pct": 7.601,
           "basis": "당일 등락률"
         },
         {
-          "id": "f23893f07b0e",
-          "name": "Rocket Lab(RKLB)",
-          "change_pct": -7.567,
+          "id": "956c2a3a9c19",
+          "name": "비트코인",
+          "change_pct": 5.483,
           "basis": "당일 등락률"
         },
         {
-          "id": "75ff1ab8f86f",
-          "name": "AMD(AMD)",
-          "change_pct": -6.749,
+          "id": "f1309b1d96bf",
+          "name": "한화에어로스페이스(012450.KS)",
+          "change_pct": 3.857,
           "basis": "당일 등락률"
         },
         {
-          "id": "67fcc5136d2d",
-          "name": "Lam Research(LRCX)",
-          "change_pct": -6.396,
+          "id": "f18445e2954e",
+          "name": "POSCO홀딩스(005490.KS)",
+          "change_pct": 3.656,
           "basis": "당일 등락률"
         },
         {
-          "id": "64a572db5684",
-          "name": "Applied Materials(AMAT)",
-          "change_pct": -5.987,
+          "id": "73605cb1caf0",
+          "name": "삼성전자(005930.KS)",
+          "change_pct": 3.522,
           "basis": "당일 등락률"
         },
         {
-          "id": "a024cf5e5916",
-          "name": "알루미늄 선물(ALI)",
-          "change_pct": -5.358,
+          "id": "357faedb889d",
+          "name": "현대차(005380.KS)",
+          "change_pct": 3.165,
           "basis": "당일 등락률"
         },
         {
-          "id": "95b1bd8b729a",
-          "name": "Intel(INTC)",
-          "change_pct": -4.662,
+          "id": "98de535a0a23",
+          "name": "KB금융(105560.KS)",
+          "change_pct": 2.926,
           "basis": "당일 등락률"
         },
         {
-          "id": "308bbd1b432a",
-          "name": "NVIDIA(NVDA)",
-          "change_pct": -4.634,
+          "id": "651cc804091f",
+          "name": "WTI 선물(CL)",
+          "change_pct": 2.905,
           "basis": "당일 등락률"
         }
       ],
       "changed_metrics": [
         {
-          "id": "308bbd1b432a",
-          "name": "NVIDIA(NVDA)",
-          "reason": "값 변화",
-          "previous_value": 135.2100067138672,
-          "value": 134.88499450683594
+          "id": "73605cb1caf0",
+          "name": "삼성전자(005930.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "df08e35f00ed",
-          "name": "Micron(MU)",
-          "reason": "값 변화",
-          "previous_value": 762.155029296875,
-          "value": 770.8118896484375
+          "id": "4bffa8579327",
+          "name": "SK하이닉스(000660.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "75ff1ab8f86f",
-          "name": "AMD(AMD)",
-          "reason": "값 변화",
-          "previous_value": 470.80999755859375,
-          "value": 470.8599853515625
+          "id": "978b7b09e6c6",
+          "name": "NAVER(035420.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "95b1bd8b729a",
-          "name": "Intel(INTC)",
-          "reason": "값 변화",
-          "previous_value": 55.7599983215332,
-          "value": 56.439998626708984
+          "id": "357faedb889d",
+          "name": "현대차(005380.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "f52a4974e818",
-          "name": "TSMC(TSM)",
-          "reason": "값 변화",
-          "previous_value": 342.7550964355469,
-          "value": 345.5400085449219
+          "id": "401396037f0e",
+          "name": "LG에너지솔루션(373220.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "6410c11f526b",
-          "name": "ASML(ASML)",
-          "reason": "값 변화",
-          "previous_value": 1334.2862548828125,
-          "value": 1345.0799560546875
+          "id": "dc57e5380aee",
+          "name": "HD현대중공업(329180.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "64a572db5684",
-          "name": "Applied Materials(AMAT)",
-          "reason": "값 변화",
-          "previous_value": 297.4800109863281,
-          "value": 298.7250061035156
+          "id": "f18445e2954e",
+          "name": "POSCO홀딩스(005490.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         },
         {
-          "id": "67fcc5136d2d",
-          "name": "Lam Research(LRCX)",
-          "reason": "값 변화",
-          "previous_value": 178.1699981689453,
-          "value": 178.90499877929688
+          "id": "ecc828144f7e",
+          "name": "LG화학(051910.KS)",
+          "reason": "관측일 전진",
+          "previous_observed_at": "2026-12-22",
+          "observed_at": "2026-12-23"
         }
       ],
       "persistent_events": [
@@ -103370,7 +103382,7 @@
           "topic": "산업:방산:strong",
           "progression": "큰 움직임 지속",
           "previous_card_change_pct": 9027.056071641715,
-          "mentioned_recently": true,
+          "mentioned_recently": false,
           "instruction": "반복 언급 시 원인 문장을 복사하지 말고 직전 카드 이후 확대·축소·반전과 새 흐름을 설명합니다."
         },
         {
@@ -103433,6 +103445,15 @@
       ],
       "recent_topic_history": [
         {
+          "generated_at": "2026-12-23T05:39:04+09:00",
+          "card_type": "intraday",
+          "narrative_topics": [
+            "산업:반도체:weak",
+            "산업:로봇:weak",
+            "산업:스테이블코인:weak"
+          ]
+        },
+        {
           "generated_at": "2026-12-22T23:45:00+09:00",
           "card_type": "intraday",
           "narrative_topics": [
@@ -103457,98 +103478,61 @@
             "산업:반도체",
             "산업:조선"
           ]
-        },
-        {
-          "generated_at": "2026-12-22T12:40:58+09:00",
-          "card_type": "morning",
-          "narrative_topics": [
-            "산업:반도체:weak",
-            "산업:매크로:strong",
-            "산업:방산:strong"
-          ]
         }
       ],
-      "gemini_daily_count_before": 0,
+      "gemini_daily_count_before": 1,
       "market_narrative": {
-        "session": "us",
-        "benchmark_change_pct": -0.89,
+        "session": "korea",
+        "benchmark_change_pct": -0.71,
         "market_breadth": {
-          "positive": 10,
-          "negative": 18,
+          "positive": 15,
+          "negative": 1,
           "unchanged": 0,
-          "sample_size": 28
+          "sample_size": 16
         },
         "candidates": [
           {
-            "topic": "산업:반도체:weak",
+            "topic": "산업:반도체:strong",
             "industry": "반도체",
-            "direction": "weak",
-            "label": "반도체 약세",
-            "median_change_pct": -4.63,
-            "benchmark_change_pct": -0.89,
-            "relative_change_pct_point": -3.74,
-            "breadth": "9/9",
-            "raw_score": 7.534,
-            "repetition_penalty": 1.883,
-            "score": 5.65,
-            "new_evidence_count": 9,
-            "persistent_major": true,
+            "direction": "strong",
+            "label": "반도체 주도",
+            "median_change_pct": 2.95,
+            "benchmark_change_pct": -0.71,
+            "relative_change_pct_point": 3.66,
+            "breadth": "2/2",
+            "raw_score": 5.721,
+            "repetition_penalty": 3.1,
+            "score": 2.621,
+            "new_evidence_count": 2,
+            "persistent_major": false,
             "evidence": [
               {
-                "id": "75ff1ab8f86f",
+                "id": "73605cb1caf0",
                 "industry": "반도체",
                 "group": "대표주가",
                 "kind": "대표주가(주식 가격)",
-                "name": "AMD(AMD)",
-                "value": "$470.9",
-                "observed_label": "2026.12.22",
-                "change_pct": -6.749320102401358,
-                "change_pct_label": "-6.7%",
-                "yoy_pct": 135.18304258612724,
-                "yoy_pct_label": "+135.2%",
-                "meaning": "AMD 주가는 AI GPU와 CPU 시장에서 경쟁력이 얼마나 커질지에 대한 시장 기대를 보여줍니다."
+                "name": "삼성전자(005930.KS)",
+                "value": "185,200원",
+                "observed_label": "2026.12.23",
+                "change_pct": 3.521520402459477,
+                "change_pct_label": "+3.5%",
+                "yoy_pct": 54.46205170975813,
+                "yoy_pct_label": "+54.5%",
+                "meaning": "삼성전자 주가는 메모리 반도체, 파운드리, 스마트폰 사업에 대한 시장 기대를 보여줍니다."
               },
               {
-                "id": "67fcc5136d2d",
+                "id": "4bffa8579327",
                 "industry": "반도체",
                 "group": "대표주가",
                 "kind": "대표주가(주식 가격)",
-                "name": "Lam Research(LRCX)",
-                "value": "$178.9",
-                "observed_label": "2026.12.22",
-                "change_pct": -6.396173175954834,
-                "change_pct_label": "-6.4%",
-                "yoy_pct": -23.36803151103902,
-                "yoy_pct_label": "-23.4%",
-                "meaning": "Lam Research 주가는 메모리와 파운드리 설비투자 회복 기대를 보여줍니다."
-              },
-              {
-                "id": "64a572db5684",
-                "industry": "반도체",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Applied Materials(AMAT)",
-                "value": "$298.7",
-                "observed_label": "2026.12.22",
-                "change_pct": -5.987409566163448,
-                "change_pct_label": "-6.0%",
-                "yoy_pct": -19.762284206779835,
-                "yoy_pct_label": "-19.8%",
-                "meaning": "Applied Materials 주가는 반도체 공정 장비 투자 흐름에 대한 시장 기대를 보여줍니다."
-              },
-              {
-                "id": "95b1bd8b729a",
-                "industry": "반도체",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Intel(INTC)",
-                "value": "$56.44",
-                "observed_label": "2026.12.22",
-                "change_pct": -4.662165710575961,
-                "change_pct_label": "-4.7%",
-                "yoy_pct": 23.744788141702998,
-                "yoy_pct_label": "+23.7%",
-                "meaning": "Intel 주가는 CPU 수요와 파운드리 전환 전략에 대한 시장 평가를 보여줍니다."
+                "name": "SK하이닉스(000660.KS)",
+                "value": "1,210,000원",
+                "observed_label": "2026.12.23",
+                "change_pct": 2.368866328257191,
+                "change_pct_label": "+2.4%",
+                "yoy_pct": 85.86789554531491,
+                "yoy_pct_label": "+85.9%",
+                "meaning": "SK하이닉스 주가는 DRAM, NAND, HBM 같은 메모리 업황에 대한 시장 기대를 보여줍니다."
               }
             ],
             "fundamental_checks": [
@@ -103581,170 +103565,6 @@
                 "meaning": "미국 반도체와 관련 소자의 생산자 가격입니다. 칩과 웨이퍼 가격이 오르는지 내리는지 볼 때 참고합니다."
               }
             ]
-          },
-          {
-            "topic": "산업:로봇:weak",
-            "industry": "로봇",
-            "direction": "weak",
-            "label": "로봇 약세",
-            "median_change_pct": -2.86,
-            "benchmark_change_pct": -0.89,
-            "relative_change_pct_point": -1.96,
-            "breadth": "2/3",
-            "raw_score": 4.306,
-            "repetition_penalty": 2.05,
-            "score": 2.256,
-            "new_evidence_count": 3,
-            "persistent_major": false,
-            "evidence": [
-              {
-                "id": "d9b2a105ae08",
-                "industry": "로봇",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Teradyne(TER)",
-                "value": "$223.1",
-                "observed_label": "2026.12.22",
-                "change_pct": -8.663171174997341,
-                "change_pct_label": "-8.7%",
-                "yoy_pct": -7.427918918321829,
-                "yoy_pct_label": "-7.4%",
-                "meaning": "Teradyne 주가는 반도체 테스트 장비와 산업 자동화 수요에 대한 시장 평가를 보여줍니다."
-              },
-              {
-                "id": "37f3343d0417",
-                "industry": "로봇",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Mobileye(MBLY)",
-                "value": "$4.76",
-                "observed_label": "2026.12.22",
-                "change_pct": -2.857140076751319,
-                "change_pct_label": "-2.9%",
-                "yoy_pct": -57.61353140773204,
-                "yoy_pct_label": "-57.6%",
-                "meaning": "Mobileye 주가는 운전자 보조와 자율주행 소프트웨어 수요에 대한 시장 평가를 보여줍니다."
-              },
-              {
-                "id": "d3774ca8e71c",
-                "industry": "로봇",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Uber(UBER)",
-                "value": "$61.01",
-                "observed_label": "2026.12.22",
-                "change_pct": 0.9682272706035944,
-                "change_pct_label": "+1.0%",
-                "yoy_pct": -26.375813880341703,
-                "yoy_pct_label": "-26.4%",
-                "meaning": "Uber 주가는 차량 호출 수요와 자율주행 네트워크 협력 기대를 보여줍니다."
-              }
-            ],
-            "fundamental_checks": [
-              {
-                "id": "3604ed31e67f",
-                "industry": "로봇",
-                "group": "산업 장비 가격",
-                "kind": "산업 장비 가격",
-                "name": "미국 산업 제어장치 PPI",
-                "value": "379.9 지수",
-                "observed_label": "2026.11",
-                "change_pct": 0.5278741357549466,
-                "change_pct_label": "+0.5%",
-                "yoy_pct": 10.868708799145566,
-                "yoy_pct_label": "+10.9%",
-                "meaning": "로봇과 설비투자에 들어가는 산업 제어장치 가격 흐름을 확인합니다."
-              },
-              {
-                "id": "6e0aeb2da3be",
-                "industry": "로봇",
-                "group": "수출",
-                "kind": "수출 지표",
-                "name": "한국 수출 산업용 로봇(847950)",
-                "value": "$0.01B",
-                "observed_label": "2026.11",
-                "change_pct": -38.19205011383572,
-                "change_pct_label": "-38.2%",
-                "yoy_pct": -17.284477124679686,
-                "yoy_pct_label": "-17.3%",
-                "meaning": "산업용 로봇 수출은 해당 품목의 대외 수요와 가격/물량 사이클을 확인하는 지표입니다."
-              }
-            ]
-          },
-          {
-            "topic": "산업:스테이블코인:weak",
-            "industry": "스테이블코인",
-            "direction": "weak",
-            "label": "스테이블코인 약세",
-            "median_change_pct": -1.53,
-            "benchmark_change_pct": -0.89,
-            "relative_change_pct_point": -0.63,
-            "breadth": "2/2",
-            "raw_score": 2.992,
-            "repetition_penalty": 1.15,
-            "score": 1.842,
-            "new_evidence_count": 2,
-            "persistent_major": false,
-            "evidence": [
-              {
-                "id": "3054b46e95f2",
-                "industry": "스테이블코인",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Coinbase(COIN)",
-                "value": "$94.84",
-                "observed_label": "2026.12.22",
-                "change_pct": -2.0551538320077167,
-                "change_pct_label": "-2.1%",
-                "yoy_pct": -59.90360764919945,
-                "yoy_pct_label": "-59.9%",
-                "meaning": "Coinbase 주가는 암호자산 거래와 스테이블코인 관련 수익 기대를 보여줍니다."
-              },
-              {
-                "id": "f1f724a230f7",
-                "industry": "스테이블코인",
-                "group": "대표주가",
-                "kind": "대표주가(주식 가격)",
-                "name": "Circle(CRCL)",
-                "value": "$45.72",
-                "observed_label": "2026.12.22",
-                "change_pct": -0.9961002196466007,
-                "change_pct_label": "-1.0%",
-                "yoy_pct": -42.345524008539535,
-                "yoy_pct_label": "-42.3%",
-                "meaning": "Circle 주가는 USDC 유통량과 스테이블코인 결제 시장 성장 기대를 보여줍니다."
-              }
-            ],
-            "fundamental_checks": [
-              {
-                "id": "c9e38f8f2070",
-                "industry": "스테이블코인",
-                "group": "유통량",
-                "kind": "유통량",
-                "name": "전체 스테이블코인 유통량",
-                "value": "$280.8B",
-                "observed_label": "2026.12.22",
-                "change_pct": 0.21248112487246562,
-                "change_pct_label": "+0.2%",
-                "yoy_pct": -8.42960164995431,
-                "yoy_pct_label": "-8.4%",
-                "meaning": "달러 연동 스테이블코인의 유통량 변화로 온체인 달러 유동성과 결제/거래 수요를 확인합니다."
-              },
-              {
-                "id": "9833e22b7865",
-                "industry": "스테이블코인",
-                "group": "유통량",
-                "kind": "유통량",
-                "name": "USDT 유통량",
-                "value": "$170.0B",
-                "observed_label": "2026.12.22",
-                "change_pct": 0.002416521014536599,
-                "change_pct_label": "+0.0%",
-                "yoy_pct": -9.140071574381569,
-                "yoy_pct_label": "-9.1%",
-                "meaning": "달러 연동 스테이블코인의 유통량 변화로 온체인 달러 유동성과 결제/거래 수요를 확인합니다."
-              }
-            ]
           }
         ],
         "cross_assets": [
@@ -103768,12 +103588,12 @@
             "group": "유가",
             "kind": "원자재/에너지 가격",
             "name": "WTI 선물(CL)",
-            "value": "$84.44",
+            "value": "$84.32",
             "observed_label": "2026.12.22",
-            "change_pct": 3.051012845389778,
-            "change_pct_label": "+3.1%",
-            "yoy_pct": 47.05678358428489,
-            "yoy_pct_label": "+47.1%",
+            "change_pct": 2.904560876868234,
+            "change_pct_label": "+2.9%",
+            "yoy_pct": 46.847792378417985,
+            "yoy_pct_label": "+46.8%",
             "meaning": "WTI 선물은 국제 유가가 장중에 어떻게 움직이는지 보여줍니다. 정유사 마진과 화학 업체의 원가 부담을 빠르게 확인할 때 봅니다."
           },
           {
@@ -103782,12 +103602,12 @@
             "group": "유가",
             "kind": "원자재/에너지 가격",
             "name": "Brent 선물(BZ)",
-            "value": "$91.37",
+            "value": "$91.31",
             "observed_label": "2026.12.22",
-            "change_pct": 0.8387618707770272,
+            "change_pct": 0.7725382888499999,
             "change_pct_label": "+0.8%",
-            "yoy_pct": 50.156129889536146,
-            "yoy_pct_label": "+50.2%",
+            "yoy_pct": 50.057518238767074,
+            "yoy_pct_label": "+50.1%",
             "meaning": "Brent 선물은 유럽과 글로벌 원유 시장의 장중 가격 흐름을 보여줍니다. 중동 리스크와 국제 에너지 비용 변화를 빠르게 확인할 때 봅니다."
           },
           {
@@ -103796,12 +103616,12 @@
             "group": "공포지수",
             "kind": "공포지수",
             "name": "VIX",
-            "value": "17.58 지수",
+            "value": "17.35 지수",
             "observed_label": "2026.12.22",
-            "change_pct": 3.4117642570944406,
-            "change_pct_label": "+3.4%",
-            "yoy_pct": 17.5919742340799,
-            "yoy_pct_label": "+17.6%",
+            "change_pct": 2.058825773351325,
+            "change_pct_label": "+2.1%",
+            "yoy_pct": 16.053515737954793,
+            "yoy_pct_label": "+16.1%",
             "meaning": "VIX는 S&P 500 옵션 가격에 반영된 향후 변동성 기대입니다. 높을수록 미국 증시의 불안과 위험회피가 커졌다는 뜻입니다."
           },
           {
@@ -103810,11 +103630,11 @@
             "group": "환율",
             "kind": "환율",
             "name": "원/달러 환율",
-            "value": "1,337.1원",
-            "observed_label": "2026.12.22",
-            "change_pct": -0.3948188864521529,
-            "change_pct_label": "-0.4%",
-            "yoy_pct": -7.010873851454901,
+            "value": "1,337.0원",
+            "observed_label": "2026.12.23",
+            "change_pct": 0.4093060609311028,
+            "change_pct_label": "+0.4%",
+            "yoy_pct": -7.020611223412077,
             "yoy_pct_label": "-7.0%",
             "meaning": "달러 한 단위를 사는 데 필요한 원화 가격입니다. 수출주 실적과 외국인 수급에 큰 영향을 줍니다."
           },
@@ -103824,12 +103644,12 @@
             "group": "선물",
             "kind": "선물",
             "name": "S&P500 선물",
-            "value": "7,375.2 지수",
+            "value": "7,390.2 지수",
             "observed_label": "2026.12.22",
-            "change_pct": -0.5327219393775895,
-            "change_pct_label": "-0.5%",
-            "yoy_pct": 7.003989844033365,
-            "yoy_pct_label": "+7.0%",
+            "change_pct": -0.3304224687278756,
+            "change_pct_label": "-0.3%",
+            "yoy_pct": 7.2216177003989745,
+            "yoy_pct_label": "+7.2%",
             "meaning": "미국 S&P500 선물 가격입니다. 한국 시간 장중에 미국 증시 기대가 어떻게 바뀌는지 빠르게 보여줍니다."
           },
           {
@@ -103838,12 +103658,12 @@
             "group": "선물",
             "kind": "선물",
             "name": "나스닥100 선물",
-            "value": "27,750.5 지수",
+            "value": "27,874.0 지수",
             "observed_label": "2026.12.22",
-            "change_pct": -1.5153934877118247,
-            "change_pct_label": "-1.5%",
-            "yoy_pct": 9.010380350987468,
-            "yoy_pct_label": "+9.0%",
+            "change_pct": -1.0771005234673003,
+            "change_pct_label": "-1.1%",
+            "yoy_pct": 9.49551690612509,
+            "yoy_pct_label": "+9.5%",
             "meaning": "미국 나스닥100 선물 가격입니다. AI, 반도체, 성장주 투자심리가 장중에 강해지는지 약해지는지 볼 때 사용합니다."
           },
           {
@@ -103852,12 +103672,12 @@
             "group": "크립토",
             "kind": "크립토",
             "name": "비트코인",
-            "value": "$46,368.9",
-            "observed_label": "2026.12.22",
-            "change_pct": 3.0778085350225304,
-            "change_pct_label": "+3.1%",
-            "yoy_pct": -47.01237285880978,
-            "yoy_pct_label": "-47.0%",
+            "value": "$47,450.9",
+            "observed_label": "2026.12.23",
+            "change_pct": 5.483151855168988,
+            "change_pct_label": "+5.5%",
+            "yoy_pct": -45.77589493202918,
+            "yoy_pct_label": "-45.8%",
             "meaning": "비트코인 가격입니다. 글로벌 위험선호와 암호자산 유동성 분위기를 빠르게 보여줍니다."
           },
           {
@@ -103868,23 +103688,23 @@
             "name": "달러인덱스",
             "value": "106.1 지수",
             "observed_label": "2026.12.22",
-            "change_pct": -0.03673837933152457,
+            "change_pct": -0.033914008620006264,
             "change_pct_label": "-0.0%",
-            "yoy_pct": 7.978229055107078,
+            "yoy_pct": 7.981279881407466,
             "yoy_pct_label": "+8.0%",
             "meaning": "달러가 주요 통화 대비 강한지 보여주는 지수입니다. 달러 강세는 원자재와 신흥국 증시에 부담으로 작용할 수 있습니다."
           }
         ],
         "freshness": {
-          "generated_at": "2026-12-23T05:38:26+09:00",
-          "last_checked_at": "2026-12-23T05:38:26+09:00",
-          "latest_observed_at": "2026-12-22",
+          "generated_at": "2026-12-23T09:55:31+09:00",
+          "last_checked_at": "2026-12-23T09:55:31+09:00",
+          "latest_observed_at": "2026-12-23",
           "status": "delayed",
           "as_of_date": "2026-12-23",
           "total_count": 230,
           "current_count": 225,
-          "updated_count": 131,
-          "waiting_count": 99,
+          "updated_count": 132,
+          "waiting_count": 98,
           "delayed_count": 5,
           "failed_count": 0,
           "sources": [
@@ -104112,12 +103932,12 @@
               "name": "Yahoo Finance chart API",
               "total_count": 65,
               "current_count": 65,
-              "updated_count": 63,
-              "waiting_count": 2,
+              "updated_count": 64,
+              "waiting_count": 1,
               "delayed_count": 0,
               "failed_count": 0,
-              "last_checked_at": "2026-12-23T05:38:26+09:00",
-              "latest_observed_at": "2026-12-22"
+              "last_checked_at": "2026-12-23T09:55:31+09:00",
+              "latest_observed_at": "2026-12-23"
             },
             {
               "name": "openFDA Drugs@FDA API",
@@ -104172,22 +103992,18 @@
           },
           {
             "industry": "로봇",
+            "penalty": 2.7
+          },
+          {
+            "industry": "스테이블코인",
             "penalty": 2.05
           },
           {
             "industry": "매크로",
-            "penalty": 1.3
-          },
-          {
-            "industry": "스테이블코인",
-            "penalty": 1.15
-          },
-          {
-            "industry": "조선",
             "penalty": 0.65
           },
           {
-            "industry": "방산",
+            "industry": "조선",
             "penalty": 0.4
           }
         ],
@@ -104196,23 +104012,21 @@
     },
     "low_signal": false,
     "gemini_call_attempted": true,
-    "gemini_daily_count": 1,
-    "id": "2026-12-23-intraday-9d422aceb2",
+    "gemini_daily_count": 2,
+    "id": "2026-12-23-intraday-9cf987e83c",
     "card_type": "intraday",
     "card_type_label": "장중",
-    "generated_at": "2026-12-23T05:39:04+09:00",
+    "generated_at": "2026-12-23T09:55:48+09:00",
     "session_context": {
-      "key": "us",
-      "label": "미국장",
+      "key": "korea",
+      "label": "한국장",
       "benchmark_names": [
-        "S&P 500",
-        "S&P500 선물",
-        "나스닥",
-        "나스닥100 선물"
+        "코스피",
+        "코스닥"
       ],
-      "prompt_focus": "미국 지수, 환율, 미국 대표주 흐름을 중심으로 쓰고, 내일 한국장에 줄 함의로 마무리한다."
+      "prompt_focus": "코스피·코스닥과 국내 수급 흐름을 중심으로 쓰고, 남은 한국장 또는 다음 한국장에 줄 함의로 마무리한다."
     },
-    "gate_reason": "유의미한 변화: Teradyne(TER)",
+    "gate_reason": "유의미한 변화: 코스피",
     "metric_snapshot": {
       "5ed091c07283": {
         "id": "5ed091c07283",
@@ -104889,10 +104703,10 @@
         "name": "삼성전자(005930.KS)",
         "industry": "반도체",
         "group": "대표주가",
-        "value": 178300.0,
-        "display_value": "178,300원",
-        "observed_at": "2026-12-22",
-        "change_pct": -3.933189655172409
+        "value": 185200.0,
+        "display_value": "185,200원",
+        "observed_at": "2026-12-23",
+        "change_pct": 3.521520402459477
       },
       "308bbd1b432a": {
         "id": "308bbd1b432a",
@@ -104909,10 +104723,10 @@
         "name": "SK하이닉스(000660.KS)",
         "industry": "반도체",
         "group": "대표주가",
-        "value": 1177000.0,
-        "display_value": "1,177,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": -5.613472333600644
+        "value": 1210000.0,
+        "display_value": "1,210,000원",
+        "observed_at": "2026-12-23",
+        "change_pct": 2.368866328257191
       },
       "df08e35f00ed": {
         "id": "df08e35f00ed",
@@ -104999,10 +104813,10 @@
         "name": "NAVER(035420.KS)",
         "industry": "데이터인프라",
         "group": "대표주가",
-        "value": 155800.0,
-        "display_value": "155,800원",
-        "observed_at": "2026-12-22",
-        "change_pct": -0.5108556832694733
+        "value": 158600.0,
+        "display_value": "158,600원",
+        "observed_at": "2026-12-23",
+        "change_pct": 1.797175866495504
       },
       "4af5a09d8c1f": {
         "id": "4af5a09d8c1f",
@@ -105029,10 +104843,10 @@
         "name": "현대차(005380.KS)",
         "industry": "자동차",
         "group": "대표주가",
-        "value": 315000.0,
-        "display_value": "315,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": 0.31847133757962887
+        "value": 326000.0,
+        "display_value": "326,000원",
+        "observed_at": "2026-12-23",
+        "change_pct": 3.164556962025311
       },
       "bb4517dfeb65": {
         "id": "bb4517dfeb65",
@@ -105049,10 +104863,10 @@
         "name": "LG에너지솔루션(373220.KS)",
         "industry": "전기차",
         "group": "대표주가",
-        "value": 350500.0,
-        "display_value": "350,500원",
-        "observed_at": "2026-12-22",
-        "change_pct": -0.42613636363636465
+        "value": 358000.0,
+        "display_value": "358,000원",
+        "observed_at": "2026-12-23",
+        "change_pct": 2.1398002853067144
       },
       "b410cee1fb25": {
         "id": "b410cee1fb25",
@@ -105089,10 +104903,10 @@
         "name": "HD현대중공업(329180.KS)",
         "industry": "조선",
         "group": "대표주가",
-        "value": 279500.0,
-        "display_value": "279,500원",
-        "observed_at": "2026-12-22",
-        "change_pct": 1.26811594202898
+        "value": 284500.0,
+        "display_value": "284,500원",
+        "observed_at": "2026-12-23",
+        "change_pct": 1.6071428571428514
       },
       "d240866c2602": {
         "id": "d240866c2602",
@@ -105109,10 +104923,10 @@
         "name": "POSCO홀딩스(005490.KS)",
         "industry": "철강/소재",
         "group": "대표주가",
-        "value": 274000.0,
-        "display_value": "274,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": 0.1828153564899404
+        "value": 283500.0,
+        "display_value": "283,500원",
+        "observed_at": "2026-12-23",
+        "change_pct": 3.656307129798897
       },
       "4e6caef16f26": {
         "id": "4e6caef16f26",
@@ -105129,10 +104943,10 @@
         "name": "LG화학(051910.KS)",
         "industry": "화학/정유",
         "group": "대표주가",
-        "value": 267000.0,
-        "display_value": "267,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": 0.5649717514124353
+        "value": 269000.0,
+        "display_value": "269,000원",
+        "observed_at": "2026-12-23",
+        "change_pct": 0.9380863039399667
       },
       "844af39f856d": {
         "id": "844af39f856d",
@@ -105149,10 +104963,10 @@
         "name": "KB금융(105560.KS)",
         "industry": "은행/금융",
         "group": "대표주가",
-        "value": 140500.0,
-        "display_value": "140,500원",
-        "observed_at": "2026-12-22",
-        "change_pct": 0.21398002853068032
+        "value": 144200.0,
+        "display_value": "144,200원",
+        "observed_at": "2026-12-23",
+        "change_pct": 2.9264810849393363
       },
       "0b637efd9c49": {
         "id": "0b637efd9c49",
@@ -105169,10 +104983,10 @@
         "name": "현대건설(000720.KS)",
         "industry": "건설/부동산",
         "group": "대표주가",
-        "value": 84100.0,
-        "display_value": "84,100원",
-        "observed_at": "2026-12-22",
-        "change_pct": -0.11876484560570111
+        "value": 90600.0,
+        "display_value": "90,600원",
+        "observed_at": "2026-12-23",
+        "change_pct": 7.600950118764849
       },
       "7e86761dbeda": {
         "id": "7e86761dbeda",
@@ -105189,10 +105003,10 @@
         "name": "한화에어로스페이스(012450.KS)",
         "industry": "방산",
         "group": "대표주가",
-        "value": 727000.0,
-        "display_value": "727,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": 4.00572246065809
+        "value": 754000.0,
+        "display_value": "754,000원",
+        "observed_at": "2026-12-23",
+        "change_pct": 3.8567493112947604
       },
       "880406c0aba7": {
         "id": "880406c0aba7",
@@ -105229,10 +105043,10 @@
         "name": "한국전력(015760.KS)",
         "industry": "전력",
         "group": "대표주가",
-        "value": 26200.0,
-        "display_value": "26,200원",
-        "observed_at": "2026-12-22",
-        "change_pct": -3.4990791896869267
+        "value": 26750.0,
+        "display_value": "26,750원",
+        "observed_at": "2026-12-23",
+        "change_pct": 1.904761904761898
       },
       "5c34f945ce51": {
         "id": "5c34f945ce51",
@@ -105249,10 +105063,10 @@
         "name": "두산로보틱스(454910.KS)",
         "industry": "로봇",
         "group": "대표주가",
-        "value": 56700.0,
-        "display_value": "56,700원",
-        "observed_at": "2026-12-22",
-        "change_pct": -2.409638554216864
+        "value": 58300.0,
+        "display_value": "58,300원",
+        "observed_at": "2026-12-23",
+        "change_pct": 2.1015761821365997
       },
       "d9b2a105ae08": {
         "id": "d9b2a105ae08",
@@ -105269,10 +105083,10 @@
         "name": "쎄트렉아이(099320.KQ)",
         "industry": "우주",
         "group": "대표주가",
-        "value": 95300.0,
-        "display_value": "95,300원",
-        "observed_at": "2026-12-22",
-        "change_pct": 0.527426160337563
+        "value": 94200.0,
+        "display_value": "94,200원",
+        "observed_at": "2026-12-23",
+        "change_pct": -1.1542497376705096
       },
       "f23893f07b0e": {
         "id": "f23893f07b0e",
@@ -105289,10 +105103,10 @@
         "name": "삼성바이오로직스(207940.KS)",
         "industry": "바이오",
         "group": "대표주가",
-        "value": 1403000.0,
-        "display_value": "1,403,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": 2.783882783882774
+        "value": 1429000.0,
+        "display_value": "1,429,000원",
+        "observed_at": "2026-12-23",
+        "change_pct": 1.708185053380773
       },
       "426f63931dfa": {
         "id": "426f63931dfa",
@@ -105309,10 +105123,10 @@
         "name": "삼성SDI(006400.KS)",
         "industry": "배터리",
         "group": "대표주가",
-        "value": 440000.0,
-        "display_value": "440,000원",
-        "observed_at": "2026-12-22",
-        "change_pct": -6.382978723404253
+        "value": 444250.0,
+        "display_value": "444,250원",
+        "observed_at": "2026-12-23",
+        "change_pct": 0.7369614512471756
       },
       "8f9705d7a4f7": {
         "id": "8f9705d7a4f7",
@@ -105329,30 +105143,30 @@
         "name": "WTI 선물(CL)",
         "industry": "화학/정유",
         "group": "유가",
-        "value": 84.44000244140625,
-        "display_value": "$84.44",
+        "value": 84.31999969482422,
+        "display_value": "$84.32",
         "observed_at": "2026-12-22",
-        "change_pct": 3.051012845389778
+        "change_pct": 2.904560876868234
       },
       "83a5c9965b0c": {
         "id": "83a5c9965b0c",
         "name": "Brent 선물(BZ)",
         "industry": "화학/정유",
         "group": "유가",
-        "value": 91.37000274658203,
-        "display_value": "$91.37",
+        "value": 91.30999755859375,
+        "display_value": "$91.31",
         "observed_at": "2026-12-22",
-        "change_pct": 0.8387618707770272
+        "change_pct": 0.7725382888499999
       },
       "0181bdbc8322": {
         "id": "0181bdbc8322",
         "name": "구리 선물(HG)",
         "industry": "철강/소재",
         "group": "원자재 가격",
-        "value": 5.4704999923706055,
-        "display_value": "$5.47",
+        "value": 5.484499931335449,
+        "display_value": "$5.48",
         "observed_at": "2026-12-22",
-        "change_pct": 1.006279617984407
+        "change_pct": 1.2647718493507876
       },
       "a024cf5e5916": {
         "id": "a024cf5e5916",
@@ -105369,20 +105183,20 @@
         "name": "코스피",
         "industry": "매크로",
         "group": "시장지수",
-        "value": 5159.169921875,
-        "display_value": "5,159.2 지수",
-        "observed_at": "2026-12-22",
-        "change_pct": -2.479423359351174
+        "value": 5304.56982421875,
+        "display_value": "5,304.6 지수",
+        "observed_at": "2026-12-23",
+        "change_pct": 0.2689804604057988
       },
       "d101ffa7a785": {
         "id": "d101ffa7a785",
         "name": "코스닥",
         "industry": "매크로",
         "group": "시장지수",
-        "value": 742.0,
-        "display_value": "742.0 지수",
-        "observed_at": "2026-12-22",
-        "change_pct": -2.2642556390530144
+        "value": 746.3099975585938,
+        "display_value": "746.3 지수",
+        "observed_at": "2026-12-23",
+        "change_pct": -1.696545639614977
       },
       "8ccfe639730a": {
         "id": "8ccfe639730a",
@@ -105419,109 +105233,109 @@
         "name": "VIX",
         "industry": "매크로",
         "group": "공포지수",
-        "value": 17.579999923706055,
-        "display_value": "17.58 지수",
+        "value": 17.350000381469727,
+        "display_value": "17.35 지수",
         "observed_at": "2026-12-22",
-        "change_pct": 3.4117642570944406
+        "change_pct": 2.058825773351325
       },
       "c0e679b6845a": {
         "id": "c0e679b6845a",
         "name": "원/달러 환율",
         "industry": "매크로",
         "group": "환율",
-        "value": 1337.0999755859375,
-        "display_value": "1,337.1원",
-        "observed_at": "2026-12-22",
-        "change_pct": -0.3948188864521529
+        "value": 1336.9599609375,
+        "display_value": "1,337.0원",
+        "observed_at": "2026-12-23",
+        "change_pct": 0.4093060609311028
       },
       "88b0c279358b": {
         "id": "88b0c279358b",
         "name": "엔/달러 환율",
         "industry": "매크로",
         "group": "엔캐리",
-        "value": 161.67599487304688,
-        "display_value": "161.7 엔",
-        "observed_at": "2026-12-22",
-        "change_pct": -0.009276577039329936
+        "value": 161.59300231933594,
+        "display_value": "161.6 엔",
+        "observed_at": "2026-12-23",
+        "change_pct": -0.0612269145136235
       },
       "85e446c2ef95": {
         "id": "85e446c2ef95",
         "name": "엔/원 환율",
         "industry": "매크로",
         "group": "엔캐리",
-        "value": 8.248000144958496,
-        "display_value": "8.25원",
-        "observed_at": "2026-12-22",
-        "change_pct": -0.6812146337122016
+        "value": 8.258000373840332,
+        "display_value": "8.26원",
+        "observed_at": "2026-12-23",
+        "change_pct": 0.2874110020181009
       },
       "dafbb2c9961d": {
         "id": "dafbb2c9961d",
         "name": "S&P500 선물",
         "industry": "매크로",
         "group": "선물",
-        "value": 7375.25,
-        "display_value": "7,375.2 지수",
+        "value": 7390.25,
+        "display_value": "7,390.2 지수",
         "observed_at": "2026-12-22",
-        "change_pct": -0.5327219393775895
+        "change_pct": -0.3304224687278756
       },
       "b189df60a08a": {
         "id": "b189df60a08a",
         "name": "나스닥100 선물",
         "industry": "매크로",
         "group": "선물",
-        "value": 27750.5,
-        "display_value": "27,750.5 지수",
+        "value": 27874.0,
+        "display_value": "27,874.0 지수",
         "observed_at": "2026-12-22",
-        "change_pct": -1.5153934877118247
+        "change_pct": -1.0771005234673003
       },
       "7375616ee7f6": {
         "id": "7375616ee7f6",
         "name": "금 선물",
         "industry": "매크로",
         "group": "원자재 가격",
-        "value": 3609.699951171875,
-        "display_value": "$3,609.7",
+        "value": 3617.10009765625,
+        "display_value": "$3,617.1",
         "observed_at": "2026-12-22",
-        "change_pct": -0.7205905518737232
+        "change_pct": -0.5170605680145712
       },
       "956c2a3a9c19": {
         "id": "956c2a3a9c19",
         "name": "비트코인",
         "industry": "매크로",
         "group": "크립토",
-        "value": 46368.8515625,
-        "display_value": "$46,368.9",
-        "observed_at": "2026-12-22",
-        "change_pct": 3.0778085350225304
+        "value": 47450.87890625,
+        "display_value": "$47,450.9",
+        "observed_at": "2026-12-23",
+        "change_pct": 5.483151855168988
       },
       "0712031212cf": {
         "id": "0712031212cf",
         "name": "이더리움",
         "industry": "매크로",
         "group": "크립토",
-        "value": 1502.4000244140625,
-        "display_value": "$1,502.4",
-        "observed_at": "2026-12-22",
-        "change_pct": 1.1258240219229165
+        "value": 1527.719970703125,
+        "display_value": "$1,527.7",
+        "observed_at": "2026-12-23",
+        "change_pct": 2.8300974451550998
       },
       "ba953b12a4d4": {
         "id": "ba953b12a4d4",
         "name": "달러인덱스",
         "industry": "매크로",
         "group": "환율",
-        "value": 106.12100219726562,
+        "value": 106.1240005493164,
         "display_value": "106.1 지수",
         "observed_at": "2026-12-22",
-        "change_pct": -0.03673837933152457
+        "change_pct": -0.033914008620006264
       },
       "a3fb178fac70": {
         "id": "a3fb178fac70",
         "name": "KOSPI200",
         "industry": "매크로",
         "group": "선물",
-        "value": 789.8300170898438,
-        "display_value": "789.8 지수",
-        "observed_at": "2026-12-22",
+        "value": 813.6500244140625,
+        "display_value": "813.7 지수",
+        "observed_at": "2026-12-23",
         "change_pct": null
       },
       "c9e38f8f2070": {
@@ -106516,15 +106330,49 @@
       }
     },
     "trajectory": {
-      "movers": [],
+      "movers": [
+        {
+          "name": "코스피",
+          "change_pct": 2.82,
+          "display_value": "5,304.6 지수"
+        },
+        {
+          "name": "코스닥",
+          "change_pct": 0.58,
+          "display_value": "746.3 지수"
+        },
+        {
+          "name": "나스닥100 선물",
+          "change_pct": 0.45,
+          "display_value": "27,874.0 지수"
+        }
+      ],
       "yen_carry_risk": false,
       "summary": ""
     }
   },
   "briefing_index": {
     "version": 1,
-    "updated_at": "2026-12-23T05:39:04+09:00",
+    "updated_at": "2026-12-23T09:55:48+09:00",
     "cards": [
+      {
+        "id": "2026-12-23-intraday-9cf987e83c",
+        "date": "2026-12-23",
+        "card_type": "intraday",
+        "card_type_label": "장중",
+        "generated_at": "2026-12-23T09:55:48+09:00",
+        "generated_label": "2026-12-23 09:55 KST",
+        "headline": "반도체·자동차 중심의 코스피 반등과 개인 수급 유입",
+        "low_signal": false,
+        "session_label": "한국장",
+        "gate_reason": "유의미한 변화: 코스피",
+        "gemini_call_attempted": true,
+        "narrative_topics": [
+          "산업:반도체:strong",
+          "산업:자동차:strong",
+          "산업:매크로:strong"
+        ]
+      },
       {
         "id": "2026-12-23-intraday-9d422aceb2",
         "date": "2026-12-23",
@@ -107931,24 +107779,6 @@
           "산업:방산:strong",
           "산업:매크로:strong"
         ]
-      },
-      {
-        "id": "2026-11-27-intraday-3111654114",
-        "date": "2026-11-27",
-        "card_type": "intraday",
-        "card_type_label": "장중",
-        "generated_at": "2026-11-27T02:28:38+09:00",
-        "generated_label": "2026-11-27 02:28 KST",
-        "headline": "미국 증시 변동성 완화와 구리 가격 반등",
-        "low_signal": false,
-        "session_label": "미국장",
-        "gate_reason": "유의미한 변화: VIX",
-        "gemini_call_attempted": true,
-        "narrative_topics": [
-          "산업:철강/소재:strong",
-          "산업:매크로:strong",
-          "산업:화학/정유:weak"
-        ]
       }
     ]
   },
@@ -107957,5 +107787,5 @@
     "no_new_data": 1,
     "failed": 0
   },
-  "prices_refreshed_at": "2026-12-23T05:38:26+09:00"
+  "prices_refreshed_at": "2026-12-23T09:55:31+09:00"
 }

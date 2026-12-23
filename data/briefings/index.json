@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T05:39:04+09:00",
+  "updated_at": "2026-12-23T09:55:48+09:00",
   "cards": [
+    {
+      "id": "2026-12-23-intraday-9cf987e83c",
+      "date": "2026-12-23",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-23T09:55:48+09:00",
+      "generated_label": "2026-12-23 09:55 KST",
+      "headline": "반도체·자동차 중심의 코스피 반등과 개인 수급 유입",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스피",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:자동차:strong",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-23-intraday-9d422aceb2",
       "date": "2026-12-23",
@@ -1407,24 +1425,6 @@
         "산업:조선:strong",
         "산업:방산:strong",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-11-27-intraday-3111654114",
-      "date": "2026-11-27",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-27T02:28:38+09:00",
-      "generated_label": "2026-11-27 02:28 KST",
-      "headline": "미국 증시 변동성 완화와 구리 가격 반등",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:철강/소재:strong",
-        "산업:매크로:strong",
-        "산업:화학/정유:weak"
       ]
     }
   ]
