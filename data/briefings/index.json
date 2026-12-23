@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T21:36:47+09:00",
+  "updated_at": "2026-12-23T23:34:45+09:00",
   "cards": [
+    {
+      "id": "2026-12-23-intraday-b512d2ebc6",
+      "date": "2026-12-23",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-23T23:34:45+09:00",
+      "generated_label": "2026-12-23 23:34 KST",
+      "headline": "미국 반도체주 급락과 나스닥 약세, 한국장 투자심리 위축 우려",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:로봇:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-23-intraday-3d041ea002",
       "date": "2026-12-23",
@@ -1407,24 +1425,6 @@
         "산업:반도체:strong",
         "산업:매크로:strong",
         "산업:철강/소재:strong"
-      ]
-    },
-    {
-      "id": "2026-11-28-intraday-81643b62ba",
-      "date": "2026-11-28",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-28T02:06:38+09:00",
-      "generated_label": "2026-11-28 02:06 KST",
-      "headline": "미국 증시 변동성 완화와 반도체·데이터인프라의 조정",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:데이터인프라:weak",
-        "산업:매크로:strong"
       ]
     }
   ]
