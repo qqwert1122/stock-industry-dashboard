@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:55:48+09:00",
+  "updated_at": "2026-12-23T12:04:34+09:00",
   "cards": [
+    {
+      "id": "2026-12-23-morning-f78f61912e",
+      "date": "2026-12-23",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-23T12:04:34+09:00",
+      "generated_label": "2026-12-23 12:04 KST",
+      "headline": "국내 증시 조정 속 반도체 중심의 방어력 확인",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-23-intraday-9cf987e83c",
       "date": "2026-12-23",
@@ -1407,24 +1424,6 @@
         "산업:반도체:strong",
         "산업:매크로:strong",
         "산업:방산:strong"
-      ]
-    },
-    {
-      "id": "2026-11-27-intraday-75bc413aeb",
-      "date": "2026-11-27",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-11-27T10:06:15+09:00",
-      "generated_label": "2026-11-27 10:06 KST",
-      "headline": "코스닥 급반등과 조선·방산 중심의 수급 쏠림",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "유의미한 변화: 코스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:조선:strong",
-        "산업:방산:strong",
-        "산업:매크로:strong"
       ]
     }
   ]
