@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:36:00+09:00",
+  "updated_at": "2026-12-24T12:00:51+09:00",
   "cards": [
+    {
+      "id": "2026-12-24-morning-596f16761a",
+      "date": "2026-12-24",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-24T12:00:51+09:00",
+      "generated_label": "2026-12-24 12:00 KST",
+      "headline": "반도체 중심의 코스피 강세와 기관의 수급 변화",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-24-intraday-a2c4073e56",
       "date": "2026-12-24",
@@ -1408,23 +1425,6 @@
       "narrative_topics": [
         "산업:반도체:strong",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-11-29-morning-ccc9285ab5",
-      "date": "2026-11-29",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-11-29T12:28:41+09:00",
-      "generated_label": "2026-11-29 12:28 KST",
-      "headline": "반도체 중심의 강세와 외국인 수급의 엇박자",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:매크로:weak"
       ]
     }
   ]
