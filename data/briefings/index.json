@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T23:34:30+09:00",
+  "updated_at": "2026-12-25T05:25:19+09:00",
   "cards": [
+    {
+      "id": "2026-12-25-intraday-d319e93d00",
+      "date": "2026-12-25",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-25T05:25:19+09:00",
+      "generated_label": "2026-12-25 05:25 KST",
+      "headline": "미국 증시 선물 상승과 VIX 하락, 반도체는 숨 고르기",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: S&P500 선물",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:데이터인프라:weak",
+        "산업:스테이블코인:weak"
+      ]
+    },
     {
       "id": "2026-12-24-intraday-77aaf95ca0",
       "date": "2026-12-24",
@@ -1408,24 +1426,6 @@
         "산업:전력:strong",
         "산업:로봇:strong",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-12-01-intraday-9f211f5fac",
-      "date": "2026-12-01",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-01T18:11:13+09:00",
-      "generated_label": "2026-12-01 18:11 KST",
-      "headline": "스테이블코인 강세와 유가 급락으로 본 시장 변화",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: Brent 선물(BZ)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:스테이블코인:strong",
-        "산업:화학/정유:strong",
-        "산업:매크로:strong"
       ]
     }
   ]
