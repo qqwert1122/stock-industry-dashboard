@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:45:34+09:00",
+  "updated_at": "2026-12-24T23:34:30+09:00",
   "cards": [
+    {
+      "id": "2026-12-24-intraday-77aaf95ca0",
+      "date": "2026-12-24",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-24T23:34:30+09:00",
+      "generated_label": "2026-12-24 23:34 KST",
+      "headline": "미국 증시 나스닥 중심 상승, 에너지 가격 급락",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:데이터인프라:strong",
+        "산업:스테이블코인:strong",
+        "산업:반도체:weak"
+      ]
+    },
     {
       "id": "2026-12-24-intraday-efdee000ab",
       "date": "2026-12-24",
@@ -1408,24 +1426,6 @@
         "산업:스테이블코인:strong",
         "산업:화학/정유:strong",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-12-01-intraday-6db0004eda",
-      "date": "2026-12-01",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-01T04:52:29+09:00",
-      "generated_label": "2026-12-01 04:52 KST",
-      "headline": "미국 증시 반도체·로봇 주도 반등, 한국장 긍정적",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:로봇:strong",
-        "산업:데이터인프라:strong"
       ]
     }
   ]
