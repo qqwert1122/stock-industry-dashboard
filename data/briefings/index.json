@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T21:22:32+09:00",
+  "updated_at": "2026-12-25T23:27:50+09:00",
   "cards": [
+    {
+      "id": "2026-12-25-intraday-9754553597",
+      "date": "2026-12-25",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-25T23:27:50+09:00",
+      "generated_label": "2026-12-25 23:27 KST",
+      "headline": "미국장 휴장 속 환율 변동과 암호자산 흐름 주시",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 이더리움",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:매크로:strong",
+        "산업:스테이블코인:weak"
+      ]
+    },
     {
       "id": "2026-12-25-intraday-6ef28c8cb1",
       "date": "2026-12-25",
@@ -1407,24 +1424,6 @@
         "산업:스테이블코인:weak",
         "산업:배터리:strong",
         "산업:은행/금융:strong"
-      ]
-    },
-    {
-      "id": "2026-12-03-intraday-70475f2932",
-      "date": "2026-12-03",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-03T05:51:33+09:00",
-      "generated_label": "2026-12-03 05:51 KST",
-      "headline": "반도체·데이터인프라 약세 속 VIX 하락하며 시장 관망",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:데이터인프라:weak",
-        "산업:매크로:strong"
       ]
     }
   ]
