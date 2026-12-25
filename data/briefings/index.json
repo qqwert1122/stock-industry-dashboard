@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T05:00:01+09:00",
+  "updated_at": "2026-12-26T08:47:26+09:00",
   "cards": [
+    {
+      "id": "2026-12-26-intraday-501c1eed0c",
+      "date": "2026-12-26",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-26T08:47:26+09:00",
+      "generated_label": "2026-12-26 08:47 KST",
+      "headline": "우주 산업의 강세와 암호자산의 반등",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 이더리움",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:우주:strong",
+        "산업:전기차:weak",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-26-intraday-f672c87499",
       "date": "2026-12-26",
@@ -1406,24 +1424,6 @@
         "산업:반도체:strong",
         "산업:매크로:strong",
         "산업:방산:strong"
-      ]
-    },
-    {
-      "id": "2026-12-04-morning-c50c2e59aa",
-      "date": "2026-12-04",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-04T06:58:41+09:00",
-      "generated_label": "2026-12-04 06:58 KST",
-      "headline": "미국 금리 상승 속 반도체·방산·우주 중심의 강세 지속",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:방산:strong",
-        "산업:우주:strong"
       ]
     }
   ]
