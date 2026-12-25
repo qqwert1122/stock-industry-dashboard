@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T09:29:34+09:00",
+  "updated_at": "2026-12-25T11:53:54+09:00",
   "cards": [
+    {
+      "id": "2026-12-25-morning-75a0ae66ba",
+      "date": "2026-12-25",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-25T11:53:54+09:00",
+      "generated_label": "2026-12-25 11:53 KST",
+      "headline": "코스피·코스닥 수급 엇갈림 속 선물 시장 개인 순매수 전환",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:매크로:weak",
+        "산업:반도체:strong"
+      ]
+    },
     {
       "id": "2026-12-25-intraday-1f1c4759eb",
       "date": "2026-12-25",
@@ -1408,24 +1425,6 @@
         "산업:반도체:strong",
         "산업:로봇:strong",
         "산업:매크로:strong"
-      ]
-    },
-    {
-      "id": "2026-12-02-intraday-d99785a4d3",
-      "date": "2026-12-02",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-02T00:08:34+09:00",
-      "generated_label": "2026-12-02 00:08 KST",
-      "headline": "나스닥 반등과 반도체·스테이블코인 강세",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:스테이블코인:strong",
-        "산업:로봇:strong"
       ]
     }
   ]
