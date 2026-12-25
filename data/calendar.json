@@ -1,28 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T14:27:49",
+  "generated_at": "2026-12-25T20:00:00",
   "window": {
-    "from": "2026-12-18",
-    "to": "2027-03-25"
+    "from": "2026-12-19",
+    "to": "2027-03-26"
   },
   "events": [
-    {
-      "date": "2026-12-18",
-      "name": "미국 쿼드러플위칭",
-      "category": "market",
-      "country": "US",
-      "note": "3·6·9·12월 셋째 금요일 기준, 휴장 시 전영업일",
-      "d_day": -7,
-      "d_day_label": "D-7"
-    },
     {
       "date": "2026-12-25",
       "name": "KRX 휴장",
       "category": "holiday",
       "country": "KR",
       "note": "성탄절",
-      "d_day": 0,
-      "d_day_label": "D-day"
+      "d_day": -1,
+      "d_day_label": "D-1"
     },
     {
       "date": "2026-12-25",
@@ -30,8 +21,8 @@
       "category": "holiday",
       "country": "US",
       "note": "Christmas Day",
-      "d_day": 0,
-      "d_day_label": "D-day"
+      "d_day": -1,
+      "d_day_label": "D-1"
     },
     {
       "date": "2026-12-31",
@@ -39,8 +30,8 @@
       "category": "holiday",
       "country": "KR",
       "note": "연말 휴장일",
-      "d_day": 6,
-      "d_day_label": "D+6"
+      "d_day": 5,
+      "d_day_label": "D+5"
     },
     {
       "date": "2027-01-14",
@@ -48,8 +39,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 20,
-      "d_day_label": "D+20"
+      "d_day": 19,
+      "d_day_label": "D+19"
     },
     {
       "date": "2027-02-11",
@@ -57,8 +48,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 48,
-      "d_day_label": "D+48"
+      "d_day": 47,
+      "d_day_label": "D+47"
     },
     {
       "date": "2027-03-11",
@@ -66,8 +57,8 @@
       "category": "market",
       "country": "KR",
       "note": "3·6·9·12월 둘째 목요일 기준",
-      "d_day": 76,
-      "d_day_label": "D+76"
+      "d_day": 75,
+      "d_day_label": "D+75"
     },
     {
       "date": "2027-03-11",
@@ -75,8 +66,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 76,
-      "d_day_label": "D+76"
+      "d_day": 75,
+      "d_day_label": "D+75"
     },
     {
       "date": "2027-03-19",
@@ -84,29 +75,10 @@
       "category": "market",
       "country": "US",
       "note": "3·6·9·12월 셋째 금요일 기준, 휴장 시 전영업일",
-      "d_day": 84,
-      "d_day_label": "D+84"
+      "d_day": 83,
+      "d_day_label": "D+83"
     }
   ],
-  "upcoming": [
-    {
-      "date": "2026-12-25",
-      "name": "KRX 휴장",
-      "category": "holiday",
-      "country": "KR",
-      "note": "성탄절",
-      "d_day": 0,
-      "d_day_label": "D-day"
-    },
-    {
-      "date": "2026-12-25",
-      "name": "NYSE 휴장",
-      "category": "holiday",
-      "country": "US",
-      "note": "Christmas Day",
-      "d_day": 0,
-      "d_day_label": "D-day"
-    }
-  ],
+  "upcoming": [],
   "missing_years": []
 }

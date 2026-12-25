@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T23:27:50+09:00",
+  "updated_at": "2026-12-26T05:00:01+09:00",
   "cards": [
+    {
+      "id": "2026-12-26-intraday-f672c87499",
+      "date": "2026-12-26",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-26T05:00:01+09:00",
+      "generated_label": "2026-12-26 05:00 KST",
+      "headline": "미국 증시 반등 속 데이터인프라·반도체 약세 지속",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 이더리움",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:데이터인프라:weak",
+        "산업:반도체:weak",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-25-intraday-9754553597",
       "date": "2026-12-25",
@@ -1406,24 +1424,6 @@
         "산업:반도체:strong",
         "산업:방산:strong",
         "산업:우주:strong"
-      ]
-    },
-    {
-      "id": "2026-12-03-intraday-9ea3ff2b84",
-      "date": "2026-12-03",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-03T18:16:33+09:00",
-      "generated_label": "2026-12-03 18:16 KST",
-      "headline": "스테이블코인 약세와 VIX 상승으로 시장 경계감 확대",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: Circle(CRCL)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:스테이블코인:weak",
-        "산업:배터리:strong",
-        "산업:은행/금융:strong"
       ]
     }
   ]
