@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:45:57+09:00",
+  "updated_at": "2026-12-27T11:15:45+09:00",
   "cards": [
+    {
+      "id": "2026-12-27-morning-95ba319187",
+      "date": "2026-12-27",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-27T11:15:45+09:00",
+      "generated_label": "2026-12-27 11:15 KST",
+      "headline": "원/달러 환율 하락과 반도체 중심의 시장 기대",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-26-morning-87b3d823bd",
       "date": "2026-12-26",
@@ -1405,24 +1422,6 @@
         "산업:반도체:strong",
         "산업:매크로:strong",
         "산업:방산:strong"
-      ]
-    },
-    {
-      "id": "2026-12-04-intraday-b9b4f6c0bb",
-      "date": "2026-12-04",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-04T15:59:28+09:00",
-      "generated_label": "2026-12-04 15:59 KST",
-      "headline": "코스피·코스닥 동반 급락, 반도체와 조선주 중심의 투자심리 위축",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 코스피",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:조선:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
