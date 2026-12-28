@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:15:45+09:00",
+  "updated_at": "2026-12-28T11:39:48+09:00",
   "cards": [
+    {
+      "id": "2026-12-28-morning-604023f047",
+      "date": "2026-12-28",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-28T11:39:48+09:00",
+      "generated_label": "2026-12-28 11:39 KST",
+      "headline": "반도체 약세 속 개인 선물 매도 확대와 시장 조정",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak",
+        "산업:전기차:strong"
+      ]
+    },
     {
       "id": "2026-12-27-morning-95ba319187",
       "date": "2026-12-27",
@@ -1404,24 +1422,6 @@
         "산업:반도체:weak",
         "산업:매크로:weak",
         "산업:바이오:strong"
-      ]
-    },
-    {
-      "id": "2026-12-04-morning-d78621ddac",
-      "date": "2026-12-04",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-04T20:26:16+09:00",
-      "generated_label": "2026-12-04 20:26 KST",
-      "headline": "외국인 선물 순매수 확대와 반도체 주도 흐름",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:매크로:strong",
-        "산업:방산:strong"
       ]
     }
   ]
