@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T10:12:01+09:00",
+  "updated_at": "2026-12-29T13:33:41+09:00",
   "cards": [
+    {
+      "id": "2026-12-29-morning-c67bd1f0ee",
+      "date": "2026-12-29",
+      "card_type": "morning",
+      "card_type_label": "아침",
+      "generated_at": "2026-12-29T13:33:41+09:00",
+      "generated_label": "2026-12-29 13:33 KST",
+      "headline": "반도체 중심의 지수 반등과 기관의 선물 순매도 전환",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "일일 전체 빌드",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:strong",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-29-intraday-074d0af86f",
       "date": "2026-12-29",
@@ -1405,23 +1422,6 @@
       "narrative_topics": [
         "산업:철강/소재:strong",
         "산업:화학/정유:strong",
-        "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-12-06-morning-50a3971fa0",
-      "date": "2026-12-06",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-06T12:41:15+09:00",
-      "generated_label": "2026-12-06 12:41 KST",
-      "headline": "반도체 약세와 글로벌 위험회피 심리 확산",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
         "산업:매크로:weak"
       ]
     }
