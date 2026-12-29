@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T00:30:02+09:00",
+  "updated_at": "2026-12-30T00:33:28+09:00",
   "cards": [
+    {
+      "id": "2026-12-30-intraday-89ac4987ee",
+      "date": "2026-12-30",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-30T00:33:28+09:00",
+      "generated_label": "2026-12-30 00:33 KST",
+      "headline": "미국 반도체·로봇 약세 속 위험회피 심리 확산",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: Rocket Lab(RKLB)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:로봇:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-30-intraday-4684d1d5f9",
       "date": "2026-12-30",
@@ -1405,24 +1423,6 @@
         "산업:화학/정유:strong",
         "산업:배터리:strong",
         "산업:반도체:weak"
-      ]
-    },
-    {
-      "id": "2026-12-08-intraday-aed96fc0b0",
-      "date": "2026-12-08",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-08T05:25:51+09:00",
-      "generated_label": "2026-12-08 05:25 KST",
-      "headline": "미국 기술주 조정과 변동성 확대, 한국장 경계심리",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: 나스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:로봇:weak",
-        "산업:데이터인프라:strong"
       ]
     }
   ]
