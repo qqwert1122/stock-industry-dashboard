@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T00:33:28+09:00",
+  "updated_at": "2026-12-30T06:59:27+09:00",
   "cards": [
+    {
+      "id": "2026-12-30-intraday-6f9c8b6a82",
+      "date": "2026-12-30",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-30T06:59:27+09:00",
+      "generated_label": "2026-12-30 06:59 KST",
+      "headline": "배터리·우주·건설 주도 속 나스닥 약세",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 나스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:배터리:strong",
+        "산업:우주:strong",
+        "산업:건설/부동산:strong"
+      ]
+    },
     {
       "id": "2026-12-30-intraday-89ac4987ee",
       "date": "2026-12-30",
@@ -1404,24 +1422,6 @@
       "narrative_topics": [
         "산업:스테이블코인:strong",
         "산업:화학/정유:strong",
-        "산업:반도체:weak"
-      ]
-    },
-    {
-      "id": "2026-12-08-intraday-c1cbca79de",
-      "date": "2026-12-08",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-08T15:49:04+09:00",
-      "generated_label": "2026-12-08 15:49 KST",
-      "headline": "화학·배터리 주도 코스닥 반등, 반도체는 약세",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 코스닥",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:화학/정유:strong",
-        "산업:배터리:strong",
         "산업:반도체:weak"
       ]
     }
