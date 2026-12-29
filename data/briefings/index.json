@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T13:33:41+09:00",
+  "updated_at": "2026-12-29T15:32:14+09:00",
   "cards": [
+    {
+      "id": "2026-12-29-intraday-367921fef5",
+      "date": "2026-12-29",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-29T15:32:14+09:00",
+      "generated_label": "2026-12-29 15:32 KST",
+      "headline": "코스닥 중심의 강세와 배터리·방산의 동반 상승",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:배터리:strong",
+        "산업:방산:strong",
+        "산업:매크로:strong"
+      ]
+    },
     {
       "id": "2026-12-29-morning-c67bd1f0ee",
       "date": "2026-12-29",
@@ -1405,24 +1423,6 @@
         "산업:철강/소재:strong",
         "산업:건설/부동산:strong",
         "산업:반도체:weak"
-      ]
-    },
-    {
-      "id": "2026-12-07-morning-4a56af4e75",
-      "date": "2026-12-07",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-07T12:59:48+09:00",
-      "generated_label": "2026-12-07 12:59 KST",
-      "headline": "철강·화학 반등 속 외국인 수급 이탈 주의",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:철강/소재:strong",
-        "산업:화학/정유:strong",
-        "산업:매크로:weak"
       ]
     }
   ]
