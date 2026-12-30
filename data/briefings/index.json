@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T12:14:47+09:00",
+  "updated_at": "2026-12-30T14:38:28+09:00",
   "cards": [
+    {
+      "id": "2026-12-30-intraday-091645c238",
+      "date": "2026-12-30",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-30T14:38:28+09:00",
+      "generated_label": "2026-12-30 14:38 KST",
+      "headline": "코스닥 반등 속 반도체 약세 지속, 수급 변동성 주의",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak",
+        "산업:전기차:strong"
+      ]
+    },
     {
       "id": "2026-12-30-morning-5ab76a8960",
       "date": "2026-12-30",
@@ -1405,24 +1423,6 @@
         "산업:데이터인프라:strong",
         "산업:반도체:weak",
         "산업:스테이블코인:strong"
-      ]
-    },
-    {
-      "id": "2026-12-08-intraday-26eda3e373",
-      "date": "2026-12-08",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-08T19:24:45+09:00",
-      "generated_label": "2026-12-08 19:24 KST",
-      "headline": "화학·배터리 주도 강세 속 VIX 하락으로 시장 안정",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:화학/정유:strong",
-        "산업:배터리:strong",
-        "산업:로봇:strong"
       ]
     }
   ]
