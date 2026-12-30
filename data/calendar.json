@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T14:50:20",
+  "generated_at": "2026-12-30T21:00:14",
   "window": {
-    "from": "2026-12-23",
-    "to": "2027-03-30"
+    "from": "2026-12-24",
+    "to": "2027-03-31"
   },
   "events": [
     {
@@ -12,8 +12,8 @@
       "category": "holiday",
       "country": "KR",
       "note": "성탄절",
-      "d_day": -5,
-      "d_day_label": "D-5"
+      "d_day": -6,
+      "d_day_label": "D-6"
     },
     {
       "date": "2026-12-25",
@@ -21,8 +21,8 @@
       "category": "holiday",
       "country": "US",
       "note": "Christmas Day",
-      "d_day": -5,
-      "d_day_label": "D-5"
+      "d_day": -6,
+      "d_day_label": "D-6"
     },
     {
       "date": "2026-12-31",
@@ -30,8 +30,8 @@
       "category": "holiday",
       "country": "KR",
       "note": "연말 휴장일",
-      "d_day": 1,
-      "d_day_label": "D+1"
+      "d_day": 0,
+      "d_day_label": "D-day"
     },
     {
       "date": "2027-01-14",
@@ -39,8 +39,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 15,
-      "d_day_label": "D+15"
+      "d_day": 14,
+      "d_day_label": "D+14"
     },
     {
       "date": "2027-02-11",
@@ -48,8 +48,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 43,
-      "d_day_label": "D+43"
+      "d_day": 42,
+      "d_day_label": "D+42"
     },
     {
       "date": "2027-03-11",
@@ -57,8 +57,8 @@
       "category": "market",
       "country": "KR",
       "note": "3·6·9·12월 둘째 목요일 기준",
-      "d_day": 71,
-      "d_day_label": "D+71"
+      "d_day": 70,
+      "d_day_label": "D+70"
     },
     {
       "date": "2027-03-11",
@@ -66,8 +66,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 71,
-      "d_day_label": "D+71"
+      "d_day": 70,
+      "d_day_label": "D+70"
     },
     {
       "date": "2027-03-19",
@@ -75,8 +75,8 @@
       "category": "market",
       "country": "US",
       "note": "3·6·9·12월 셋째 금요일 기준, 휴장 시 전영업일",
-      "d_day": 79,
-      "d_day_label": "D+79"
+      "d_day": 78,
+      "d_day_label": "D+78"
     }
   ],
   "upcoming": [
@@ -86,8 +86,8 @@
       "category": "holiday",
       "country": "KR",
       "note": "연말 휴장일",
-      "d_day": 1,
-      "d_day_label": "D+1"
+      "d_day": 0,
+      "d_day_label": "D-day"
     }
   ],
   "missing_years": []

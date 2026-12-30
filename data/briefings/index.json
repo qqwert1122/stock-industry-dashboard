@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:50:21+09:00",
+  "updated_at": "2026-12-31T06:00:15+09:00",
   "cards": [
+    {
+      "id": "2026-12-31-intraday-0aa12e634c",
+      "date": "2026-12-31",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-31T06:00:15+09:00",
+      "generated_label": "2026-12-31 06:00 KST",
+      "headline": "미국 증시 선물 하락과 VIX 급등, 반도체 중심의 투자심리 위축",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: 나스닥100 선물",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:스테이블코인:weak",
+        "산업:로봇:weak"
+      ]
+    },
     {
       "id": "2026-12-30-intraday-c1e0cb4a78",
       "date": "2026-12-30",
@@ -1405,24 +1423,6 @@
       "gemini_call_attempted": true,
       "narrative_topics": [
         "산업:반도체"
-      ]
-    },
-    {
-      "id": "2026-12-09-morning-99a02f35b3",
-      "date": "2026-12-09",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-09T16:27:49+09:00",
-      "generated_label": "2026-12-09 16:27 KST",
-      "headline": "우주 산업의 강세와 국내 증시 수급 부담",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:우주:strong",
-        "산업:배터리:weak",
-        "산업:매크로:weak"
       ]
     }
   ]
