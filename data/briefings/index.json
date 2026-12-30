@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T22:12:26+09:00",
+  "updated_at": "2026-12-30T23:50:21+09:00",
   "cards": [
+    {
+      "id": "2026-12-30-intraday-c1e0cb4a78",
+      "date": "2026-12-30",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-30T23:50:21+09:00",
+      "generated_label": "2026-12-30 23:50 KST",
+      "headline": "국제 유가 급락과 반도체 차익실현, 시장 변동성 확대",
+      "low_signal": false,
+      "session_label": "미국장",
+      "gate_reason": "유의미한 변화: Brent 선물(BZ)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:화학/정유:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-30-intraday-3f4c9dde30",
       "date": "2026-12-30",
@@ -1405,24 +1423,6 @@
         "산업:우주:strong",
         "산업:배터리:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-12-09-intraday-d83881df88",
-      "date": "2026-12-09",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-09T13:12:05+09:00",
-      "generated_label": "2026-12-09 13:12 KST",
-      "headline": "코스피 0.9% 하락, 반도체 약세 속 수급 불안 지속",
-      "low_signal": false,
-      "session_label": "한국장",
-      "gate_reason": "유의미한 변화: 코스피",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:weak",
-        "산업:매크로:weak",
-        "산업:화학/정유:strong"
       ]
     }
   ]
