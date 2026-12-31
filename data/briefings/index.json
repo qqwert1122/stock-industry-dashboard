@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:39:50+09:00",
+  "updated_at": "2026-12-31T22:31:05+09:00",
   "cards": [
+    {
+      "id": "2026-12-31-intraday-3d4a6d87ea",
+      "date": "2026-12-31",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-31T22:31:05+09:00",
+      "generated_label": "2026-12-31 22:31 KST",
+      "headline": "구리 급등과 미국 변동성 확대, 연말 시장의 경계감",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 구리 선물(HG)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:철강/소재:strong",
+        "산업:스테이블코인:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2026-12-31-intraday-8fce34ead9",
       "date": "2026-12-31",
@@ -1409,22 +1427,6 @@
         "산업:매크로:weak",
         "산업:철강/소재:weak",
         "산업:데이터인프라:weak"
-      ]
-    },
-    {
-      "id": "2026-12-10-intraday-0656003815",
-      "date": "2026-12-10",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-10T22:48:15+09:00",
-      "generated_label": "2026-12-10 22:48 KST",
-      "headline": "스테이블코인 약세 흐름이 두드러집니다.",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 비트코인",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체"
       ]
     }
   ]
