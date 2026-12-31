@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T06:00:15+09:00",
+  "updated_at": "2026-12-31T10:32:42+09:00",
   "cards": [
+    {
+      "id": "2026-12-31-intraday-49dbd4dbc6",
+      "date": "2026-12-31",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2026-12-31T10:32:42+09:00",
+      "generated_label": "2026-12-31 10:32 KST",
+      "headline": "코스피·코스닥 엇갈린 흐름, 수급 변동성 확대",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 코스닥",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak",
+        "산업:바이오:strong"
+      ]
+    },
     {
       "id": "2026-12-31-intraday-0aa12e634c",
       "date": "2026-12-31",
@@ -1407,22 +1425,6 @@
         "산업:매크로:strong",
         "산업:바이오:strong",
         "산업:우주:strong"
-      ]
-    },
-    {
-      "id": "2026-12-09-intraday-0c666ea1c0",
-      "date": "2026-12-09",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-09T19:30:08+09:00",
-      "generated_label": "2026-12-09 19:30 KST",
-      "headline": "바이오 주도 흐름이 두드러집니다.",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: VIX",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체"
       ]
     }
   ]

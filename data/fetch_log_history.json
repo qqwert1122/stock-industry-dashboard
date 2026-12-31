@@ -1,80 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T06:00:17+09:00",
+  "updated_at": "2026-12-31T10:32:44+09:00",
   "count": 60,
   "runs": [
-    {
-      "run_id": "2026-12-23T14:25:49+09:00",
-      "run_type": "briefing-intraday",
-      "started_at": "2026-12-23T14:25:49+09:00",
-      "finished_at": "2026-12-23T14:25:51+09:00",
-      "duration_ms": 2726,
-      "summary": {
-        "success": 1,
-        "no_new_data": 1,
-        "failed": 0
-      },
-      "records": [
-        {
-          "source": "미래 타임라인",
-          "endpoint": "data/future/technologies.yaml",
-          "status": "no_new_data",
-          "message": "15개 기술 타임라인 생성, YAML 경고 1건",
-          "metric_count": 15,
-          "new_data_count": 0,
-          "started_at": "2026-12-23T14:25:51+09:00",
-          "duration_ms": 367,
-          "http_status": null
-        },
-        {
-          "source": "AI 요약",
-          "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
-          "status": "success",
-          "message": "카드 생성: 유의미한 변화: 코스닥 (Gemini 호출)",
-          "metric_count": 31,
-          "new_data_count": 1,
-          "started_at": "2026-12-23T14:25:49+09:00",
-          "duration_ms": 2726,
-          "http_status": null
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-23T21:36:10+09:00",
-      "run_type": "prices",
-      "started_at": "2026-12-23T21:36:10+09:00",
-      "finished_at": "2026-12-23T21:36:47+09:00",
-      "duration_ms": 37037,
-      "summary": {
-        "success": 1,
-        "no_new_data": 1,
-        "failed": 0
-      },
-      "records": [
-        {
-          "source": "대표주가/시장지수",
-          "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}",
-          "status": "success",
-          "message": "미국 프리·정규·애프터장 45/45개 지표 자동 수집",
-          "metric_count": 45,
-          "new_data_count": 45,
-          "started_at": "2026-12-23T21:36:10+09:00",
-          "duration_ms": 36573,
-          "http_status": null
-        },
-        {
-          "source": "미래 타임라인",
-          "endpoint": "data/future/technologies.yaml",
-          "status": "no_new_data",
-          "message": "15개 기술 타임라인 생성, YAML 경고 1건",
-          "metric_count": 15,
-          "new_data_count": 0,
-          "started_at": "2026-12-23T21:36:47+09:00",
-          "duration_ms": 354,
-          "http_status": null
-        }
-      ]
-    },
     {
       "run_id": "2026-12-23T21:36:47+09:00",
       "run_type": "briefing-intraday",
@@ -3853,6 +3781,78 @@
           "new_data_count": 1,
           "started_at": "2026-12-31T06:00:15+09:00",
           "duration_ms": 2224,
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "run_id": "2026-12-31T10:32:25+09:00",
+      "run_type": "prices",
+      "started_at": "2026-12-31T10:32:25+09:00",
+      "finished_at": "2026-12-31T10:32:42+09:00",
+      "duration_ms": 17093,
+      "summary": {
+        "success": 1,
+        "no_new_data": 1,
+        "failed": 0
+      },
+      "records": [
+        {
+          "source": "대표주가/시장지수",
+          "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+          "status": "success",
+          "message": "한국장 33/33개 지표 자동 수집",
+          "metric_count": 33,
+          "new_data_count": 29,
+          "started_at": "2026-12-31T10:32:25+09:00",
+          "duration_ms": 16559,
+          "http_status": null
+        },
+        {
+          "source": "미래 타임라인",
+          "endpoint": "data/future/technologies.yaml",
+          "status": "no_new_data",
+          "message": "15개 기술 타임라인 생성, YAML 경고 1건",
+          "metric_count": 15,
+          "new_data_count": 0,
+          "started_at": "2026-12-31T10:32:41+09:00",
+          "duration_ms": 415,
+          "http_status": null
+        }
+      ]
+    },
+    {
+      "run_id": "2026-12-31T10:32:42+09:00",
+      "run_type": "briefing-intraday",
+      "started_at": "2026-12-31T10:32:42+09:00",
+      "finished_at": "2026-12-31T10:32:44+09:00",
+      "duration_ms": 2276,
+      "summary": {
+        "success": 1,
+        "no_new_data": 1,
+        "failed": 0
+      },
+      "records": [
+        {
+          "source": "미래 타임라인",
+          "endpoint": "data/future/technologies.yaml",
+          "status": "no_new_data",
+          "message": "15개 기술 타임라인 생성, YAML 경고 1건",
+          "metric_count": 15,
+          "new_data_count": 0,
+          "started_at": "2026-12-31T10:32:44+09:00",
+          "duration_ms": 422,
+          "http_status": null
+        },
+        {
+          "source": "AI 요약",
+          "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
+          "status": "success",
+          "message": "카드 생성: 유의미한 변화: 코스닥 (Gemini 호출)",
+          "metric_count": 29,
+          "new_data_count": 1,
+          "started_at": "2026-12-31T10:32:42+09:00",
+          "duration_ms": 2276,
           "http_status": null
         }
       ]
