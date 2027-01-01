@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T00:30:11+09:00",
+  "updated_at": "2027-01-02T06:47:33+09:00",
   "cards": [
+    {
+      "id": "2027-01-02-intraday-40dd329f07",
+      "date": "2027-01-02",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2027-01-02T06:47:33+09:00",
+      "generated_label": "2027-01-02 06:47 KST",
+      "headline": "바이오 강세 속 비트코인 조정과 미국 유동성 변화",
+      "low_signal": false,
+      "session_label": "세션 외",
+      "gate_reason": "유의미한 변화: 비트코인",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:바이오:strong",
+        "산업:매크로:weak",
+        "산업:우주:strong"
+      ]
+    },
     {
       "id": "2027-01-02-intraday-aa487e800d",
       "date": "2027-01-02",
@@ -1408,24 +1426,6 @@
         "산업:반도체:weak",
         "산업:은행/금융:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-12-14-intraday-4d46083f76",
-      "date": "2026-12-14",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-14T22:16:56+09:00",
-      "generated_label": "2026-12-14 22:16 KST",
-      "headline": "전력·배터리·화학 주도, 국내 증시 반등세",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "유의미한 변화: 알루미늄 선물(ALI)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:전력:strong",
-        "산업:배터리:strong",
-        "산업:화학/정유:strong"
       ]
     }
   ]
