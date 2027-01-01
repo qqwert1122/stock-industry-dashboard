@@ -1,37 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T14:51:18",
+  "generated_at": "2027-01-01T15:30:10",
   "window": {
-    "from": "2026-12-25",
-    "to": "2027-04-01"
+    "from": "2026-12-26",
+    "to": "2027-04-02"
   },
   "events": [
-    {
-      "date": "2026-12-25",
-      "name": "KRX 휴장",
-      "category": "holiday",
-      "country": "KR",
-      "note": "성탄절",
-      "d_day": -7,
-      "d_day_label": "D-7"
-    },
-    {
-      "date": "2026-12-25",
-      "name": "NYSE 휴장",
-      "category": "holiday",
-      "country": "US",
-      "note": "Christmas Day",
-      "d_day": -7,
-      "d_day_label": "D-7"
-    },
     {
       "date": "2026-12-31",
       "name": "KRX 휴장",
       "category": "holiday",
       "country": "KR",
       "note": "연말 휴장일",
-      "d_day": -1,
-      "d_day_label": "D-1"
+      "d_day": -2,
+      "d_day_label": "D-2"
     },
     {
       "date": "2027-01-14",
@@ -39,8 +21,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 13,
-      "d_day_label": "D+13"
+      "d_day": 12,
+      "d_day_label": "D+12"
     },
     {
       "date": "2027-02-11",
@@ -48,8 +30,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 41,
-      "d_day_label": "D+41"
+      "d_day": 40,
+      "d_day_label": "D+40"
     },
     {
       "date": "2027-03-11",
@@ -57,8 +39,8 @@
       "category": "market",
       "country": "KR",
       "note": "3·6·9·12월 둘째 목요일 기준",
-      "d_day": 69,
-      "d_day_label": "D+69"
+      "d_day": 68,
+      "d_day_label": "D+68"
     },
     {
       "date": "2027-03-11",
@@ -66,8 +48,8 @@
       "category": "market",
       "country": "KR",
       "note": "매월 둘째 목요일 기준, 휴장 시 전영업일",
-      "d_day": 69,
-      "d_day_label": "D+69"
+      "d_day": 68,
+      "d_day_label": "D+68"
     },
     {
       "date": "2027-03-19",
@@ -75,8 +57,8 @@
       "category": "market",
       "country": "US",
       "note": "3·6·9·12월 셋째 금요일 기준, 휴장 시 전영업일",
-      "d_day": 77,
-      "d_day_label": "D+77"
+      "d_day": 76,
+      "d_day_label": "D+76"
     }
   ],
   "upcoming": [],

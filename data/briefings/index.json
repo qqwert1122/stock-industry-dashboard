@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:51:19+09:00",
+  "updated_at": "2027-01-02T00:30:11+09:00",
   "cards": [
+    {
+      "id": "2027-01-02-intraday-aa487e800d",
+      "date": "2027-01-02",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2027-01-02T00:30:11+09:00",
+      "generated_label": "2027-01-02 00:30 KST",
+      "headline": "미국 증시 소폭 조정과 유가 급등에 따른 관망세",
+      "low_signal": true,
+      "session_label": "미국장",
+      "gate_reason": "변화는 있으나 유의미성 낮음",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:매크로:weak",
+        "산업:화학/정유:strong"
+      ]
+    },
     {
       "id": "2027-01-01-intraday-5aa985e73d",
       "date": "2027-01-01",
@@ -1409,24 +1426,6 @@
         "산업:전력:strong",
         "산업:배터리:strong",
         "산업:화학/정유:strong"
-      ]
-    },
-    {
-      "id": "2026-12-14-morning-3ebf9f53db",
-      "date": "2026-12-14",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-14T19:28:15+09:00",
-      "generated_label": "2026-12-14 19:28 KST",
-      "headline": "배터리·전력·우주 중심의 강세와 기관 수급 개선",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:배터리:strong",
-        "산업:전력:strong",
-        "산업:우주:strong"
       ]
     }
   ]
