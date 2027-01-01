@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T06:16:25+09:00",
+  "updated_at": "2027-01-01T10:58:41+09:00",
   "cards": [
+    {
+      "id": "2027-01-01-intraday-6efc0ecdcf",
+      "date": "2027-01-01",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2027-01-01T10:58:41+09:00",
+      "generated_label": "2027-01-01 10:58 KST",
+      "headline": "구리·유가 급등에 따른 원자재 인플레이션 경계감 확산",
+      "low_signal": false,
+      "session_label": "한국장",
+      "gate_reason": "유의미한 변화: 구리 선물(HG)",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:철강/소재:strong",
+        "산업:화학/정유:strong",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2027-01-01-intraday-448e19cabb",
       "date": "2027-01-01",
@@ -1409,24 +1427,6 @@
       "narrative_topics": [
         "산업:반도체:weak",
         "산업:매크로:weak"
-      ]
-    },
-    {
-      "id": "2026-12-11-intraday-bc85364b3e",
-      "date": "2026-12-11",
-      "card_type": "intraday",
-      "card_type_label": "장중",
-      "generated_at": "2026-12-11T23:19:43+09:00",
-      "generated_label": "2026-12-11 23:19 KST",
-      "headline": "미국장 에너지 가격 급락과 반도체 반등의 교차",
-      "low_signal": false,
-      "session_label": "미국장",
-      "gate_reason": "유의미한 변화: Brent 선물(BZ)",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:반도체:strong",
-        "산업:화학/정유:weak",
-        "산업:로봇:strong"
       ]
     }
   ]
