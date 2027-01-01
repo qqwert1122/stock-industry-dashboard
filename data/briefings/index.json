@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T14:58:45+09:00",
+  "updated_at": "2027-01-01T23:51:19+09:00",
   "cards": [
+    {
+      "id": "2027-01-01-intraday-5aa985e73d",
+      "date": "2027-01-01",
+      "card_type": "intraday",
+      "card_type_label": "장중",
+      "generated_at": "2027-01-01T23:51:19+09:00",
+      "generated_label": "2027-01-01 23:51 KST",
+      "headline": "미국 증시 소폭 조정과 반도체 대표주 약세",
+      "low_signal": true,
+      "session_label": "미국장",
+      "gate_reason": "변화는 있으나 유의미성 낮음",
+      "gemini_call_attempted": true,
+      "narrative_topics": [
+        "산업:반도체:weak",
+        "산업:매크로:weak"
+      ]
+    },
     {
       "id": "2027-01-01-intraday-d1c23a3e88",
       "date": "2027-01-01",
@@ -1410,24 +1427,6 @@
         "산업:배터리:strong",
         "산업:전력:strong",
         "산업:우주:strong"
-      ]
-    },
-    {
-      "id": "2026-12-13-morning-19ec238b5e",
-      "date": "2026-12-13",
-      "card_type": "morning",
-      "card_type_label": "아침",
-      "generated_at": "2026-12-13T18:53:56+09:00",
-      "generated_label": "2026-12-13 18:53 KST",
-      "headline": "유가 급락과 화학·정유주 약세, 로봇주는 강세",
-      "low_signal": false,
-      "session_label": "세션 외",
-      "gate_reason": "일일 전체 빌드",
-      "gemini_call_attempted": true,
-      "narrative_topics": [
-        "산업:화학/정유:weak",
-        "산업:로봇:strong",
-        "산업:은행/금융:weak"
       ]
     }
   ]
